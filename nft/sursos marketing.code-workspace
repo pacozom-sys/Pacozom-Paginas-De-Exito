@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../visualstudio paginas/sursos marketing"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "sursos marketing"
+	}
+}

@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pacozom — Tiendas y Estrategias que Venden</title>
+  <meta name="description" content="Pacozom: Consultoría digital, tiendas online, cursos prácticos y NFTs para emprendedores. Vende más con estrategias que funcionan.">
+  <meta name="theme-color" content="#172f3e">
+  <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #172f3e 0%, #0f2b36 100%);
+      font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      display: block;
+      overflow-x: hidden;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    .welcome-container {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+      color: white;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: clamp(10px, 2vw, 24px) clamp(10px, 2vw, 28px) clamp(10px, 2vh, 24px) clamp(10px, 2vw, 28px);
+      animation: fadeIn 0.6s ease-in-out;
+      gap: clamp(8px, 1vh, 14px);
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* === LOGO CON EFECTO NEON === */
+    .logo-container {
+      margin-bottom: clamp(10px, 2.5vh, 32px);
+      margin-top: clamp(12px, 3vh, 28px);
+      animation: slideDown 0.6s ease-out 0.2s both;
+      position: relative;
+    }
+
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .logo {
+      width: clamp(70px, 10vw, 140px);
+      max-height: 12vh;
+      height: auto;
+      border-radius: 14px;
+      box-shadow: 0 0 34px rgba(227, 208, 67, 0.42), inset 0 0 12px rgba(227, 208, 67, 0.06);
+      margin: 0 auto 6px;
+      border: 2px solid rgba(227, 208, 67, 0.22);
+      animation: logoPulse 3.2s ease-in-out infinite;
+      position: relative;
+      z-index: 2;
+      display: block;
+      object-fit: contain;
+      background-color: transparent;
+    }
+
+    @keyframes logoPulse {
+      0%, 100% {
+        box-shadow: 0 0 40px rgba(227, 208, 67, 0.4), 
+                    inset 0 0 20px rgba(227, 208, 67, 0.1);
+        transform: scale(1);
+      }
+      50% {
+        box-shadow: 0 0 60px rgba(227, 208, 67, 0.6), 
+                    inset 0 0 30px rgba(227, 208, 67, 0.2);
+        transform: scale(1.05);
+      }
+    }
+
+    /* === TÍTULO CON EFECTO GLITCH === */
+    h1 {
+      font-size: clamp(1.9rem, 6.5vw, 4.2rem);
+      font-weight: 900;
+      margin: 4px 0 6px 0;
+      color: #e3d043;
+      letter-spacing: 1.5px;
+      animation: slideDown 0.5s ease-out 0.25s both, glitchText 0.9s linear infinite;
+      position: relative;
+      text-shadow: 0 0 24px rgba(227, 208, 67, 0.45), 0 0 48px rgba(227, 208, 67, 0.18);
+      line-height: 1;
+    }
+
+    @keyframes glitchText {
+      0% {
+        text-shadow: 3px 0 #ff006e, -3px 0 #00d9ff, 0 0 30px rgba(227, 208, 67, 0.5);
+      }
+      50% {
+        text-shadow: -3px 0 #ff006e, 3px 0 #00d9ff, 0 0 30px rgba(227, 208, 67, 0.5);
+      }
+      100% {
+        text-shadow: 3px 0 #ff006e, -3px 0 #00d9ff, 0 0 30px rgba(227, 208, 67, 0.5);
+      }
+    }
+
+    .tagline {
+      font-size: clamp(0.9rem, 2.6vw, 1.5rem);
+      color: #b0c4de;
+      margin-bottom: 6px;
+      animation: slideDown 0.5s ease-out 0.3s both;
+      font-weight: 400;
+      line-height: 1.2;
+      letter-spacing: 0.3px;
+    }
+
+    .tagline-subtitle {
+      font-size: clamp(0.75rem, 2.1vw, 1.2rem);
+      color: #7a9fb8;
+      margin-top: 6px;
+      animation: slideDown 0.5s ease-out 0.35s both;
+      font-weight: 300;
+      line-height: 1.3;
+      max-width: 88%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* === LOADER FUTURISTA === */
+    .loader-section {
+      margin: 6px 0 8px 0;
+      animation: slideDown 0.45s ease-out 0.6s both;
+    }
+
+    .loading-text {
+      font-size: clamp(0.62rem, 1.8vw, 0.95rem);
+      color: #7a8fa3;
+      margin-bottom: 8px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .loading-text span {
+      animation: blink 1s ease-in-out infinite;
+    }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.3; }
+    }
+
+    /* Spinner futurista */
+    .futuristic-spinner {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: clamp(24px, 4vw, 32px);
+      gap: clamp(4px, 1vw, 5px);
+    }
+
+    .spinner-dot {
+      width: clamp(5px, 1.4vw, 7px);
+      height: clamp(5px, 1.4vw, 7px);
+      border-radius: 50%;
+      background: linear-gradient(135deg, #e3d043, #ffeb99);
+      animation: bounce 1.4s ease-in-out infinite;
+      box-shadow: 0 0 10px rgba(227, 208, 67, 0.5);
+    }
+
+    .spinner-dot:nth-child(1) {
+      animation-delay: 0s;
+    }
+
+    .spinner-dot:nth-child(2) {
+      animation-delay: 0.2s;
+    }
+
+    .spinner-dot:nth-child(3) {
+      animation-delay: 0.4s;
+    }
+
+    @keyframes bounce {
+      0%, 80%, 100% {
+        transform: translateY(0);
+        opacity: 0.6;
+      }
+      40% {
+        transform: translateY(-12px);
+        opacity: 1;
+      }
+    }
+
+    /* === FEATURES CON EFECTO CARD === */
+    .features {
+      margin-top: 6px;
+      margin-bottom: 4px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: clamp(5px, 1vw, 10px);
+      width: 100%;
+      max-width: 900px;
+      animation: slideDown 0.5s ease-out 0.45s both;
+      align-items: center;
+      justify-items: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .feature-item {
+      background: linear-gradient(135deg, rgba(227, 208, 67, 0.06) 0%, rgba(227, 208, 67, 0.01) 100%);
+      border: 1px solid rgba(227, 208, 67, 0.15);
+      padding: 9px 8px;
+      border-radius: 10px;
+      font-size: clamp(0.64rem, 1.3vw, 0.84rem);
+      color: #e0e0e0;
+      backdrop-filter: blur(5px);
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      min-height: 120px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .feature-item::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(227, 208, 67, 0.1), transparent);
+      transition: left 0.5s ease;
+      z-index: 0;
+    }
+
+    .feature-item:hover::before {
+      left: 100%;
+    }
+
+    .feature-item:hover {
+      background: linear-gradient(135deg, rgba(227, 208, 67, 0.15) 0%, rgba(227, 208, 67, 0.05) 100%);
+      border-color: #e3d043;
+      transform: translateY(-8px);
+      box-shadow: 0 12px 30px rgba(227, 208, 67, 0.2);
+    }
+
+    /* Tarjeta especial del libro */
+    .book-card {
+      background: linear-gradient(135deg, rgba(227, 208, 67, 0.12) 0%, rgba(227, 208, 67, 0.04) 100%) !important;
+      border: 2px solid rgba(227, 208, 67, 0.28) !important;
+      box-shadow: 0 8px 20px rgba(227, 208, 67, 0.15) !important;
+    }
+
+    .book-card:hover {
+      background: linear-gradient(135deg, rgba(227, 208, 67, 0.18) 0%, rgba(227, 208, 67, 0.08) 100%) !important;
+      border-color: #ffeb99 !important;
+      box-shadow: 0 12px 32px rgba(227, 208, 67, 0.28) !important;
+      transform: translateY(-10px) !important;
+    }
+
+    .feature-link {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      width: 100%;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .book-card strong {
+      color: #ffeb99 !important;
+    }
+
+    .book-card .feature-icon {
+      font-size: 2.2rem !important;
+      animation: bounce 2s ease-in-out infinite !important;
+      color: #5da9ff !important;
+    }
+
+
+    .feature-icon {
+      font-size: clamp(1.4rem, 4vw, 2.2rem);
+      margin-bottom: 6px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .feature-item:nth-child(1) .feature-icon { animation-delay: 0s; }
+    .feature-item:nth-child(2) .feature-icon { animation-delay: 0.2s; }
+    .feature-item:nth-child(3) .feature-icon { animation-delay: 0.4s; }
+    .feature-item:nth-child(4) .feature-icon { animation-delay: 0.6s; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .feature-item strong {
+      display: block;
+      margin-bottom: 4px;
+      color: #e3d043;
+      font-weight: 700;
+      font-size: clamp(0.75rem, 2vw, 1.1rem);
+    }
+
+    .feature-text {
+      font-size: clamp(0.65rem, 1.7vw, 0.95rem);
+      opacity: 0.8;
+      color: #c5d3e0;
+      line-height: 1.35;
+    }
+
+    /* === PROGRESS BAR === */
+    .progress-bar {
+      margin: 8px 0 6px 0;
+      height: 2px;
+      background: rgba(227, 208, 67, 0.08);
+      border-radius: 2px;
+      overflow: hidden;
+      animation: slideDown 0.5s ease-out 0.55s both;
+      width: clamp(80%, 90vw, 72%);
+      max-width: 900px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #e3d043, #ffeb99, #e3d043);
+      background-size: 200% 100%;
+      animation: progressFlow 2s ease-in-out infinite;
+    }
+
+    @keyframes progressFlow {
+      0% { width: 0%; }
+      50% { width: 100%; background-position: 100% 0; }
+      100% { width: 0%; }
+    }
+
+    .footer-text {
+      margin-top: 8px;
+      font-size: clamp(0.7rem, 1.8vw, 1rem);
+      color: #7a8fa3;
+      animation: slideDown 0.45s ease-out 0.85s both;
+      letter-spacing: 0.4px;
+      opacity: 0.95;
+      line-height: 1.5;
+    }
+
+    .footer-text a {
+      color: #e3d043;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .footer-text a:hover {
+      color: #fff;
+      text-shadow: 0 0 10px rgba(227, 208, 67, 0.5);
+    }
+
+    .skip-link {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      font-size: 0.78rem;
+      color: #7a8fa3;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      text-decoration: none;
+      padding: 6px 12px;
+      border: 1px solid rgba(227, 208, 67, 0.24);
+      border-radius: 8px;
+      animation: slideDown 0.45s ease-out 0.9s both;
+      backdrop-filter: blur(4px);
+    }
+
+    .skip-link:hover {
+      color: #e3d043;
+      border-color: #e3d043;
+      box-shadow: 0 0 15px rgba(227, 208, 67, 0.3);
+    }
+
+    /* === NUEVA SECCIÓN: PROMOCIÓN DEL LIBRO === */
+    .book-promo {
+      background: linear-gradient(135deg, rgba(227, 208, 67, 0.08) 0%, rgba(13, 4, 138, 0.1) 100%);
+      border: 2px solid rgba(227, 208, 67, 0.25);
+      border-radius: 16px;
+      padding: clamp(14px, 3vw, 24px);
+      margin: 8px 0 10px 0;
+      animation: slideDown 0.6s ease-out 0.4s both;
+      width: 100%;
+      max-width: 900px;
+      backdrop-filter: blur(8px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .book-promo::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -50%;
+      width: 200%;
+      height: 200%;
+      background: linear-gradient(45deg, transparent 30%, rgba(227, 208, 67, 0.05) 50%, transparent 70%);
+      animation: shimmer 8s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes shimmer {
+      0% { transform: translate(-100%, -100%); }
+      100% { transform: translate(100%, 100%); }
+    }
+
+    .book-promo-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .book-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, #e3d043, #ffeb99);
+      color: #0f2b36;
+      padding: 6px 14px;
+      border-radius: 24px;
+      font-size: clamp(0.7rem, 1.8vw, 0.85rem);
+      font-weight: 700;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      box-shadow: 0 4px 15px rgba(227, 208, 67, 0.4);
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+
+    .book-promo h2 {
+      font-size: clamp(1.3rem, 3.5vw, 2.2rem);
+      color: #e3d043;
+      margin: 6px 0 8px 0;
+      font-weight: 900;
+      line-height: 1.2;
+      text-shadow: 0 0 20px rgba(227, 208, 67, 0.3);
+    }
+
+    .book-promo p {
+      font-size: clamp(0.8rem, 2vw, 1rem);
+      color: #c5d3e0;
+      margin: 8px 0;
+      line-height: 1.5;
+      max-width: 600px;
+    }
+
+    .book-promo-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #e3d043, #ffeb99);
+      color: #0f2b36;
+      padding: clamp(10px, 2.5vw, 14px) clamp(16px, 3vw, 28px);
+      font-size: clamp(0.85rem, 2vw, 1rem);
+      font-weight: 800;
+      text-decoration: none;
+      border-radius: 10px;
+      margin-top: 12px;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 20px rgba(227, 208, 67, 0.35);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      border: none;
+      cursor: pointer;
+      position: relative;
+      z-index: 2;
+      animation: slideDown 0.6s ease-out 0.5s both;
+    }
+
+    .book-promo-btn:hover {
+      background: linear-gradient(135deg, #ffeb99, #e3d043);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(227, 208, 67, 0.5);
+    }
+
+    .book-promo-btn:active {
+      transform: translateY(-1px);
+    }
+
+    /* Mobile responsive para book-promo */
+    @media (max-width: 768px) {
+      .book-promo { padding: 12px 12px; margin: 6px 0 8px 0; border-radius: 14px; }
+      .book-badge { font-size: 0.72rem; padding: 5px 12px; margin-bottom: 6px; }
+      .book-promo h2 { font-size: 1.4rem; margin: 4px 0 6px 0; }
+      .book-promo p { font-size: 0.85rem; margin: 6px 0; }
+      .book-promo-btn { padding: 9px 16px; font-size: 0.8rem; margin-top: 10px; border-radius: 8px; }
+    }
+
+    @media (min-width: 769px) and (max-width: 1199px) {
+      .book-promo { padding: 16px 18px; margin: 8px 0 12px 0; }
+      .book-badge { font-size: 0.78rem; padding: 7px 14px; }
+      .book-promo h2 { font-size: 1.8rem; margin: 8px 0 10px 0; }
+      .book-promo p { font-size: 0.92rem; }
+      .book-promo-btn { padding: 11px 24px; font-size: 0.9rem; }
+    }
+
+    @media (min-width: 1200px) {
+      .book-promo { padding: 18px 22px; margin: 8px 0 6px 0; }
+      .book-badge { font-size: 0.75rem; padding: 6px 14px; }
+      .book-promo h2 { font-size: 1.8rem; margin: 6px 0 8px 0; }
+      .book-promo p { font-size: 0.9rem; }
+      .book-promo-btn { padding: 10px 22px; font-size: 0.85rem; }
+    }
+
+    /* Mobile responsive (320px - 768px) */
+    @media (max-width: 768px) {
+      .welcome-container { min-height: 100vh; padding: 12px 14px 12px 14px; justify-content: flex-start; padding-top: 10px; gap: 4px; }
+      .logo-container { margin-bottom: 8px; margin-top: 0px; }
+      .logo { width: clamp(62px, 14vw, 85px); margin-bottom: 8px; }
+      h1 { font-size: clamp(1.7rem, 8.2vw, 2.4rem); margin: 2px 0 2px 0; }
+      .tagline { font-size: clamp(0.85rem, 3.5vw, 1rem); margin: 2px 0 4px 0; }
+      .tagline-subtitle { font-size: 0.78rem; margin: 4px 0 8px 0; line-height: 1.35; }
+      .features { grid-template-columns: 1fr 1fr; gap: 6px; margin: 6px 0; max-width: 100%; }
+      .feature-item { padding: 6px; border-radius: 8px; min-height: 120px; }
+      .feature-icon { font-size: 22px; margin-bottom: 3px; }
+      .feature-item strong { font-size: 0.75rem; display: block; }
+      .feature-text { font-size: 0.65rem; margin-top: 1px; }
+      .book-card .feature-icon { font-size: 1.8rem !important; }
+      .progress-bar { width: 80%; margin: 6px auto; }
+      .loader-section { margin: 8px 0 16px 0; }
+      .loading-text { font-size: 0.95rem; margin-bottom: 8px; font-weight: 700; color: #e3d043; }
+      .futuristic-spinner { height: 32px; gap: 6px; }
+      .spinner-dot { width: 8px; height: 8px; margin: 0 2px; }
+      .footer-text { font-size: 0.78rem; margin: 8px 0; }
+      .skip-link { font-size: 12px; top: 10px; right: 10px; padding: 6px 10px; }
+    }
+
+    /* Tablet responsive (769px - 1199px) */
+    @media (min-width: 769px) and (max-width: 1199px) {
+      .welcome-container { padding: 20px 24px 40px 24px; }
+      .logo-container { margin-bottom: 18px; margin-top: 18px; }
+      .logo { width: clamp(110px, 18vw, 160px); margin-bottom: 8px; }
+      h1 { font-size: clamp(2.2rem, 6.5vw, 3.2rem); margin: 4px 0 8px 0; letter-spacing: 0.5px; }
+      .tagline { font-size: clamp(0.95rem, 2.8vw, 1.15rem); margin: 6px 0 8px 0; }
+      .tagline-subtitle { font-size: clamp(0.85rem, 2vw, 1rem); margin: 8px 0 14px 0; line-height: 1.45; max-width: 88%; }
+      .features { grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 12px 0 18px 0; max-width: 850px; }
+      .feature-item { padding: 11px; border-radius: 9px; min-height: 130px; }
+      .feature-icon { font-size: 32px; margin-bottom: 6px; }
+      .feature-item strong { font-size: 0.82rem; display: block; }
+      .feature-text { font-size: 0.7rem; margin-top: 3px; }
+      .book-card .feature-icon { font-size: 2.4rem !important; }
+      .loader-section { margin: 12px 0; }
+      .futuristic-spinner { height: 32px; }
+      .spinner-dot { width: 7px; height: 7px; margin: 0 2.5px; }
+      .progress-bar { width: 75%; margin: 10px auto; }
+      .footer-text { font-size: 0.82rem; margin: 10px 0; }
+      .skip-link { font-size: 13px; top: 12px; right: 12px; padding: 7px 12px; }
+    }
+
+    /* Desktop responsive (1200px+) */
+    @media (min-width: 1200px) {
+      /* Ajustes para que todo el contenido quepa en pantalla sin scroll */
+      .welcome-container { max-width: 1100px; padding: 12px 28px 18px 28px; margin: 0 auto; justify-content: center; gap: 12px; }
+      .logo-container { margin-bottom: 8px; margin-top: 6px; }
+      .logo { width: clamp(90px, 12vw, 140px); margin-bottom: 6px; }
+      /* Texto más flexible para evitar desbordes verticales */
+      h1 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); margin: 2px 0 4px 0; letter-spacing: 0px; font-weight: 900; }
+      .tagline { font-size: clamp(0.9rem, 1.9vw, 0.95rem); margin: 3px 0 4px 0; font-weight: 500; }
+      .tagline-subtitle { font-size: clamp(0.75rem, 1.6vw, 0.85rem); margin: 4px 0 8px 0; line-height: 1.25; max-width: 92%; }
+      .features { grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 6px 0 8px 0; width: 100%; max-width: 900px; margin-left: auto; margin-right: auto; }
+      .feature-item { padding: 10px 10px; border-radius: 10px; transition: all 0.28s ease; min-height: 140px; }
+      .feature-item:hover { transform: translateY(-4px); box-shadow: 0 10px 20px rgba(227, 208, 67, 0.08); }
+      .feature-icon { font-size: 28px; margin-bottom: 4px; }
+      .feature-item strong { font-size: 0.82rem; display: block; margin: 2px 0 1px 0; font-weight: 700; }
+      .feature-text { font-size: 0.7rem; margin-top: 2px; line-height: 1.15; }
+      .book-card .feature-icon { font-size: 2.8rem !important; }
+      .loader-section { margin: 8px 0 6px 0; }
+      .futuristic-spinner { height: 26px; }
+      .spinner-dot { width: 6px; height: 6px; margin: 0 2px; }
+      .progress-bar { width: 78%; margin: 6px auto; height: 4px; }
+      .progress-fill { height: 100%; background: linear-gradient(90deg, #e3d043, #ffeb99, #e3d043); background-size: 200% 100%; animation: progressFlow 2s ease-in-out infinite; }
+      .loading-text { font-size: 0.78rem; margin-bottom: 6px; color: #e3d043; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; }
+      .footer-text { font-size: 0.72rem; margin: 6px 0; line-height: 1.3; }
+      .skip-link { font-size: 11px; top: 10px; right: 10px; padding: 5px 10px; }
+    }
+
+    @media (max-height: 820px) {
+      .welcome-container { padding: 8px 12px 10px 12px; gap: 6px; }
+      .logo { width: clamp(60px, 12vw, 90px); }
+      h1 { font-size: 2rem; margin: 2px 0 4px 0; }
+      .tagline { font-size: 0.92rem; margin: 2px 0 4px 0; }
+      .tagline-subtitle { font-size: 0.78rem; margin: 4px 0 6px 0; max-width: 92%; }
+      .features { gap: 6px; margin-top: 4px; margin-bottom: 4px; }
+      .feature-item { min-height: 104px; padding: 8px 8px; }
+      .feature-icon { font-size: 1.75rem; margin-bottom: 4px; }
+      .feature-item strong { font-size: 0.82rem; }
+      .feature-text { font-size: 0.68rem; }
+      .progress-bar { width: 92%; margin: 6px auto; height: 2px; }
+      .loader-section { margin: 4px 0 6px 0; }
+      .loading-text { font-size: 0.75rem; margin-bottom: 4px; }
+      .futuristic-spinner { height: 22px; gap: 4px; }
+      .spinner-dot { width: 5px; height: 5px; }
+    }
+  </style>
+  <!-- Fallback CSS: estilo mínimo si css/style.css no se carga en GitHub Pages -->
+  <style>
+    /* Fallback mínimo: no sobreescribir layout principal */
+    body{background:#172f3e;color:#fff;font-family:Arial, Helvetica, sans-serif;margin:0;padding:0}
+    .spinner-dot{display:inline-block}
+    a{color:#e3d043}
+  </style>
+</head>
+<body>
+  <a href="paginahome.html" class="skip-link">Ir ahora →</a>
+
+  <div class="welcome-container">
+    <div class="logo-container">
+      <img
+        src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png"
+        alt="Pacozom Logo"
+        class="logo"
+        loading="eager"
+        onerror="this.onerror=null;this.src='https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png';"
+      >
+    </div>
+
+    <h1>🚀 PACOZOM</h1>
+    <p class="tagline">Tiendas y Estrategias que Venden</p>
+    <p class="tagline-subtitle">
+      Consultoría digital, cursos prácticos y NFTs para emprendedores que quieren resultados reales.
+    </p>
+
+    <div class="features">
+      <div class="feature-item">
+        <div class="feature-icon">🛒</div>
+        <strong>Tiendas Online</strong>
+        <p class="feature-text">Funcionales y que convierten</p>
+      </div>
+      <div class="feature-item book-card">
+        <a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02" target="_blank" rel="noopener noreferrer" class="feature-link" aria-label="Mi nuevo libro: El Método Pacozom">
+          <div class="feature-icon">📘</div>
+          <strong>Mi nuevo libro</strong>
+          <p class="feature-text">El Método Pacozom | Preorden disponible</p>
+        </a>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">📚</div>
+        <strong>Cursos Intensivos</strong>
+        <p class="feature-text">Formación práctica y resultados rápidos</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">💎</div>
+        <strong>NFT Gallery</strong>
+        <p class="feature-text">Colecciones únicas y exclusivas</p>
+      </div>
+    </div>
+
+    <div class="progress-bar">
+      <div class="progress-fill"></div>
+    </div>
+
+    <div class="loader-section">
+      <p class="loading-text">
+        <span>▶</span> Cargando tu experiencia Pacozom<span style="animation-delay: 0.3s;">.</span><span style="animation-delay: 0.6s;">.</span><span style="animation-delay: 0.9s;">.</span>
+      </p>
+      <div class="futuristic-spinner">
+        <div class="spinner-dot"></div>
+        <div class="spinner-dot"></div>
+        <div class="spinner-dot"></div>
+      </div>
+    </div>
+
+    <!-- Pie de página eliminado para ajustar todo en la vista de escritorio tal como solicitó el cliente -->
+  </div>
+
+  <script>
+    // Redirección automática después de 5 segundos
+    setTimeout(() => { 
+      window.location.href = 'paginahome.html'; 
+    }, 5000);
+    
+    // Redirección al hacer clic en cualquier lugar
+    document.addEventListener('click', (e) => { 
+      window.location.href = 'paginahome.html'; 
+    });
+    
+    // Redirección al hacer clic en el botón de saltar
+    document.querySelector('.skip-link').addEventListener('click', (e) => { 
+      e.preventDefault(); 
+      window.location.href = 'paginahome.html'; 
+    });
+  </script>
+</body>
+</html>

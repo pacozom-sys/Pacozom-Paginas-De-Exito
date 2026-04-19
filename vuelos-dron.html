@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vuelos con Dron — Pacozom</title>
+  <meta name="description" content="Vuelos con dron: fotografía y vídeo aéreo profesional para inmuebles, eventos y seguimiento de obra. Pilotos certificados.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/consulta-modal.css">
+  <link rel="stylesheet" href="css/contact-direct-modal.css">
+  <link rel="stylesheet" href="css/collab-modal.css">
+  <link rel="stylesheet" href="css/venta-productos-modal.css">
+  <link rel="stylesheet" href="css/select-styles.css">
+  <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- Fallback CSS minimal -->
+  <style>
+    body{background:#172f3e;color:#fff;font-family:Arial, Helvetica, sans-serif;margin:0;padding:18px}
+    a{color:#1e90ff}
+    .vuelos-hero{background:linear-gradient(180deg, rgba(23,47,62,0.95) 0%, rgba(23,47,62,0.9) 100%); padding:34px 0; color:#fff}
+    .vuelos-gallery{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px}
+    .vuelos-gallery__item{position:relative; overflow:hidden; border-radius:12px}
+    .vuelos-gallery__item img{width:100%; height:260px; object-fit:cover; border-radius:12px; box-shadow:0 12px 30px rgba(0,0,0,0.25); cursor:pointer; transition:transform .2s}
+    .vuelos-gallery__item img:hover{transform:scale(1.05)}
+    .vuelos-actions{display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap; margin-top:18px}
+    a{color:#e3d043}
+    .lightbox-modal{position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.95); z-index:9999; display:flex; align-items:center; justify-content:center; padding:20px}
+    .lightbox-modal[aria-hidden="true"]{display:none}
+    .lightbox-modal__inner{position:relative; width:100%; height:100%; display:flex; align-items:center; justify-content:center}
+    .lightbox-modal__image{max-width:90%; max-height:85%; object-fit:contain}
+    .lightbox-modal__close{position:absolute; top:20px; right:20px; background:none; border:none; font-size:32px; color:#fff; cursor:pointer; z-index:10000}
+    .lightbox-modal__nav{position:absolute; top:50%; transform:translateY(-50%); background:rgba(255,255,255,0.2); border:none; color:#fff; font-size:24px; cursor:pointer; padding:12px 16px; border-radius:4px}
+    .lightbox-modal__prev{left:16px}
+    .lightbox-modal__next{right:16px}
+    .lightbox-modal__counter{position:absolute; bottom:20px; left:50%; transform:translateX(-50%); background:rgba(0,0,0,0.6); color:#fff; padding:8px 12px; border-radius:4px; font-size:14px}
+    @media(max-width:720px){ .vuelos-hero{padding:20px} .vuelos-gallery img{height:180px} .lightbox-modal__nav{font-size:18px; padding:8px 12px} }
+  </style>
+</head>
+<body>
+<!-- Header (copiado de paginahome para mantener consistencia) -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <button class="menu-toggle-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <nav id="main-menu" class="main-menu" aria-hidden="true" role="navigation">
+      <button class="menu-close" aria-label="Cerrar menú">✕</button>
+      <ul class="menu-list">
+        <li><a href="paginahome.html">🏠 Home</a></li>
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🛒 Tienda Online<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu tienda online">
+            <li><a href="https://es.wallapop.com/user/francov-473397259">Primera Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Segunda Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/nuriab-470208504">Electrónica y Componentes</a></li>
+            <li><a href="casas-prefabricadas.html">Casas Prefabricadas</a></li>
+            <li><a href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746">Terrenos</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">📚 Libros<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu libros">
+                <li><a href="https://www.vinted.es/member/121968348-pacovalverde1987">📖 Libros de segunda mano</a></li>
+                <li><a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02">📘 Mi libro - El Método Pacozom</a></li>
+              </ul>
+            </li>
+            <li><a href="nft/nft.html">Tienda NFT</a></li>
+            <li><a href="https://pacozom.wordpress.com/cuidado-de-la-piel-productos-y-cremas/">Cuidado de la piel</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">Salud & Bienestar<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu salud y bienestar">
+                <li><a href="https://healthyandhappyvalverde.wordpress.com/prueba-de-pagina/">Boots</a></li>
+                <li><a href="https://healthyandhappyvalverde.wordpress.com/super-suplemento-fusion-copiar/">Fusion</a></li>
+                <li><a href="https://healthyandhappyvalverde.wordpress.com/blog-2/">Indigo</a></li>
+              </ul>
+            </li>
+            <li><a href="https://healthyandhappyvalverde.wordpress.com/home/">Zona Fitness</a></li>
+            <li><a href="#muebles">Muebles, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📚 Cursos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu cursos">
+            <li><a href="cursos/cursos.html">Curso Marketing digital</a></li>
+            <li><a href="#">Inversión Segura en Criptomonedas, Próximamente</a></li>
+            <li><a href="#">Curso de Ventas, Próximamente</a></li>
+            <li><a href="#">Curso de Branding, Próximamente</a></li>
+            <li><a href="#chatgpt">Chat GPT, Próximamente</a></li>
+            <li><a href="#potcaster">Potcaster, próximamente</a></li>
+            <li><a href="#canva">Canva, Próximamente</a></li>
+            <li><a href="#woocommerce">Venta online, woocommerce, Próximamente</a></li>
+            <li><a href="#">Creador de Páginas Web, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🎯 Servicios<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu servicios">
+            <li><a href="servicios2.html">Nuestros Servicios</a></li>
+            <li><a href="servicios2.html">Nuestros Presupuestos</a></li>
+            <li><a href="servicios-ayuda-vender.html">💰 Ayuda a Vender</a></li>
+                <li style="display: flex;"><a href="merchandising.html">🎁 Merchandising</a></li>
+                <li><a href="vuelos-dron.html">🚁 Vuelos con Dron</a></li>
+            <li><a href="#">Marketing Digital, Próximamente</a></li>
+            <li><a href="#">SEO, Próximamente</a></li>
+            <li><a href="#">Publicidad, Próximamente</a></li>
+            <li><a href="#">Gestión de Redes Sociales, Próximamente</a></li>
+            <li><a href="#">Email Marketing, Próximamente</a></li>
+            <li><a href="#">Branding, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📖 Blog<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu blog">
+            <li><a href="blog.html">Blog Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">ℹ️ Sobre Nosotros<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu sobre nosotros">
+            <li><a href="https://pacozom.wordpress.com/dondeestamosquienessomos/">¿Quiénes Somos?</a></li>
+            <li><a href="https://pacozom.wordpress.com/historia-manual-corporativo/">Historia</a></li>
+            <li><a href="https://pacozom.wordpress.com/historia-manual-corporativo/">Manual Corporativo</a></li>
+            <li><button class="menu-collab-premium" data-open-collab-modal aria-label="Colaboraciones y sinergias con Paco" role="menuitem">🤝 Colaboraciones &amp; Sinergias</button></li>
+            <li><a href="https://healthyandhappyvalverde.wordpress.com/blog/">Donación Criptomonedas</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Donación Comprando Afiliación</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📞 Contáctanos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu contáctanos">
+            <li><button class="menu-contact-premium" data-open-contact-modal aria-label="Contacto directo con Paco" role="menuitem">🚀 Contacto Directo</button></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhPK91KPSCJB4-ZLhxTHnD9JTOB9YDy7W8Dfpz0TqrMXrUQ/viewform">📬 Newsletter</a></li>
+            <li><a href="#">📋 Formulario, Próximamente</a></li>
+            <li><a href="https://t.me/+73RwEETHmWkyNzI0">💬 Grupo Telegram</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="menu-overlay" aria-hidden="true"></div>
+  </div>
+</header>
+
+<header class="vuelos-hero">
+  <div class="container">
+    <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+      <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" style="width:84px;height:84px;object-fit:contain;border-radius:10px">
+      <div>
+        <h1 style="margin:0 0 6px">Vuelos con Dron</h1>
+        <p style="margin:0;color:rgba(255,255,255,0.85)">Fotografía y vídeo aéreo profesional para inmuebles, eventos y seguimiento de obra. Pilotos certificados.</p>
+        <div class="vuelos-actions">
+          <button class="button primary" data-open-contact-modal data-contact-service="vuelos-dron">Solicitar presupuesto</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container" style="padding:28px 36px">
+  <section class="card" style="padding:18px">
+    <h2 style="color:#e3d043">Galería Aérea</h2>
+    <p style="color:#fff">Imágenes reales de vuelos con dron. Haz click para ampliar.</p>
+    <div class="vuelos-gallery" style="margin-top:12px">
+      <figure class="vuelos-gallery__item">
+        <img class="vuelos-dron-lightbox-trigger" src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/captura-de-pantalla-2026-02-06-175039.png" alt="Dron 01" loading="lazy">
+      </figure>
+      <figure class="vuelos-gallery__item">
+        <img class="vuelos-dron-lightbox-trigger" src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/captura-de-pantalla-2026-02-06-175206.png" alt="Dron 02" loading="lazy">
+      </figure>
+      <figure class="vuelos-gallery__item">
+        <img class="vuelos-dron-lightbox-trigger" src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/captura-de-pantalla-2026-02-06-175216.png" alt="Dron 03" loading="lazy">
+      </figure>
+      <figure class="vuelos-gallery__item">
+        <img class="vuelos-dron-lightbox-trigger" src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/captura-de-pantalla-2026-02-06-174155.png" alt="Dron 05" loading="lazy">
+      </figure>
+      <figure class="vuelos-gallery__item">
+        <img class="vuelos-dron-lightbox-trigger" src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/captura-de-pantalla-2026-02-06-174234.png" alt="Dron 06" loading="lazy">
+      </figure>
+      <figure class="vuelos-gallery__item">
+        <img class="vuelos-dron-lightbox-trigger" src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/copilot_20260206_175226.png" alt="Dron 07" loading="lazy">
+      </figure>
+      <figure class="vuelos-gallery__item">
+        <img class="vuelos-dron-lightbox-trigger" src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/captura-de-pantalla-2026-02-06-174247.png" alt="Dron 08" loading="lazy">
+      </figure>
+      <figure class="vuelos-gallery__item">
+        <img class="vuelos-dron-lightbox-trigger" src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/captura-de-pantalla-2026-02-06-180104.png" alt="Dron 09" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="card" style="margin-top:18px;padding:18px">
+    <h2 style="color:#e3d043">Servicios Incluidos</h2>
+    <ul>
+      <li>Fotografía aérea en alta resolución</li>
+      <li>Video 4K, montaje y corrección de color</li>
+      <li>Entregas en formatos listos para web y redes</li>
+      <li>Inspección y mapeo de obra / terrenos</li>
+      <li>Pilotos certificados y seguro de operación</li>
+    </ul>
+    <p style="margin-top:12px;color:#fff">Precios desde €120 por sesión según alcance y localización. Consulta disponibilidad y tiempos de entrega.</p>
+  </section>
+</main>
+
+<!-- Footer (copiado de blog.html para consistencia de redes) -->
+<footer class="footer">
+  <div class="container">
+    <div class="social-links footer-row" aria-label="Redes y página web de Pacozom">
+      <a class="social small-web web-left" href="paginahome.html" aria-label="Web Pacozom izquierda">
+        <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Pacozom" class="small-footer-logo" />
+      </a>
+      <div class="social-center">
+        <a class="social fb-center" href="https://www.facebook.com/profile.php?id=100093509592951" target="_blank" rel="noopener noreferrer" aria-label="Facebook Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 12C22 6.48 17.52 2 12 2S2 6.48 2 12c0 4.84 3.44 8.84 7.94 9.8v-6.93H7.9v-2.87h2.04V9.41c0-2.02 1.2-3.13 3.03-3.13.88 0 1.8.16 1.8.16v1.98h-1.01c-1 0-1.31.62-1.31 1.26v1.5h2.23l-.36 2.87h-1.87V21.8C18.56 20.84 22 16.84 22 12z" fill="#1877F2"/></svg>
+        </a>
+        <a class="social ig-center" href="https://www.instagram.com/pacozom/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919A118.66 118.66 0 0 1 12 2.163zm0 1.441c-3.143 0-3.505.012-4.73.068-2.79.128-3.975 1.31-4.103 4.103-.056 1.225-.068 1.586-.068 4.73s.012 3.505.068 4.73c.128 2.793 1.31 3.975 4.103 4.103 1.225.056 1.586.068 4.73.068 3.143 0 3.505-.012 4.73-.068 2.79-.128 3.975-1.31 4.103-4.103.056-1.225.068-1.586-.068-4.73s-.012-3.505-.068-4.73c-.128-2.793-1.31-3.975-4.103-4.103-1.225-.056-1.586-.068-4.73-.068zm0 2.882a4.51 4.51 0 1 0 0 9.02 4.51 4.51 0 0 0 0-9.02zm0 7.538a3.028 3.028 0 1 1 0-6.056 3.028 3.028 0 0 1 0 6.056zm4.908-7.167a1.08 1.08 0 1 0 0-2.16 1.08 1.08 0 0 0 0 2.16z" fill="#E1306C"/></svg>
+        </a>
+        <a class="social" href="https://www.youtube.com/channel/UCYglOKrAM95nyPqcSDPjG0Q" target="_blank" rel="noopener noreferrer" aria-label="YouTube Pacozom"><i class="fa-brands fa-youtube" style="font-size:24px;color:#FF0000"></i></a>
+        <a class="social" href="https://www.tiktok.com/@pacozom" target="_blank" rel="noopener noreferrer" aria-label="TikTok Pacozom"><i class="fa-brands fa-tiktok" style="font-size:24px;color:#000;background:#fff;padding:5px;border-radius:5px"></i></a>
+        <a class="social" href="https://es.pinterest.com/pacovalverdepealver/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest Pacozom"><i class="fa-brands fa-pinterest" style="font-size:24px;color:#E60023"></i></a>
+        <a class="social x-center" href="https://x.com/ValverdePaco" target="_blank" rel="noopener noreferrer" aria-label="X Pacozom"><img src="images/x.png" alt="X Pacozom" class="x-icon"/></a>
+        <a class="social li-center" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Pacozom"><i class="fa-brands fa-linkedin" style="font-size:24px;color:#0077b5"></i></a>
+      </div>
+      <a class="social small-web web-right" href="paginahome.html" aria-label="Web Pacozom derecha"><img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" class="small-footer-logo"/></a>
+    </div>
+    <p>© 2026 Pacozom — Vuelos con Dron. Autor: Paco Valverde</p>
+  </div>
+</footer>
+
+<!-- MODAL DE CONTACTO PARA VUELOS CON DRON -->
+<div id="contact-modal-backdrop" class="contact-modal-backdrop contact-modal-hidden" aria-hidden="true"></div>
+<div id="contact-modal-container" class="contact-modal-container contact-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+  <div class="contact-modal-box">
+    <!-- Botón cerrar -->
+    <button id="contact-modal-close" class="contact-modal-close" aria-label="Cerrar diálogo">×</button>
+
+    <!-- Header -->
+    <div class="contact-modal-header">
+      <h2 id="contact-modal-title">🚁 Vuelos con Dron</h2>
+      <p>Fotografía y vídeo aéreo profesional para inmuebles, eventos y seguimiento de obra. Pilotos certificados.</p>
+    </div>
+
+    <!-- Formulario con campo de servicio -->
+    <div class="contact-form-section">
+      <!-- Campo de servicio -->
+      <div class="contact-service-field">
+        <label for="contact-service">¿Qué tipo de grabación necesitas? <span class="required">*</span></label>
+        <select id="contact-service" class="contact-service-select" aria-label="Selecciona el tipo de servicio">
+          <option value="">-- Elige una opción --</option>
+          <option value="fotos-aereas">📸 Fotos Aéreas</option>
+          <option value="video-4k">🎥 Video 4K</option>
+          <option value="inspeccion-obra">🏗️ Inspección de Obra</option>
+          <option value="video-inmueble">🏠 Video de Inmueble</option>
+          <option value="evento">🎉 Evento/Celebración</option>
+          <option value="renders-terreno">🗺️ Renders / Mapas de Terreno</option>
+          <option value="otro">💡 Otro (especificar en mensaje)</option>
+        </select>
+      </div>
+
+      <!-- Campo de descripción adicional -->
+      <div class="contact-details-field">
+        <label for="contact-details">Cuéntame más sobre tu proyecto (opcional)</label>
+        <textarea id="contact-details" class="contact-details-textarea" placeholder="Ejemplo: Necesito video aéreo de una casa en venta en Madrid..." maxlength="200" aria-label="Detalles adicionales"></textarea>
+        <span class="char-count"><span id="char-count">0</span>/200</span>
+      </div>
+    </div>
+
+    <!-- Opciones de contacto -->
+    <div class="contact-options">
+      <!-- WhatsApp -->
+      <button class="contact-option-btn" data-contact-method="whatsapp" aria-label="Contactar por WhatsApp">
+        <div class="contact-icon">💬</div>
+        <h3>💬 WhatsApp</h3>
+        <p>Chat rápido e inmediato</p>
+      </button>
+
+      <!-- Email -->
+      <button class="contact-option-btn" data-contact-method="email" aria-label="Contactar por Email">
+        <div class="contact-icon">📧</div>
+        <h3>📧 Email</h3>
+        <p>Mensaje profesional con detalles</p>
+      </button>
+
+      <!-- Telegram -->
+      <button class="contact-option-btn" data-contact-method="telegram" aria-label="Contactar por Telegram">
+        <div class="contact-icon">✈️</div>
+        <h3>✈️ Telegram</h3>
+        <p>Contacto privado y seguro</p>
+      </button>
+    </div>
+
+    <!-- Mensaje de validación -->
+    <div id="contact-validation-msg" class="contact-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Footer con info -->
+    <div class="contact-modal-footer">
+      <p><strong>⏱️ Respuesta en 24h</strong></p>
+      <p>Estaré encantado de ayudarte con tu proyecto de vuelos con dron</p>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL LIGHTBOX PARA GALERÍA VUELOS CON DRON -->
+<div id="vuelos-dron-lightbox-modal" class="lightbox-modal" aria-hidden="true">
+  <div class="lightbox-modal__inner" role="dialog" aria-label="Visualizador de imágenes de vuelos con dron">
+    <button id="vuelos-dron-lightbox-close" class="lightbox-modal__close" aria-label="Cerrar galería">✕</button>
+    <button id="vuelos-dron-lightbox-prev" class="lightbox-modal__nav lightbox-modal__prev" aria-label="Imagen anterior">❮</button>
+    <img id="vuelos-dron-lightbox-image" src="" alt="" class="lightbox-modal__image">
+    <button id="vuelos-dron-lightbox-next" class="lightbox-modal__nav lightbox-modal__next" aria-label="Siguiente imagen">❯</button>
+    <div class="lightbox-modal__counter">
+      <span id="vuelos-dron-lightbox-current">1</span> / <span id="vuelos-dron-lightbox-total">9</span>
+    </div>
+  </div>
+</div>
+
+<!-- Scripts necesarios para modal y funcionalidad -->
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/consulta-modal.js"></script>
+<script src="js/contact-direct-modal.js"></script>
+<script src="js/collab-modal.js"></script>
+<script src="js/venta-productos-modal.js"></script>
+<script src="js/vuelos-dron-lightbox.js"></script>
+</body>
+</html>

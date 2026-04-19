@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Propuesta de Servicios Digitales — Pacozom | Redes, Email, Web</title>
+  <meta name="description" content="Servicios digitales profesionales: gestión de redes sociales, email marketing, diseño web y consultoría online. Pacozom te ayuda a crecer tu negocio en 30 días.">
+  <meta name="theme-color" content="#172f3e">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/consulta-modal.css">
+  <link rel="stylesheet" href="css/contact-direct-modal.css">
+  <!-- Fallback CSS minimal -->
+  <style>
+    body{background:#172f3e;color:#fff;font-family:Arial, Helvetica, sans-serif;margin:0;padding:18px}
+    a{color:#1e90ff}
+  </style>
+  <link rel="stylesheet" href="css/collab-modal.css">
+  <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- Tipografía: Cinzel se importa desde css/style.css -->
+  <style>
+    /* Ajustes locales para separar textos de los bordes y mejorar lectura */
+    .container{padding:36px}
+    .card{padding:22px}
+    .center-features-inner .feature{margin:12px 0}
+    @media (max-width:980px){.container{padding:20px}.card{padding:16px}}
+  </style>
+  <!-- JSON-LD Schema para SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Pacozom",
+    "description": "Servicios digitales profesionales: redes sociales, email marketing, diseño web",
+    "telephone": "+34632367168",
+    "email": "pacozom@hotmail.com",
+    "url": "https://pacozom.com",
+    "image": "https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png",
+    "sameAs": [
+      "https://www.instagram.com/pacozom/",
+      "https://www.facebook.com/profile.php?id=100093509592951",
+      "https://www.linkedin.com/in/paco-pacozom-valverde-591610280/"
+    ],
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "EUR",
+      "lowPrice": "120",
+      "highPrice": "1560"
+    }
+  }
+  </script>
+</head>
+<body>
+<!-- MENÚ RESPONSIVE CON EMOJIS - PACOZOM -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <button class="menu-toggle-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <nav id="main-menu" class="main-menu" aria-hidden="true" role="navigation">
+      <button class="menu-close" aria-label="Cerrar menú">✕</button>
+      <ul class="menu-list">
+        <li><a href="paginahome.html">🏠 Home</a></li>
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🛒 Tienda Online<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu tienda online">
+            <li><a href="https://es.wallapop.com/user/francov-473397259">Primera Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Segunda Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/nuriab-470208504">Electrónica y Componentes</a></li>
+            <li><a href="casas-prefabricadas.html">Casas Prefabricadas</a></li>
+            <li><a href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746">Terrenos</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">📚 Libros<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu libros">
+                <li><a href="https://www.vinted.es/member/121968348-pacovalverde1987">📖 Libros de segunda mano</a></li>
+                <li><a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02">📘 Mi libro - El Método Pacozom</a></li>
+              </ul>
+            </li>
+            <li><a href="nft/nft.html">Tienda NFT</a></li>
+            <li><a href="https://pacozom.wordpress.com/cuidado-de-la-piel-productos-y-cremas/">Cuidado de la piel</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">Salud & Bienestar<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu salud y bienestar">
+                <li><a href="https://healthyandhappyvalverde.wordpress.com/prueba-de-pagina/">Boots</a></li>
+                <li><a href="https://healthyandhappyvalverde.wordpress.com/super-suplemento-fusion-copiar/">Fusion</a></li>
+                <li><a href="https://healthyandhappyvalverde.wordpress.com/blog-2/">Indigo</a></li>
+              </ul>
+            </li>
+            <li><a href="https://healthyandhappyvalverde.wordpress.com/home/">Zona Fitness</a></li>
+            <li><a href="#muebles">Muebles, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📚 Cursos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu cursos">
+            <li><a href="cursos/cursos.html">Curso Marketing digital</a></li>
+            <li><a href="#">Inversión Segura en Criptomonedas, Próximamente</a></li>
+            <li><a href="#">Curso de Ventas, Próximamente</a></li>
+            <li><a href="#">Curso de Branding, Próximamente</a></li>
+            <li><a href="#chatgpt">Chat GPT, Próximamente</a></li>
+            <li><a href="#potcaster">Potcaster, próximamente</a></li>
+            <li><a href="#canva">Canva, Próximamente</a></li>
+            <li><a href="#woocommerce">Venta online, woocommerce, Próximamente</a></li>
+            <li><a href="#">Creador de Páginas Web, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🎯 Servicios<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu servicios">
+            <li><a href="servicios2.html">Nuestros Servicios</a></li>
+            <li><a href="servicios2.html">Nuestros Presupuestos</a></li>
+            <li><a href="servicios-ayuda-vender.html">💰 Ayuda a Vender</a></li>
+            <li style="display: flex;"><a href="merchandising.html">🎁 Merchandising</a></li>
+            <li><a href="vuelos-dron.html">🚁 Vuelos con Dron</a></li>
+            <li><a href="#">Marketing Digital, Próximamente</a></li>
+            <li><a href="#">SEO, Próximamente</a></li>
+            <li><a href="#">Publicidad, Próximamente</a></li>
+            <li><a href="#">Gestión de Redes Sociales, Próximamente</a></li>
+            <li><a href="#">Email Marketing, Próximamente</a></li>
+            <li><a href="#">Branding, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📖 Blog<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu blog">
+            <li><a href="blog.html">Blog Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">ℹ️ Sobre Nosotros<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu sobre nosotros">
+            <li><a href="https://pacozom.wordpress.com/dondeestamosquienessomos/">¿Quiénes Somos?</a></li>
+            <li><a href="https://pacozom.wordpress.com/historia-manual-corporativo/">Historia</a></li>
+            <li><a href="https://pacozom.wordpress.com/historia-manual-corporativo/">Manual Corporativo</a></li>
+            <li><button class="menu-collab-premium" data-open-collab-modal aria-label="Colaboraciones y sinergias con Paco" role="menuitem">🤝 Colaboraciones &amp; Sinergias</button></li>
+            <li><a href="https://healthyandhappyvalverde.wordpress.com/blog/">Donación Criptomonedas</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Donación Comprando Afiliación</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📞 Contáctanos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu contáctanos">
+            <li><button class="menu-contact-premium" data-open-contact-modal aria-label="Contacto directo con Paco" role="menuitem">🚀 Contacto Directo</button></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhPK91KPSCJB4-ZLhxTHnD9JTOB9YDy7W8Dfpz0TqrMXrUQ/viewform">📬 Newsletter</a></li>
+            <li><a href="#">📋 Formulario, Próximamente</a></li>
+            <li><a href="https://t.me/+73RwEETHmWkyNzI0">💬 Grupo Telegram</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="menu-overlay" aria-hidden="true"></div>
+  </div>
+</header>
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="brand">
+        <div class="brand-left">
+          <img class="logo" src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Logo Pacozom">
+          <div>
+            <h1>Pacozom</h1>
+            <p class="tag">Propuesta de Servicios Digitales</p>
+            <div class="brand-underline" aria-hidden="true"></div>
+          </div>
+        </div>
+  <img class="profile" src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Foto Pacozom">
+      </div>
+      <div id="countdown-top" class="countdown-wrap-top">
+        <p class="countdown-label" style="text-align: left;">Final de la oferta:</p>
+        <div class="countdown" data-date="2025-11-07T23:59:59">
+            <div class="cd-box"><span class="cd-num cd-days">0</span><span class="cd-unit">días</span></div>
+            <div class="cd-box"><span class="cd-num cd-hours">00</span><span class="cd-unit">h</span></div>
+            <div class="cd-box"><span class="cd-num cd-mins">00</span><span class="cd-unit">min</span></div>
+            <div class="cd-box"><span class="cd-num cd-secs">00</span><span class="cd-unit">s</span></div>
+        </div>
+      </div>
+      <!-- Footer textual links and countdown -->
+      <div class="meta">
+        <p><strong>Cliente:</strong> </p>
+        <p><strong>Fecha:</strong> 07/10/2025</p>
+        <p><strong>Contacto:</strong> <a class="phone" href="tel:+34632367168">+34 632 367 168</a></p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro card">
+      <h2>Propuesta de Servicios Digitales</h2>
+      <p><strong>Resumen ejecutivo:</strong> Te ofrezco un paquete integral para transformar tu presencia online en 30 días. Gestión profesional de redes sociales, email marketing optimizado y creación o rediseño de página web. Todos nuestros servicios incluyen <strong>entregables concretos, plazos realistas y precios transparentes</strong>. Sin sorpresas, solo resultados.</p>
+    </section>
+
+    <!-- Sección central con beneficios destacados (centrada) -->
+    <div style="text-align: center;"><h3>Beneficios clave</h3></div>
+    <section class="center-features">
+      <div class="container center-features-inner">
+        <div class="feature">Visibilidad rápida en 30 días</div>
+        <div class="feature">Contenidos listos para publicar</div>
+        <div class="feature">Reportes y métricas accionables</div>
+      </div>
+    </section>
+
+    <section class="prices card grid">
+      <h2>Paquetes y precios</h2>
+      <div class="price-tabs" role="tablist" aria-label="Categorías de precios">
+        <div class="price-tab-buttons">
+          <button class="price-tab-btn active" data-tab="servicios" role="tab" aria-selected="true">Servicios</button>
+          <button class="price-tab-btn" data-tab="web" role="tab" aria-selected="false">Web</button>
+          <button class="price-tab-btn" data-tab="combos" role="tab" aria-selected="false">Combos</button>
+          <button class="price-tab-btn" data-tab="extras" role="tab" aria-selected="false">Extras</button>
+        </div>
+
+        <div class="price-tab-panels">
+          <div class="price-tab-panel" data-panel="servicios">
+            <div class="price">
+              <h3>Mejora de redes sociales — 1 mes</h3>
+              <p class="amount">€550</p>
+            </div>
+            <div class="price">
+              <h3>Email marketing — 1 mes (4 envíos)</h3>
+              <p class="amount">€260</p>
+            </div>
+            <div class="price">
+              <h3>Rediseño de feed y guía visual</h3>
+              <p class="amount">€180</p>
+            </div>
+            <div class="price">
+              <h3>Logo y kit visual (paquete)</h3>
+              <p class="amount">€150</p>
+            </div>
+            <div class="price">
+              <h3>Producción Reels — por pieza</h3>
+              <p class="amount">€95 / pieza</p>
+            </div>
+            <div class="price">
+              <h3>Community management — tarifa por hora</h3>
+              <p class="amount">€25 / h</p>
+            </div>
+            <div class="price">
+              <h3>Paquetes CM (ej.)</h3>
+              <p class="amount">8 h — €200 · 20 h — €500</p>
+            </div>
+            <div class="price">
+              <h3>Gestión de anuncios (sin presupuesto de ads)</h3>
+              <p class="amount">€120 / mes</p>
+            </div>
+          </div>
+
+          <div class="price-tab-panel hidden" data-panel="web">
+            <div class="price">
+              <h3>Web Básica</h3>
+              <p class="amount">€450</p>
+            </div>
+            <div class="price">
+              <h3>Web Estándar</h3>
+              <p class="amount">€690</p>
+            </div>
+            <div class="price">
+              <h3>Web Premium</h3>
+              <p class="amount">€990</p>
+            </div>
+            <div class="price">
+              <h3>Landing page / One‑page</h3>
+              <p class="amount">€350</p>
+            </div>
+            <div class="price">
+              <h3>Tienda básica / E‑commerce ligero</h3>
+              <p class="amount">€1.200</p>
+            </div>
+            <div class="price">
+              <h3>Mantenimiento web (mensual)</h3>
+              <p class="amount">€80 / mes</p>
+            </div>
+          </div>
+
+          <div class="price-tab-panel hidden" data-panel="combos">
+            <div class="price">
+              <h3>Combo: Redes + Email</h3>
+              <p class="amount">€720</p>
+            </div>
+            <div class="price">
+              <h3>Combo: Redes + Web Básica + Email</h3>
+              <p class="amount">€1.150</p>
+            </div>
+            <div class="price">
+              <h3>Paquete Premium (completo)</h3>
+              <p class="amount">€1.560</p>
+            </div>
+          </div>
+
+          <div class="price-tab-panel hidden" data-panel="extras">
+            <div class="price">
+              <h3>Optimización SEO — Básico</h3>
+              <p class="amount">€500</p>
+            </div>
+            <div class="price">
+              <h3>Optimización SEO — Avanzado</h3>
+              <p class="amount">€700</p>
+            </div>
+            <div class="price">
+              <h3>Formularios avanzados / Integraciones</h3>
+              <p class="amount">€120</p>
+            </div>
+            <div class="price">
+              <h3>Migración de contenidos</h3>
+              <p class="amount">€250</p>
+            </div>
+            <div class="price">
+              <h3>Pack de fotografía / imágenes (shoot + edición)</h3>
+              <p class="amount">€300</p>
+            </div>
+            <div class="price">
+              <h3>Configuración Google Business / Analytics</h3>
+              <p class="amount">€120</p>
+            </div>
+            <div class="price">
+              <h3>Diseño de creatividades para anuncios (paquete)</h3>
+              <p class="amount">€200</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+    </section>
+
+    <!-- Calculadora movida más abajo (se insertará justo encima de Condiciones) -->
+
+    <section class="details card">
+      <h2>Detalle: Paquete Profesional de Redes Sociales — 1 mes</h2>
+      <p>Objetivo: actualizar la bio, optimizar el feed y gestionar contenido durante 30 días para aumentar visibilidad y engagement.</p>
+      <h4>Entregables</h4>
+      <ul>
+        <li>Auditoría rápida (1 página) con 3–5 acciones prioritarias.</li>
+        <li>Bio optimizada (2 variantes).</li>
+        <li>Calendario de contenidos: 12 posts feed + 8 stories/reels.</li>
+        <li>Diseños listos para publicar: 12 posts + 3 piezas destacadas.</li>
+        <li>Copys SEO/engagement, hashtags y CTA para cada publicación.</li>
+        <li>Programación en la plataforma (ej. Meta Business Suite) y publicación.</li>
+        <li>Informes: inicial, intermedio (2 semanas) y final (4 semanas).</li>
+      </ul>
+  <p><strong>Tiempo de entrega:</strong> 14–25 días desde recepción de materiales. Soporte y programación activa: 30 días. Precio: <span class="price-inline">€550</span>.</p>
+      <h4>Requisitos para empezar</h4>
+      <ul>
+        <li>Acceso de publicación o rol de administrador</li>
+        <li>6–10 imágenes; logo; 3 mensajes clave; contacto para aprobaciones.</li>
+      </ul>
+      <h4>Optimización de SEO — explicación y precio</h4>
+      <p>Optimización de página web en SEO significa trabajar la estructura, contenidos y factores técnicos de la web para que los motores de búsqueda la encuentren y posicionen mejor. Incluye mejora de títulos y descripciones, velocidad, etiquetas H, enlaces internos, imágenes optimizadas, sitemap y configuración para indexación.</p>
+  <p><strong>Precio estimado:</strong> entre <span class="price-inline">€500</span> y <span class="price-inline">€700</span> (dependiendo del tamaño y estado actual del sitio).</p>
+    </section>
+
+    <section class="details card">
+      <h2>Detalle: Email marketing — 1 mes (4 envíos)</h2>
+      <p>Objetivo: 4 envíos mensuales (newsletter, promoción, recordatorio y contenido de valor), optimizados para apertura y conversión.</p>
+      <h4>Entregables</h4>
+      <ul>
+        <li>Estrategia y calendario.</li>
+        <li>4 plantillas responsive adaptadas a la marca (HTML).</li>
+        <li>4 copys optimizados.</li>
+        <li>Prueba A/B de asunto en 1 envío.</li>
+        <li>Setup en plataforma (Mailchimp/Sendinblue/Flodesk/Brevo/MailerLite/Klaviyo).</li>
+        <li>Informe mensual de KPIs.</li>
+      </ul>
+  <p><strong>Tiempo de entrega:</strong> 12–22 días. <strong>Precio:</strong> <span class="price-inline">€260</span>.</p>
+    </section>
+
+
+    <section class="details card">
+      <h2>Detalle: Creación de página web — opciones</h2>
+      <div class="web-options">
+        <article>
+          <h4>Web Básica — <span class="price-inline">€450</span></h4>
+          <p>Incluye: WordPress/Webflow/HTML; plantilla personalizada; hasta 4 páginas (Home, Servicios, Sobre mí, Contacto); formulario; SEO on‑page básico; responsive; 1 revisión. Plazo: 14–25 días.</p>
+        </article>
+        <article>
+          <h4>Web Estándar — <span class="price-inline">€690</span></h4>
+          <p>Incluye: todo lo del Básico + blog (setup); Google Analytics; optimización básica de velocidad; hasta 7 páginas; 2 revisiones; redacción de hasta 6 secciones. Plazo: 17–33 días.</p>
+        </article>
+        <article>
+          <h4>Web Premium — <span class="price-inline">€990</span></h4>
+          <p>Incluye: todo lo del Estándar + tienda ligera o sistema de reservas; integración con email marketing; formularios avanzados; mapa de conversión; 4 revisiones; manual de uso; SEO inicial y checklist de lanzamiento. Plazo: 21–45 días.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="extras card">
+      <h2>Servicios adicionales</h2>
+      <ul>
+  <li>Rediseño de feed y guía visual: <span class="price-inline">€180</span></li>
+  <li>Logo y kit visual (paquete intermedio): <span class="price-inline">€150</span></li>
+  <li>Producción Reels profesionales: <span class="price-inline">€95</span> / pieza</li>
+  <li>Community management: <span class="price-inline">€25</span> / hora</li>
+  <li>Gestión de anuncios (sin presupuesto de ads): <span class="price-inline">€120</span> / mes</li>
+      </ul>
+
+      <h4>Community Management — qué incluye</h4>
+      <p>Qué hace un Community Manager (CM): gestiona el día a día de la comunidad en redes: responde mensajes y comentarios, filtra leads, modera conversaciones, publica y adapta contenido, analiza interacciones y aplica ajustes rápidos para mejorar engagement.</p>
+  <p>Ejemplo de uso por paquete: 8 h/mes (<span class="price-inline">€200</span>) para gestión básica; 20 h/mes (<span class="price-inline">€500</span>) para gestión completa.</p>
+    </section>
+
+    <!-- placeholder central eliminado para ocupar todo el ancho -->
+
+    <!-- Calculadora antigua eliminada (reemplazada por la central) -->
+
+    <!-- Mover Condiciones fuera del centro y colocarlas aquí, justo después de los paquetes -->
+    <!-- Inserto la calculadora justo encima de Condiciones -->
+    <section class="calculator-center card">
+      <div class="calculator-inner">
+        <div class="countdown-wrap">
+          <div class="countdown" data-date="2025-11-07T23:59:59" aria-live="polite">
+            <div class="cd-box"><span class="cd-num cd-days">0</span><span class="cd-unit">días</span></div>
+            <div class="cd-box"><span class="cd-num cd-hours">00</span><span class="cd-unit">horas</span></div>
+            <div class="cd-box"><span class="cd-num cd-mins">00</span><span class="cd-unit">min</span></div>
+            <div class="cd-box"><span class="cd-num cd-secs">00</span><span class="cd-unit">seg</span></div>
+          </div>
+        </div>
+        <h3>Calcula tu paquete</h3>
+        <p class="sub">Selecciona los servicios que quieres incluir y ajusta cantidades.</p>
+
+        <div class="tabs">
+          <div class="tab-buttons">
+            <button class="tab-btn active" data-tab="servicios">Servicios</button>
+            <button class="tab-btn" data-tab="combos">Combos</button>
+            <button class="tab-btn" data-tab="extras">Extras</button>
+          </div>
+
+          <div class="tab-panels">
+            <div class="tab-panel" data-panel="servicios">
+              <label><input type="checkbox" class="pkg" data-price="550" data-name="Mejora de redes"> Mejora de redes — <span class="price-inline">€550</span></label>
+              <label><input type="checkbox" class="pkg" data-price="260" data-name="Email marketing"> Email marketing — <span class="price-inline">€260</span></label>
+              <label><input type="checkbox" class="pkg" data-price="450" data-name="Web Básica"> Web Básica — <span class="price-inline">€450</span></label>
+              <label><input type="checkbox" class="pkg" data-price="690" data-name="Web Estándar"> Web Estándar — <span class="price-inline">€690</span></label>
+              <label><input type="checkbox" class="pkg" data-price="990" data-name="Web Premium"> Web Premium — <span class="price-inline">€990</span></label>
+              <label><input type="checkbox" class="pkg" data-price="180" data-name="Rediseño de feed"> Rediseño de feed y guía visual — <span class="price-inline">€180</span></label>
+              <label><input type="checkbox" class="pkg" data-price="150" data-name="Logo y kit visual"> Logo y kit visual — <span class="price-inline">€150</span></label>
+              <label><input type="checkbox" class="pkg" data-price="120" data-name="Gestión de anuncios"> Gestión de anuncios — <span class="price-inline">€120</span></label>
+            </div>
+
+            <div class="tab-panel hidden" data-panel="combos">
+              <label><input type="checkbox" class="pkg" data-price="720" data-name="Redes + Email"> Redes + Email — <span class="price-inline">€720</span></label>
+              <label><input type="checkbox" class="pkg" data-price="1150" data-name="Redes + Web Básica + Email"> Redes + Web Básica + Email — <span class="price-inline">€1.150</span></label>
+              <label><input type="checkbox" class="pkg" data-price="1560" data-name="Paquete Premium"> Paquete Premium — <span class="price-inline">€1.560</span></label>
+            </div>
+
+            <div class="tab-panel hidden" data-panel="extras">
+              <label>Producción Reels — <input type="number" min="0" value="0" class="qty" data-unit-price="95" data-name="Reels"> <span class="price-inline">€95 / pieza</span></label>
+              <label>Community management (h) — <input type="number" min="0" value="0" class="qty" data-unit-price="25" data-name="Community management"> <span class="price-inline">€25 / h</span></label>
+              <label>Optimización SEO: 
+                <select id="seoSelect" data-name="Optimización SEO">
+                  <option value="0">-- No incluir --</option>
+                  <option value="500">SEO Básico — €500</option>
+                  <option value="700">SEO Avanzado — €700</option>
+                </select>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="total-row">Total estimado: <strong id="total">€0</strong></div>
+        <div class="calc-cta">
+          <button class="calc-contact-btn whatsapp-btn" data-method="whatsapp" aria-label="Enviar por WhatsApp">
+            <span class="btn-icon">💬</span>
+            <span class="btn-label">WhatsApp</span>
+          </button>
+          <button class="calc-contact-btn email-btn" data-method="email" aria-label="Enviar por Email">
+            <span class="btn-icon">📧</span>
+            <span class="btn-label">Email</span>
+          </button>
+          <button class="calc-contact-btn telegram-btn" data-method="telegram" aria-label="Enviar por Telegram">
+            <span class="btn-icon">✈️</span>
+            <span class="btn-label">Telegram</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="conditions card">
+      <h2>Condiciones, garantías y notas finales</h2>
+      <ul>
+        <li>Los plazos empiezan una vez que recibo todos los materiales y accesos.</li>
+        <li>Revisiones incluidas según cada paquete; cambios extra se presupuestan aparte.</li>
+        <li>Se recomienda que el cliente mantenga la titularidad del dominio y hosting; puedo gestionar si se acuerda.</li>
+        <li>Facturación: transferencia bancaria, Bizum o PayPal según preferencia.</li>
+      
+      <p class="payment-terms"><strong>Condición de pago:</strong> 40% reserva — 40% entrega intermedia — 20% final.</p>
+      <div class="countdown-wrap">
+          <div class="countdown" data-date="2025-11-07T23:59:59" aria-live="polite">
+            <div class="cd-box"><span class="cd-num cd-days">0</span><span class="cd-unit">días</span></div>
+            <div class="cd-box"><span class="cd-num cd-hours">00</span><span class="cd-unit">horas</span></div>
+            <div class="cd-box"><span class="cd-num cd-mins">00</span><span class="cd-unit">min</span></div>
+            <div class="cd-box"><span class="cd-num cd-secs">00</span><span class="cd-unit">seg</span></div>
+          </div>
+        </div>
+      <p class="validity-text"><strong>Validez de la propuesta:</strong> Esta propuesta es válida por 30 días desde la fecha indicada (hasta el 07/11/2025). Tras ese periodo los precios y plazos podrán ser revisados o cambiados.</p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="social-links footer-row" aria-label="Redes y página web de Pacozom">
+        <!-- Left web link (Instagram photo as left image) -->
+        <a class="social small-web web-left" href="paginahome.html" target="_blank" rel="noopener noreferrer" aria-label="Web Pacozom izquierda">
+          <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Pacozom" class="small-footer-logo" />
+        </a>
+
+        <!-- Center social icons: Facebook + Instagram -->
+        <div class="social-center">
+          <a class="social fb-center" href="https://www.facebook.com/profile.php?id=100093509592951" target="_blank" rel="noopener noreferrer" aria-label="Facebook Pacozom">
+            <!-- Facebook SVG -->
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M22 12C22 6.48 17.52 2 12 2S2 6.48 2 12c0 4.84 3.44 8.84 7.94 9.8v-6.93H7.9v-2.87h2.04V9.41c0-2.02 1.2-3.13 3.03-3.13.88 0 1.8.16 1.8.16v1.98h-1.01c-1 0-1.31.62-1.31 1.26v1.5h2.23l-.36 2.87h-1.87V21.8C18.56 20.84 22 16.84 22 12z" fill="#1877F2"/>
+            </svg>
+          </a>
+          <a class="social ig-center" href="https://www.instagram.com/pacozom/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pacozom">
+            <!-- Instagram SVG -->
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919A118.66 118.66 0 0 1 12 2.163zm0 1.441c-3.143 0-3.505.012-4.73.068-2.79.128-3.975 1.31-4.103 4.103-.056 1.225-.068 1.586-.068 4.73s.012 3.505.068 4.73c.128 2.793 1.31 3.975 4.103 4.103 1.225.056 1.586.068 4.73.068 3.143 0 3.505-.012 4.73-.068 2.79-.128 3.975-1.31 4.103-4.103.056-1.225.068-1.586-.068-4.73s-.012-3.505-.068-4.73c-.128-2.793-1.31-3.975-4.103-4.103-1.225-.056-1.586-.068-4.73-.068zm0 2.882a4.51 4.51 0 1 0 0 9.02 4.51 4.51 0 0 0 0-9.02zm0 7.538a3.028 3.028 0 1 1 0-6.056 3.028 3.028 0 0 1 0 6.056zm4.908-7.167a1.08 1.08 0 1 0 0-2.16 1.08 1.08 0 0 0 0 2.16z" fill="#E1306C"/>
+            </svg>
+          </a>
+          <a class="social" href="https://www.youtube.com/channel/UCYglOKrAM95nyPqcSDPjG0Q" target="_blank" rel="noopener noreferrer" aria-label="YouTube Pacozom">
+            <i class="fa-brands fa-youtube" style="font-size: 24px; color: #FF0000;"></i>
+          </a>
+          <a class="social" href="https://www.tiktok.com/@pacozom" target="_blank" rel="noopener noreferrer" aria-label="TikTok Pacozom">
+            <i class="fa-brands fa-tiktok" style="font-size: 24px; color: #000000; background-color: white; padding: 5px; border-radius: 5px;"></i>
+          </a>
+          <a class="social" href="https://es.pinterest.com/pacovalverdepealver/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest Pacozom">
+            <i class="fa-brands fa-pinterest" style="font-size: 24px; color: #E60023;"></i>
+          </a>
+          <a class="social x-center" href="https://x.com/ValverdePaco" target="_blank" rel="noopener noreferrer" aria-label="X Pacozom">
+            <!-- Icono X como imagen subida por el usuario -->
+            <img src="images/x.png" alt="X Pacozom" class="x-icon" />
+          </a>
+          <a class="social li-center" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Pacozom">
+            <i class="fa-brands fa-linkedin" style="font-size: 24px; color: #0077b5;"></i>
+          </a>
+        </div>
+
+        <!-- Right web link (logo) -->
+        <a class="social small-web web-right" href="paginahome.html" target="_blank" rel="noopener noreferrer" aria-label="Web Pacozom derecha">
+          <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" class="small-footer-logo" />
+        </a>
+      </div>
+     
+
+      <p>© 2025 Pacozom — Propuesta profesional. Autor: Paco Valverde</p>
+    </div>
+  </footer>
+
+
+  <!-- ===== MODAL DE COLABORACIONES ===== -->
+  <div id="collab-modal-backdrop" class="collab-modal-backdrop collab-modal-hidden" aria-hidden="true"></div>
+  <div id="collab-modal-container" class="collab-modal-container collab-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="collab-modal-title">
+    <div class="collab-modal-box">
+      <!-- Botón cerrar -->
+      <button id="collab-modal-close" class="collab-modal-close" aria-label="Cerrar diálogo">×</button>
+
+      <!-- Header -->
+      <div class="collab-modal-header">
+        <h2 id="collab-modal-title">🤝 Colaboremos Juntos</h2>
+        <p>Cuéntame tu propuesta de colaboración y elige cómo quieres contactarme</p>
+      </div>
+
+      <!-- Formulario -->
+      <div class="collab-form-section">
+        <!-- Campo de tipo de colaboración -->
+        <div class="collab-type-field">
+          <label for="collab-type">Tipo de Colaboración <span class="required">*</span></label>
+          <select id="collab-type" class="collab-type-select" aria-label="Selecciona el tipo de colaboración">
+            <option value="">-- Elige una opción --</option>
+            <option value="podcast-entrevista">🎙️ Podcast/Entrevista</option>
+            <option value="affiliate-programa">💰 Programa Afiliado</option>
+            <option value="contenido-colaborativo">📝 Contenido Colaborativo</option>
+            <option value="alianza-estrategica">🏢 Alianza Estratégica</option>
+            <option value="evento-conferencia">🎤 Evento/Conferencia</option>
+            <option value="producto-conjunto">🛍️ Producto Conjunto</option>
+            <option value="otro-propuesta">✨ Otra Propuesta</option>
+          </select>
+        </div>
+
+        <!-- Campo de detalles -->
+        <div class="collab-details-field">
+          <label for="collab-details">Cuéntame más sobre tu propuesta (opcional)</label>
+          <textarea id="collab-details" class="collab-details-textarea" placeholder="Comparte los detalles de tu propuesta de colaboración..." maxlength="300" aria-label="Detalles de colaboración"></textarea>
+          <span class="char-count"><span id="collab-char-count">0</span>/300</span>
+        </div>
+      </div>
+
+      <!-- Opciones de contacto -->
+      <div class="collab-options two-col">
+        <!-- WhatsApp -->
+        <button class="collab-option-btn" data-collab-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="collab-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Mensaje rápido</p>
+        </button>
+
+        <!-- Email -->
+        <button class="collab-option-btn" data-collab-method="email" aria-label="Contactar por Email">
+          <div class="collab-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Propuesta formal</p>
+        </button>
+
+        <!-- Telegram -->
+        <button class="collab-option-btn" data-collab-method="telegram" aria-label="Contactar por Telegram">
+          <div class="collab-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Chat privado</p>
+        </button>
+      </div>
+
+      <!-- Mensaje de validación -->
+      <div id="collab-validation-msg" class="collab-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Footer con info -->
+      <div class="collab-modal-footer">
+        <p><strong>⚡ Me encanta colaborar</strong></p>
+        <p>Exploremos oportunidades juntos para crear algo genial</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MODAL DE CONTACTO DIRECTO (Premium Mejorado) ===== -->
+  <div id="contact-modal-backdrop" class="contact-modal-backdrop contact-modal-hidden" aria-hidden="true"></div>
+  <div id="contact-modal-container" class="contact-modal-container contact-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="contact-modal-box">
+      <!-- Botón cerrar -->
+      <button id="contact-modal-close" class="contact-modal-close" aria-label="Cerrar diálogo">×</button>
+
+      <!-- Header -->
+      <div class="contact-modal-header">
+        <h2 id="contact-modal-title">¿Cómo puedo ayudarte?</h2>
+        <p>Cuéntame primero en qué puedo ayudarte, luego elige tu método de contacto preferido</p>
+      </div>
+
+      <!-- Formulario con campo de servicio -->
+      <div class="contact-form-section">
+        <!-- Campo de servicio -->
+        <div class="contact-service-field">
+          <label for="contact-service">¿En qué necesitas ayuda? <span class="required">*</span></label>
+          <select id="contact-service" class="contact-service-select" aria-label="Selecciona el tipo de servicio">
+            <option value="">-- Elige una opción --</option>
+            <option value="tienda-online">🛒 Tienda Online</option>
+            <option value="marketing-digital">📱 Marketing Digital</option>
+            <option value="mentoria">🎓 Mentoría y Consultoría</option>
+            <option value="cursos">📚 Cursos y Formación</option>
+            <option value="branding">🎨 Branding y Diseño</option>
+            <option value="seo">🔍 SEO y Posicionamiento</option>
+            <option value="redes-sociales">📲 Redes Sociales</option>
+            <option value="otro">💡 Otro (especificar en mensaje)</option>
+          </select>
+        </div>
+
+        <!-- Campo de descripción adicional -->
+        <div class="contact-details-field">
+          <label for="contact-details">Cuéntame más (opcional)</label>
+          <textarea id="contact-details" class="contact-details-textarea" placeholder="Ejemplo: Quiero crear una tienda online para vender cursos..." maxlength="200" aria-label="Detalles adicionales"></textarea>
+          <span class="char-count"><span id="char-count">0</span>/200</span>
+        </div>
+      </div>
+
+      <!-- Opciones de contacto -->
+      <div class="contact-options">
+        <!-- WhatsApp -->
+        <button class="contact-option-btn" data-contact-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="contact-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Chat rápido e inmediato</p>
+        </button>
+
+        <!-- Email -->
+        <button class="contact-option-btn" data-contact-method="email" aria-label="Contactar por Email">
+          <div class="contact-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Mensaje profesional con detalles</p>
+        </button>
+
+        <!-- Telegram -->
+        <button class="contact-option-btn" data-contact-method="telegram" aria-label="Contactar por Telegram">
+          <div class="contact-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Contacto privado y seguro</p>
+        </button>
+      </div>
+
+      <!-- Mensaje de validación -->
+      <div id="contact-validation-msg" class="contact-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Footer con info -->
+      <div class="contact-modal-footer">
+        <p><strong>⏱️ Respuesta en 24h</strong></p>
+        <p>Estaré encantado de ayudarte a escalar tu negocio digital</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox modal para ampliar imágenes del carrusel -->
+  <div id="image-modal" class="image-modal" aria-hidden="true" hidden>
+    <div class="image-modal-backdrop" id="image-modal-backdrop"></div>
+    <div class="image-modal-content" role="dialog" aria-modal="true">
+      <button class="image-modal-close" id="image-modal-close" aria-label="Cerrar imagen">×</button>
+      <button class="image-modal-prev image-modal-nav" id="image-modal-prev" aria-label="Imagen anterior">‹</button>
+      <button class="image-modal-next image-modal-nav" id="image-modal-next" aria-label="Siguiente imagen">›</button>
+      <figure>
+        <img id="image-modal-img" src="" alt="Imagen ampliada" />
+        <figcaption id="image-modal-caption"></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/consulta-modal.js"></script>
+  <script src="js/contact-direct-modal.js"></script>
+  <script src="js/merchandising-modal.js"></script>
+  <script src="js/collab-modal.js"></script>
+  <script src="js/calculadora-contacto.js"></script>
+  <!-- Script oficial de Pinterest: renderiza widgets (perfil, tableros, pins) -->
+  <script async defer src="https://assets.pinterest.com/js/pinit.js"></script>
+</body>
+</html>

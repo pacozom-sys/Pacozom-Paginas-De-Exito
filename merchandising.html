@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Merchandising Personalizado — Pacozom</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/consulta-modal.css">
+  <link rel="stylesheet" href="css/contact-direct-modal.css">
+  <link rel="stylesheet" href="css/merchandise-lightbox.css">
+  <!-- Fallback CSS minimal -->
+  <style>
+    body{background:#172f3e;color:#fff;font-family:Arial, Helvetica, sans-serif;margin:0;padding:18px}
+    a{color:#1e90ff}
+  </style>
+  <link rel="stylesheet" href="css/collab-modal.css">
+  <link rel="stylesheet" href="css/select-styles.css">
+  <link rel="stylesheet" href="css/merchandising-cards.css">
+  <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- Tipografía: Cinzel se importa desde css/style.css -->
+</head>
+<body>
+<!-- MENÚ RESPONSIVE CON EMOJIS - PACOZOM -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <button class="menu-toggle-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <nav id="main-menu" class="main-menu" aria-hidden="true" role="navigation">
+      <button class="menu-close" aria-label="Cerrar menú">✕</button>
+      <ul class="menu-list">
+        <li><a href="paginahome.html">🏠 Home</a></li>
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🛒 Tienda Online<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu tienda online">
+            <li><a href="https://es.wallapop.com/user/francov-473397259">Primera Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Segunda Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/nuriab-470208504">Electrónica y Componentes</a></li>
+            <li><a href="casas-prefabricadas.html">Casas Prefabricadas</a></li>
+            <li><a href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746">Terrenos</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">📚 Libros<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu libros">
+                <li><a href="https://www.vinted.es/member/121968348-pacovalverde1987">📖 Libros de segunda mano</a></li>
+                <li><a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02">📘 Mi libro - El Método Pacozom</a></li>
+              </ul>
+            </li>
+            <li><a href="nft/nft.html">Tienda NFT</a></li>
+            <li><a href="https://pacozom.wordpress.com/cuidado-de-la-piel-productos-y-cremas/">Cuidado de la piel</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">Salud & Bienestar<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu salud y bienestar">
+                <li><a href="https://healthyandhappyvalverde.wordpress.com/prueba-de-pagina/">Boots</a></li>
+                <li><a href="https://healthyandhappyvalverde.wordpress.com/super-suplemento-fusion-copiar/">Fusion</a></li>
+                <li><a href="https://healthyandhappyvalverde.wordpress.com/blog-2/">Indigo</a></li>
+              </ul>
+            </li>
+            <li><a href="https://healthyandhappyvalverde.wordpress.com/home/">Zona Fitness</a></li>
+            <li><a href="#muebles">Muebles, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📚 Cursos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu cursos">
+            <li><a href="cursos/cursos.html">Curso Marketing digital</a></li>
+            <li><a href="#">Inversión Segura en Criptomonedas, Próximamente</a></li>
+            <li><a href="#">Curso de Ventas, Próximamente</a></li>
+            <li><a href="#">Curso de Branding, Próximamente</a></li>
+            <li><a href="#chatgpt">Chat GPT, Próximamente</a></li>
+            <li><a href="#potcaster">Potcaster, próximamente</a></li>
+            <li><a href="#canva">Canva, Próximamente</a></li>
+            <li><a href="#woocommerce">Venta online, woocommerce, Próximamente</a></li>
+            <li><a href="#">Creador de Páginas Web, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🎯 Servicios<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu servicios">
+            <li><a href="servicios2.html">Nuestros Servicios</a></li>
+            <li><a href="servicios2.html">Nuestros Presupuestos</a></li>
+            <li><a href="servicios-ayuda-vender.html">💰 Ayuda a Vender</a></li>
+            <li style="display: flex;"><a href="merchandising.html">🎁 Merchandising</a></li>
+            <li><a href="vuelos-dron.html">🚁 Vuelos con Dron</a></li>
+            <li><a href="#">Marketing Digital, Próximamente</a></li>
+            <li><a href="#">SEO, Próximamente</a></li>
+            <li><a href="#">Publicidad, Próximamente</a></li>
+            <li><a href="#">Gestión de Redes Sociales, Próximamente</a></li>
+            <li><a href="#">Email Marketing, Próximamente</a></li>
+            <li><a href="#">Branding, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📖 Blog<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu blog">
+            <li><a href="blog.html">Blog Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">ℹ️ Sobre Nosotros<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu sobre nosotros">
+            <li><a href="https://pacozom.wordpress.com/dondeestamosquienessomos/">¿Quiénes Somos?</a></li>
+            <li><a href="https://pacozom.wordpress.com/historia-manual-corporativo/">Historia</a></li>
+            <li><a href="https://pacozom.wordpress.com/historia-manual-corporativo/">Manual Corporativo</a></li>
+            <li><button class="menu-collab-premium" data-open-collab-modal aria-label="Colaboraciones y sinergias con Paco" role="menuitem">🤝 Colaboraciones &amp; Sinergias</button></li>
+            <li><a href="https://healthyandhappyvalverde.wordpress.com/blog/">Donación Criptomonedas</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Donación Comprando Afiliación</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📞 Contáctanos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu contáctanos">
+            <li><button class="menu-contact-premium" data-open-contact-modal aria-label="Contacto directo con Paco" role="menuitem">🚀 Contacto Directo</button></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhPK91KPSCJB4-ZLhxTHnD9JTOB9YDy7W8Dfpz0TqrMXrUQ/viewform">📬 Newsletter</a></li>
+            <li><a href="#">📋 Formulario, Próximamente</a></li>
+            <li><a href="https://t.me/+73RwEETHmWkyNzI0">💬 Grupo Telegram</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="menu-overlay" aria-hidden="true"></div>
+  </div>
+</header>
+
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="brand">
+        <!-- Logo izquierdo -->
+        <img class="logo-left" src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Logo Pacozom izquierda">
+
+        <!-- Centro: título y tagline centrados -->
+        <div class="brand-center">
+          <h1>🎁 Merchandising</h1>
+          <p class="tag" style="color: var(--accent);">Personaliza tu marca con productos únicos</p>
+          <p class="brand-desc">Camisetas, gorras, bolsas, tazas y mucho más. Diseñamos e imprimimos tu merchandising con la máxima calidad para potenciar tu marca.</p>
+          <div class="brand-underline" aria-hidden="true"></div>
+        </div>
+
+        <!-- Icono derecho -->
+        <img class="logo-right" src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Logo Pacozom derecha">
+      </div>
+    </div>
+  </header>
+
+  <!-- Sección: Merchandising Info -->
+  <section id="quien-soy" class="container about-section">
+    <div class="about-inner">
+      <div class="about-text">
+        <h2>Potencia tu marca con Merchandising Personalizado</h2>
+        <p>Tu marca merece ser vista. El merchandising es una herramienta poderosa para fidelizar clientes, aumentar tu visibilidad y generar ingresos adicionales. En Pacozom diseñamos e imprimimos productos de alta calidad que representan tu marca al máximo nivel.</p>
+      </div>
+    </div>
+  </section>
+
+    <main class="container">
+      <!-- SECCIÓN: Por qué Merchandising -->
+      <section id="beneficios-merch" class="container about-section">
+        <div class="about-inner">
+          <div class="about-text">
+            <h3><span class="text-amarillo">¿Por qué invertir en Merchandising?</span></h3>
+            <ul class="about-list">
+              <li class="has-tooltip">🎯 Aumenta la visibilidad de tu marca
+                <span class="tooltip">Cada vez que alguien usa tu merchandising, está publicitándote. Es marketing sin coste permanente.</span>
+              </li>
+              <li class="has-tooltip">💎 Crea conexión emocional con tus clientes
+                <span class="tooltip">Un producto físico genera un vínculo más profundo que un simple servicio digital.</span>
+              </li>
+              <li class="has-tooltip">💰 Genera ingresos adicionales
+                <span class="tooltip">Vende tus productos de merchandising y suma nuevas fuentes de ingreso a tu negocio.</span>
+              </li>
+              <li class="has-tooltip">🔄 Fideliza a tu comunidad
+                <span class="tooltip">Los clientes felices con tu merch se convierten en embajadores de tu marca.</span>
+              </li>
+            </ul>
+
+            <h4><span class="text-amarillo">Qué Ofrecemos</span></h4>
+            <p>Trabajamos con proveedores de calidad para ofrecerte:</p>
+            <ul class="about-list">
+              <li class="has-tooltip">👕 Ropa: Camisetas, polos, sudaderas, chaquetas
+                <span class="tooltip">Diferentes materiales, colores y tallas. Impresión directa al tejido o bordado de alta calidad.</span>
+              </li>
+              <li class="has-tooltip">🧢 Accesorios: Gorras, sombreros, bolsas, mochilas
+                <span class="tooltip">Complementos perfectos para expandir tu línea de merchandising.</span>
+              </li>
+              <li class="has-tooltip">☕ Artículos del hogar: Tazas, vasos, botellas, alfombrillas
+                <span class="tooltip">Productos funcionales que tus clientes usan a diario y ven tu marca constantemente.</span>
+              </li>
+              <li class="has-tooltip">⭐ Extras: Chapas, pulseras, stickers, libretas
+                <span class="tooltip">Detalles pequeños pero impactantes para acompañar tus compras principales.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    <!-- SECCIÓN: Galería de Ejemplos Premium -->
+    <section id="galeria-ejemplos" class="container gallery-showcase-section">
+      <div class="gallery-showcase-inner">
+        <div class="gallery-showcase-header">
+          <h3><span class="text-amarillo">✨ Ejemplos de Nuestro Trabajo</span></h3>
+          <p>Estos son algunos de nuestros proyectos de merchandising. Cada uno diseñado con precisión y fabricado con excelencia.</p>
+        </div>
+
+        <div class="gallery-showcase-grid">
+          <!-- Galería Item 1 -->
+          <div class="gallery-showcase-item">
+            <div class="gallery-showcase-image-wrapper">
+              <img 
+                src="images/paginamerchandaising/nanobananas-1769514496596.png" 
+                alt="Diseño profesional de merchandising personalizado - Nanobananas"
+                class="gallery-showcase-image merchandise-lightbox-trigger"
+                loading="lazy"
+                role="button"
+                tabindex="0"
+                aria-label="Ampliar imagen - Branding Premium"
+              >
+              <div class="gallery-showcase-overlay">
+                <p class="gallery-showcase-label">Branding Premium</p>
+              </div>
+            </div>
+            <div class="gallery-showcase-content">
+              <h4>Diseño Corporativo Personalizado</h4>
+              <p>Creamos identidades visuales únicas que transmiten la esencia de tu marca. Cada detalle cuenta para causar impacto.</p>
+              <ul class="gallery-showcase-features">
+                <li>✓ Diseño personalizado</li>
+                <li>✓ Alta definición</li>
+                <li>✓ Colores vibrantes</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Galería Item 2 -->
+          <div class="gallery-showcase-item">
+            <div class="gallery-showcase-image-wrapper">
+              <img 
+                src="images/paginamerchandaising/nanobananas-1769514764331.png" 
+                alt="Producción de merchandising de calidad - Nanobananas Premium"
+                class="gallery-showcase-image merchandise-lightbox-trigger"
+                loading="lazy"
+                role="button"
+                tabindex="0"
+                aria-label="Ampliar imagen - Calidad Premium"
+              >
+              <div class="gallery-showcase-overlay">
+                <p class="gallery-showcase-label">Calidad Premium</p>
+              </div>
+            </div>
+            <div class="gallery-showcase-content">
+              <h4>Producción de Alta Calidad</h4>
+              <p>Materiales seleccionados y técnicas de impresión de última generación para garantizar productos que duran y lucen espectaculares.</p>
+              <ul class="gallery-showcase-features">
+                <li>✓ Materiales premium</li>
+                <li>✓ Durabilidad garantizada</li>
+                <li>✓ Atención al detalle</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Tarjetas de Visita — Diseño & Impresión -->
+    <section id="tarjetas-visita" class="container cards-showcase-section">
+      <div class="cards-showcase-inner">
+        <div class="cards-showcase-header">
+          <h3><span class="text-amarillo">🎴 Tarjetas de Visita Profesionales</span></h3>
+          <p>Diseño y producción de tarjetas de visita para emprendedores y negocios. Personalizadas para tus dos marcas: <strong>Pacozom</strong> (marketing) y <strong>Healthy &amp; Happy Valverde</strong> (salud y bienestar).</p>
+        </div>
+
+        <div class="cards-showcase-grid">
+          <!-- Card A: Pacozom -->
+          <article class="card-item" itemscope itemtype="https://schema.org/Service">
+            <figure class="card-figure">
+              <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/whatsapp-image-2026-02-06-at-13.29.34wegwegy.jpeg" alt="Tarjeta Pacozom - diseño marketing" class="card-image" loading="lazy">
+              <figcaption class="card-caption">Tarjeta Pacozom</figcaption>
+            </figure>
+            <div class="card-body">
+              <h4 class="card-title">Tarjeta Profesional — Pacozom</h4>
+              <p class="card-desc">Diseño orientado a servicios de marketing digital: limpio, con identidad visual reconocible y datos de contacto optimizados para conversión.</p>
+              <ul class="card-features">
+                <li>✓ Logo y paleta aplicados</li>
+                <li>✓ Formato 85×55 mm listo para impresión</li>
+                <li>✓ Impresión en papel premium a elección</li>
+              </ul>
+              <div class="card-actions">
+                <button class="button primary" data-open-merchandising aria-label="Solicitar presupuesto tarjeta Pacozom">Solicitar presupuesto</button>
+                <button class="button outline" onclick="navigator.share ? navigator.share({title:'Tarjeta Pacozom',text:'Tarjeta Pacozom - Diseño y pedido',url:location.href}) : (navigator.clipboard && navigator.clipboard.writeText(location.href))" aria-label="Compartir tarjeta Pacozom">Compartir</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card B: Healthy & Happy Valverde -->
+          <article class="card-item" itemscope itemtype="https://schema.org/Service">
+            <figure class="card-figure">
+              <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/ethedtj.jpeg" alt="Tarjeta Healthy and Happy Valverde - salud y bienestar" class="card-image" loading="lazy">
+              <figcaption class="card-caption">Tarjeta Healthy &amp; Happy</figcaption>
+            </figure>
+            <div class="card-body">
+              <h4 class="card-title">Tarjeta Profesional — Healthy &amp; Happy</h4>
+              <p class="card-desc">Diseño enfocado en salud y bienestar: tonos suaves, claridad de servicio y una llamada a la acción hacia programas de pérdida de peso.</p>
+              <ul class="card-features">
+                <li>✓ Mensaje claro para paciente/emprendedor</li>
+                <li>✓ Espacio para QR con enlace a reservas</li>
+                <li>✓ Opciones de acabado mate o brillo</li>
+              </ul>
+              <div class="card-actions">
+                <button class="button primary" data-open-merchandising aria-label="Solicitar presupuesto tarjeta Healthy and Happy">Solicitar presupuesto</button>
+                <button class="button outline" onclick="navigator.share ? navigator.share({title:'Tarjeta Healthy & Happy',text:'Tarjeta Healthy & Happy - Diseño y pedido',url:location.href}) : (navigator.clipboard && navigator.clipboard.writeText(location.href))" aria-label="Compartir tarjeta Healthy and Happy">Compartir</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card C: Variantes / Mockups -->
+          <article class="card-item" itemscope itemtype="https://schema.org/Service">
+            <figure class="card-figure">
+              <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/wrhetr.jpeg" alt="Mockups tarjetas de visita - variantes" class="card-image" loading="lazy">
+              <figcaption class="card-caption">Mockups y variantes</figcaption>
+            </figure>
+            <div class="card-body">
+              <h4 class="card-title">Mockups &amp; Variantes</h4>
+              <p class="card-desc">Muestras visuales de posibles acabados y composiciones de información para que elijas lo que mejor represente tu marca.</p>
+              <ul class="card-features">
+                <li>✓ 3 propuestas de diseño</li>
+                <li>✓ Ajustes ilimitados en maqueta</li>
+                <li>✓ Entrega de archivos vectoriales</li>
+              </ul>
+              <div class="card-actions">
+                <button class="button primary" data-open-merchandising aria-label="Pedir mockups de tarjetas">Pedir mockups</button>
+                <a class="button outline" href="https://pacozom.wordpress.com/wp-content/uploads/2026/02/gegqeggqe.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Ver ejemplo ampliado">Ver ejemplo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Proceso y Garantía -->
+    <section id="proceso-merch" class="container about-section">
+      <div class="about-inner">
+        <div class="about-text">
+          <h3><span class="text-amarillo">Nuestro Proceso</span></h3>
+          <ul class="about-list">
+            <li class="has-tooltip">1️⃣ Consulta inicial y diseño
+              <span class="tooltip">Te escuchamos, entendemos tu visión y creamos un diseño que refleje tu marca perfectamente.</span>
+            </li>
+            <li class="has-tooltip">2️⃣ Maqueta y aprobación
+              <span class="tooltip">Te mostramos cómo quedará el producto final antes de imprimir. Sin cambios sorpresa.</span>
+            </li>
+            <li class="has-tooltip">3️⃣ Fabricación y control de calidad
+              <span class="tooltip">Imprimimos con máquinas de última generación y revisamos cada detalle.</span>
+            </li>
+            <li class="has-tooltip">4️⃣ Entrega y soporte
+              <span class="tooltip">Entregamos a tiempo y estamos disponibles si necesitas cualquier ajuste futuro.</span>
+            </li>
+          </ul>
+
+          <h4><span class="text-amarillo">Garantía de Calidad</span></h4>
+          <p>✅ Impresión de alta definición · ✅ Colores vibrantes y duraderos · ✅ Materiales premium · ✅ Atención personalizada · ✅ Presupuestos sin compromiso</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BUTTONS -->
+    <div class="hero-section-moved">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <h1><span class="text-amarillo">¿Listo para crear tu merchandising?</span></h1>
+          <p class="subhead">Solicita tu presupuesto personalizado ahora. Sin compromisos, sin costes ocultos.</p>
+          <div class="hero-ctas">
+            <button class="button primary" data-open-merchandising>Solicitar Merchandising</button>
+            <a class="button outline" href="paginahome.html">Volver a Home</a>
+          </div>
+          <p class="hero-note">Respuesta en 24 horas · Presupuesto personalizado</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Newsletter Section -->
+  <section id="newsletter" class="container newsletter-cta">
+    <h2>¡Únete a nuestro grupo de Telegram!</h2>
+    <p class="newsletter-description">conecta con emprendedores como tú. Recibirás contenido premium, tips de marketing y las últimas novedades para llevar tu negocio al siguiente nivel. ¡Es gratis y te esperamos!</p>
+    <a href="https://t.me/+73RwEETHmWkyNzI0" target="_blank" rel="noopener noreferrer" class="button primary">Únete a nuestro grupo de Telegram</a>
+  </section>
+
+  <!-- CTA final antes del footer -->
+  <section class="final-cta-section">
+    <div class="container">
+      <p class="final-cta-text"><span class="text-amarillo">Tu marca se merece el mejor merchandising. Hagámoslo posible.</span></p>
+      <div class="final-cta-buttons">
+        <button class="button primary" data-open-merchandising>Solicitar ahora</button>
+        <a class="button outline" href="paginahome.html">Explorar otros servicios</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal de Merchandising -->
+  <div id="merchandising-modal-backdrop" class="consulta-modal-backdrop consulta-modal-hidden"></div>
+  <div id="merchandising-modal-container" class="consulta-modal-container consulta-modal-hidden">
+    <div class="consulta-modal-box" role="dialog" aria-modal="true" aria-labelledby="merchandising-modal-title">
+      <button id="merchandising-modal-close" class="consulta-modal-close" aria-label="Cerrar diálogo">×</button>
+      
+      <div class="consulta-modal-header">
+        <h2 id="merchandising-modal-title">🎁 Solicitud de Merchandising</h2>
+        <p>Cuéntame qué tipo de merchandising necesitas. Te haré una propuesta personalizada.</p>
+      </div>
+
+      <form id="merchandising-form">
+        <div class="consulta-form-section">
+          <h3>Tu información</h3>
+          
+          <label for="merch-nombre">Nombre:</label>
+          <input 
+            type="text" 
+            id="merch-nombre" 
+            name="nombre" 
+            required 
+            placeholder="Tu nombre y apellidos"
+          >
+
+          <label for="merch-email">Email:</label>
+          <input 
+            type="email" 
+            id="merch-email" 
+            name="email" 
+            required 
+            placeholder="Tu correo electrónico"
+          >
+
+          <label for="merch-empresa">Empresa / Proyecto:</label>
+          <input 
+            type="text" 
+            id="merch-empresa" 
+            name="empresa" 
+            placeholder="Nombre de tu empresa o proyecto"
+          >
+
+          <label for="merch-cantidad">Cantidad aproximada:</label>
+          <input 
+            type="number" 
+            id="merch-cantidad" 
+            name="cantidad" 
+            placeholder="ej. 100, 500, 1000 unidades"
+            min="1"
+          >
+        </div>
+
+        <div class="consulta-form-section">
+          <h3>¿Qué tipo de merchandising?</h3>
+          
+          <label for="merch-tipo">Tipo de producto:</label>
+          <select id="merch-tipo" name="tipo" required>
+            <option value="">Selecciona una opción...</option>
+            <option value="camisetas">Camisetas / Polos</option>
+            <option value="gorras">Gorras / Sombreros</option>
+            <option value="bolsas">Bolsas / Mochilas</option>
+            <option value="tazas">Tazas / Vasos</option>
+            <option value="botellas">Botellas / Cantimploras</option>
+            <option value="chapas">Chapas / Pulseras</option>
+            <option value="libretas">Libretas / Cuadernos</option>
+            <option value="stickers">Stickers / Pegatinas</option>
+            <option value="tote-bags">Tote Bags</option>
+            <option value="ropa-deportiva">Ropa deportiva</option>
+            <option value="otro">Otro tipo de producto</option>
+          </select>
+
+          <label for="merch-mensaje">Detalles de tu solicitud:</label>
+          <textarea 
+            id="merch-mensaje" 
+            name="mensaje" 
+            placeholder="Cuéntame: colores, diseño, presupuesto aproximado, fechas de entrega, etc."
+            style="min-height: 120px;"
+          ></textarea>
+        </div>
+
+        <div class="consulta-options-section">
+          <h3>¿Por dónde prefieres hablarme?</h3>
+          
+          <div class="consulta-options">
+            <button type="button" class="consulta-option-btn" data-option="merch-whatsapp">
+              <span class="consulta-option-icon">💬</span>
+              <div class="consulta-option-content">
+                <div class="consulta-option-title">WhatsApp</div>
+                <div class="consulta-option-desc">Rápido y directo</div>
+              </div>
+              <div class="consulta-option-check"></div>
+            </button>
+
+            <button type="button" class="consulta-option-btn" data-option="merch-telegram">
+              <span class="consulta-option-icon">✈️</span>
+              <div class="consulta-option-content">
+                <div class="consulta-option-title">Telegram</div>
+                <div class="consulta-option-desc">Privado y seguro</div>
+              </div>
+              <div class="consulta-option-check"></div>
+            </button>
+
+            <button type="button" class="consulta-option-btn" data-option="merch-email">
+              <span class="consulta-option-icon">📧</span>
+              <div class="consulta-option-content">
+                <div class="consulta-option-title">Email</div>
+                <div class="consulta-option-desc">Formal y profesional</div>
+              </div>
+              <div class="consulta-option-check"></div>
+            </button>
+          </div>
+        </div>
+
+        <button id="merchandising-send-btn" type="button" class="consulta-send-btn">
+          Enviar solicitud de merchandising
+        </button>
+
+        <div id="merchandising-feedback" class="consulta-feedback"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL LIGHTBOX PARA MERCHANDISING -->
+  <div id="merchandise-lightbox-modal" class="lightbox-modal" aria-hidden="true">
+    <div class="lightbox-modal__inner" role="dialog" aria-label="Visualizador de imágenes de merchandising">
+      <button id="merchandise-lightbox-close" class="lightbox-modal__close" aria-label="Cerrar galería">✕</button>
+      <button id="merchandise-lightbox-prev" class="lightbox-modal__nav lightbox-modal__prev" aria-label="Imagen anterior">❮</button>
+      <img id="merchandise-lightbox-image" src="" alt="" class="lightbox-modal__image">
+      <button id="merchandise-lightbox-next" class="lightbox-modal__nav lightbox-modal__next" aria-label="Siguiente imagen">❯</button>
+      <div class="lightbox-modal__counter">
+        <span id="merchandise-lightbox-current">1</span> / <span id="merchandise-lightbox-total">2</span>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="social-links footer-row" aria-label="Redes y página web de Pacozom">
+        <!-- Left web link -->
+        <a class="social small-web web-left" href="paginahome.html" target="_blank" rel="noopener noreferrer" aria-label="Web Pacozom izquierda">
+          <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Pacozom" class="small-footer-logo" />
+        </a>
+
+        <!-- Center social icons -->
+        <div class="social-center">
+          <a class="social fb-center" href="https://www.facebook.com/profile.php?id=100093509592951" target="_blank" rel="noopener noreferrer" aria-label="Facebook Pacozom">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M22 12C22 6.48 17.52 2 12 2S2 6.48 2 12c0 4.84 3.44 8.84 7.94 9.8v-6.93H7.9v-2.87h2.04V9.41c0-2.02 1.2-3.13 3.03-3.13.88 0 1.8.16 1.8.16v1.98h-1.01c-1 0-1.31.62-1.31 1.26v1.5h2.23l-.36 2.87h-1.87V21.8C18.56 20.84 22 16.84 22 12z" fill="#1877F2"/>
+            </svg>
+          </a>
+          <a class="social ig-center" href="https://www.instagram.com/pacozom/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pacozom">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919A118.66 118.66 0 0 1 12 2.163zm0 1.441c-3.143 0-3.505.012-4.73.068-2.79.128-3.975 1.31-4.103 4.103-.056 1.225-.068 1.586-.068 4.73s.012 3.505.068 4.73c.128 2.793 1.31 3.975 4.103 4.103 1.225.056 1.586.068 4.73.068 3.143 0 3.505-.012 4.73-.068 2.79-.128 3.975-1.31 4.103-4.103.056-1.225.068-1.586-.068-4.73s-.012-3.505-.068-4.73c-.128-2.793-1.31-3.975-4.103-4.103-1.225-.056-1.586-.068-4.73-.068zm0 2.882a4.51 4.51 0 1 0 0 9.02 4.51 4.51 0 0 0 0-9.02zm0 7.538a3.028 3.028 0 1 1 0-6.056 3.028 3.028 0 0 1 0 6.056zm4.908-7.167a1.08 1.08 0 1 0 0-2.16 1.08 1.08 0 0 0 0 2.16z" fill="#E1306C"/>
+            </svg>
+          </a>
+          <a class="social" href="https://www.youtube.com/channel/UCYglOKrAM95nyPqcSDPjG0Q" target="_blank" rel="noopener noreferrer" aria-label="YouTube Pacozom">
+            <i class="fa-brands fa-youtube" style="font-size: 24px; color: #FF0000;"></i>
+          </a>
+          <a class="social" href="https://www.tiktok.com/@pacozom" target="_blank" rel="noopener noreferrer" aria-label="TikTok Pacozom">
+            <i class="fa-brands fa-tiktok" style="font-size: 24px; color: #000000; background-color: white; padding: 5px; border-radius: 5px;"></i>
+          </a>
+          <a class="social" href="https://es.pinterest.com/pacovalverdepealver/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest Pacozom">
+            <i class="fa-brands fa-pinterest" style="font-size: 24px; color: #E60023;"></i>
+          </a>
+          <a class="social x-center" href="https://x.com/ValverdePaco" target="_blank" rel="noopener noreferrer" aria-label="X Pacozom">
+            <img src="images/x.png" alt="X Pacozom" class="x-icon" />
+          </a>
+          <a class="social li-center" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Pacozom">
+            <i class="fa-brands fa-linkedin" style="font-size: 24px; color: #0077b5;"></i>
+          </a>
+        </div>
+
+        <!-- Right web link -->
+        <a class="social small-web web-right" href="paginahome.html" target="_blank" rel="noopener noreferrer" aria-label="Web Pacozom derecha">
+          <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" class="small-footer-logo" />
+        </a>
+      </div>
+
+      <p>© 2025 Pacozom — Propuesta profesional. Autor: Paco Valverde</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/consulta-modal.js"></script>
+  <script src="js/contact-direct-modal.js"></script>
+  <script src="js/merchandising-modal.js"></script>
+  <script src="js/merchandise-lightbox.js"></script>
+  <script src="js/collab-modal.js"></script>
+
+  <!-- ===== MODAL DE COLABORACIONES ===== -->
+  <div id="collab-modal-backdrop" class="collab-modal-backdrop collab-modal-hidden" aria-hidden="true"></div>
+  <div id="collab-modal-container" class="collab-modal-container collab-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="collab-modal-title">
+    <div class="collab-modal-box">
+      <!-- Botón cerrar -->
+      <button id="collab-modal-close" class="collab-modal-close" aria-label="Cerrar diálogo">×</button>
+
+      <!-- Header -->
+      <div class="collab-modal-header">
+        <h2 id="collab-modal-title">🤝 Colaboremos Juntos</h2>
+        <p>Cuéntame tu propuesta de colaboración y elige cómo quieres contactarme</p>
+      </div>
+
+      <!-- Formulario -->
+      <div class="collab-form-section">
+        <!-- Campo de tipo de colaboración -->
+        <div class="collab-type-field">
+          <label for="collab-type">Tipo de Colaboración <span class="required">*</span></label>
+          <select id="collab-type" class="collab-type-select" aria-label="Selecciona el tipo de colaboración">
+            <option value="">-- Elige una opción --</option>
+            <option value="podcast-entrevista">🎙️ Podcast/Entrevista</option>
+            <option value="affiliate-programa">💰 Programa Afiliado</option>
+            <option value="contenido-colaborativo">📝 Contenido Colaborativo</option>
+            <option value="alianza-estrategica">🏢 Alianza Estratégica</option>
+            <option value="evento-conferencia">🎤 Evento/Conferencia</option>
+            <option value="producto-conjunto">🛍️ Producto Conjunto</option>
+            <option value="otro-propuesta">✨ Otra Propuesta</option>
+          </select>
+        </div>
+
+        <!-- Campo de detalles -->
+        <div class="collab-details-field">
+          <label for="collab-details">Cuéntame más sobre tu propuesta (opcional)</label>
+          <textarea id="collab-details" class="collab-details-textarea" placeholder="Comparte los detalles de tu propuesta de colaboración..." maxlength="300" aria-label="Detalles de colaboración"></textarea>
+          <span class="char-count"><span id="collab-char-count">0</span>/300</span>
+        </div>
+      </div>
+
+      <!-- Opciones de contacto -->
+      <div class="collab-options two-col">
+        <!-- WhatsApp -->
+        <button class="collab-option-btn" data-collab-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="collab-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Mensaje rápido</p>
+        </button>
+
+        <!-- Email -->
+        <button class="collab-option-btn" data-collab-method="email" aria-label="Contactar por Email">
+          <div class="collab-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Propuesta formal</p>
+        </button>
+
+        <!-- Telegram -->
+        <button class="collab-option-btn" data-collab-method="telegram" aria-label="Contactar por Telegram">
+          <div class="collab-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Chat privado</p>
+        </button>
+      </div>
+
+      <!-- Mensaje de validación -->
+      <div id="collab-validation-msg" class="collab-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Footer con info -->
+      <div class="collab-modal-footer">
+        <p><strong>⚡ Me encanta colaborar</strong></p>
+        <p>Exploremos oportunidades juntos para crear algo genial</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MODAL DE CONTACTO DIRECTO (Premium Mejorado) ===== -->
+  <div id="contact-modal-backdrop" class="contact-modal-backdrop contact-modal-hidden" aria-hidden="true"></div>
+  <div id="contact-modal-container" class="contact-modal-container contact-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="contact-modal-box">
+      <!-- Botón cerrar -->
+      <button id="contact-modal-close" class="contact-modal-close" aria-label="Cerrar diálogo">×</button>
+
+      <!-- Header -->
+      <div class="contact-modal-header">
+        <h2 id="contact-modal-title">¿Cómo puedo ayudarte?</h2>
+        <p>Cuéntame primero en qué puedo ayudarte, luego elige tu método de contacto preferido</p>
+      </div>
+
+      <!-- Formulario con campo de servicio -->
+      <div class="contact-form-section">
+        <!-- Campo de servicio -->
+        <div class="contact-service-field">
+          <label for="contact-service">¿En qué necesitas ayuda? <span class="required">*</span></label>
+          <select id="contact-service" class="contact-service-select" aria-label="Selecciona el tipo de servicio">
+            <option value="">-- Elige una opción --</option>
+            <option value="tienda-online">🛒 Tienda Online</option>
+            <option value="marketing-digital">📱 Marketing Digital</option>
+            <option value="mentoria">🎓 Mentoría y Consultoría</option>
+            <option value="cursos">📚 Cursos y Formación</option>
+            <option value="branding">🎨 Branding y Diseño</option>
+            <option value="seo">🔍 SEO y Posicionamiento</option>
+            <option value="redes-sociales">📲 Redes Sociales</option>
+            <option value="otro">💡 Otro (especificar en mensaje)</option>
+          </select>
+        </div>
+
+        <!-- Campo de descripción adicional -->
+        <div class="contact-details-field">
+          <label for="contact-details">Cuéntame más (opcional)</label>
+          <textarea id="contact-details" class="contact-details-textarea" placeholder="Ejemplo: Quiero crear una tienda online para vender cursos..." maxlength="200" aria-label="Detalles adicionales"></textarea>
+          <span class="char-count"><span id="char-count">0</span>/200</span>
+        </div>
+      </div>
+
+      <!-- Opciones de contacto -->
+      <div class="contact-options">
+        <!-- WhatsApp -->
+        <button class="contact-option-btn" data-contact-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="contact-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Chat rápido e inmediato</p>
+        </button>
+
+        <!-- Email -->
+        <button class="contact-option-btn" data-contact-method="email" aria-label="Contactar por Email">
+          <div class="contact-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Mensaje profesional con detalles</p>
+        </button>
+
+        <!-- Telegram -->
+        <button class="contact-option-btn" data-contact-method="telegram" aria-label="Contactar por Telegram">
+          <div class="contact-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Contacto privado y seguro</p>
+        </button>
+      </div>
+
+      <!-- Mensaje de validación -->
+      <div id="contact-validation-msg" class="contact-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Footer con info -->
+      <div class="contact-modal-footer">
+        <p><strong>⏱️ Respuesta en 24h</strong></p>
+        <p>Estaré encantado de ayudarte a escalar tu negocio digital</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

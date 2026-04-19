@@ -1,0 +1,1396 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Propuesta de Servicios Digitales — Pacozom</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/blog.css">
+  <link rel="stylesheet" href="css/podcast.css">
+  <link rel="stylesheet" href="css/consulta-modal.css">
+  <link rel="stylesheet" href="css/contact-direct-modal.css">
+  <link rel="stylesheet" href="css/collab-modal.css">
+  <link rel="stylesheet" href="css/venta-productos-modal.css">
+  <link rel="stylesheet" href="css/select-styles.css">
+  <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- Fallback CSS minimal -->
+  <style>
+    body{background:#172f3e;color:#fff;font-family:Arial, Helvetica, sans-serif;margin:0;padding:18px}
+    a{color:#1e90ff}
+  </style>
+</head>
+<body>
+<!-- MENÚ RESPONSIVE CON EMOJIS - PACOZOM -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <button class="menu-toggle-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <nav id="main-menu" class="main-menu" aria-hidden="true" role="navigation">
+      <button class="menu-close" aria-label="Cerrar menú">✕</button>
+      <ul class="menu-list">
+        <li><a href="paginahome.html">🏠 Home</a></li>
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🛒 Tienda Online<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu tienda online">
+            <li><a href="https://es.wallapop.com/user/francov-473397259">Primera Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Segunda Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/nuriab-470208504">Electrónica y Componentes</a></li>
+            <li><a href="casas-prefabricadas.html">Casas Prefabricadas</a></li>
+            <li><a href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746">Terrenos</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">📚 Libros<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu libros">
+                <li><a href="https://www.vinted.es/member/121968348-pacovalverde1987">📖 Libros de segunda mano</a></li>
+                <li><a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02">📘 Mi libro - El Método Pacozom</a></li>
+              </ul>
+            </li>
+            <li><a href="nft/nft.html">Tienda NFT</a></li>
+            <li><a href="https://pacozom.wordpress.com/cuidado-de-la-piel-productos-y-cremas/">Cuidado de la piel</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">Salud & Bienestar<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu salud y bienestar">
+                <li><a href="https://healthyandhappyvalverde.wordpress.com/prueba-de-pagina/">Boots</a></li>
+                <li><a href="https://healthyandhappyvalverde.wordpress.com/super-suplemento-fusion-copiar/">Fusion</a></li>
+                <li><a href="https://healthyandhappyvalverde.wordpress.com/blog-2/">Indigo</a></li>
+              </ul>
+            </li>
+            <li><a href="https://healthyandhappyvalverde.wordpress.com/home/">Zona Fitness</a></li>
+            <li><a href="#muebles">Muebles, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📚 Cursos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu cursos">
+            <li><a href="cursos/cursos.html">Curso Marketing digital</a></li>
+            <li><a href="#">Inversión Segura en Criptomonedas, Próximamente</a></li>
+            <li><a href="#">Curso de Ventas, Próximamente</a></li>
+            <li><a href="#">Curso de Branding, Próximamente</a></li>
+            <li><a href="#chatgpt">Chat GPT, Próximamente</a></li>
+            <li><a href="#potcaster">Potcaster, próximamente</a></li>
+            <li><a href="#canva">Canva, Próximamente</a></li>
+            <li><a href="#woocommerce">Venta online, woocommerce, Próximamente</a></li>
+            <li><a href="#">Creador de Páginas Web, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🎯 Servicios<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu servicios">
+            <li><a href="servicios2.html">Nuestros Servicios</a></li>
+            <li><a href="servicios2.html">Nuestros Presupuestos</a></li>
+            <li><a href="servicios-ayuda-vender.html">💰 Ayuda a Vender</a></li>
+            <li style="display: flex;"><a href="merchandising.html">🎁 Merchandising</a></li>
+            <li><a href="vuelos-dron.html">🚁 Vuelos con Dron</a></li>
+            <li><a href="#">Marketing Digital, Próximamente</a></li>
+            <li><a href="#">SEO, Próximamente</a></li>
+            <li><a href="#">Publicidad, Próximamente</a></li>
+            <li><a href="#">Gestión de Redes Sociales, Próximamente</a></li>
+            <li><a href="#">Email Marketing, Próximamente</a></li>
+            <li><a href="#">Branding, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📖 Blog<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu blog">
+            <li><a href="blog.html">Blog Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">ℹ️ Sobre Nosotros<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu sobre nosotros">
+            <li><a href="https://pacozom.wordpress.com/dondeestamosquienessomos/">¿Quiénes Somos?</a></li>
+            <li><a href="https://pacozom.wordpress.com/historia-manual-corporativo/">Historia</a></li>
+            <li><a href="https://pacozom.wordpress.com/historia-manual-corporativo/">Manual Corporativo</a></li>
+            <li><button class="menu-collab-premium" data-open-collab-modal aria-label="Colaboraciones y sinergias con Paco" role="menuitem">🤝 Colaboraciones &amp; Sinergias</button></li>
+            <li><a href="https://healthyandhappyvalverde.wordpress.com/blog/">Donación Criptomonedas</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Donación Comprando Afiliación</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📞 Contáctanos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu contáctanos">
+            <li><button class="menu-contact-premium" data-open-contact-modal aria-label="Contacto directo con Paco" role="menuitem">🚀 Contacto Directo</button></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhPK91KPSCJB4-ZLhxTHnD9JTOB9YDy7W8Dfpz0TqrMXrUQ/viewform">📬 Newsletter</a></li>
+            <li><a href="#">📋 Formulario, Próximamente</a></li>
+            <li><a href="https://t.me/+73RwEETHmWkyNzI0">💬 Grupo Telegram</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="menu-overlay" aria-hidden="true"></div>
+  </div>
+</header>
+
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="brand">
+        <!-- Logo izquierdo -->
+        <img class="logo-left" src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Logo Pacozom izquierda">
+
+        <!-- Centro: título y tagline centrados (restaurado) -->
+        <div class="brand-center">
+          <h1>Pacozom</h1>
+          <p class="tag" style="color: var(--accent);">Tiendas y estrategias que venden</p>
+          <p class="brand-desc">Montamos tu tienda online, optimizamos la conversión y lanzamos campañas de marketing que traen ventas reales.</p>
+          <div class="brand-underline" aria-hidden="true"></div>
+        </div>
+
+        <!-- Icono derecho -->
+        <img class="logo-right" src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Logo Pacozom derecha">
+      </div>
+    </div>
+  </header>
+
+  <!-- Sección: Quién soy / About (movida AQUÍ antes del Hero) - PRESENTACIÓN SIMPLE -->
+  <section id="quien-soy" class="container about-section">
+    <div class="about-inner">
+      <div class="about-text">
+        <h2>Transforma tu negocio digital con Pacozom</h2>
+        <p>Soy <strong>Paco Valverde</strong>, fundador de Pacozom, Consultor y Mentor Digital. Desde hace más de 3 años ayudo a emprendedores a convertir ideas en marcas rentables, con estrategias reales, formación práctica y herramientas que funcionan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN LIBRO: El Método Pacozom - PREORDEN -->
+  <section id="book-launch" class="book-launch-section container" aria-labelledby="book-launch-title">
+    <div class="book-launch-grid">
+      <div class="book-cover-card">
+        <img src="images/El%20metodo%20portada%20ganadora.png" alt="Portada del libro El Método Pacozom" loading="lazy" decoding="async">
+      </div>
+      <div class="book-launch-copy">
+        <span class="book-badge">🚀 Próximo lanzamiento</span>
+        <h2 id="book-launch-title">El Método Pacozom</h2>
+        <p class="book-intro">Una guía práctica y transformadora para personas que quieren más libertad, más claridad y más éxito real en su vida.</p>
+        <div class="book-highlight">No es un libro de motivación. Es un libro de acción, de hábitos, de sistemas y de decisiones inteligentes.</div>
+        <div class="book-countdown" aria-label="Cuenta atrás al lanzamiento del libro">
+          <div class="book-countdown-item">
+            <span class="book-countdown-value" id="book-months">03</span>
+            <span class="book-countdown-label">Meses</span>
+          </div>
+          <div class="book-countdown-item">
+            <span class="book-countdown-value" id="book-days">90</span>
+            <span class="book-countdown-label">Días</span>
+          </div>
+          <div class="book-countdown-item">
+            <span class="book-countdown-value" id="book-hours">00</span>
+            <span class="book-countdown-label">Horas</span>
+          </div>
+          <div class="book-countdown-item">
+            <span class="book-countdown-value" id="book-minutes">00</span>
+            <span class="book-countdown-label">Minutos</span>
+          </div>
+          <div class="book-countdown-item">
+            <span class="book-countdown-value" id="book-seconds">00</span>
+            <span class="book-countdown-label">Segundos</span>
+          </div>
+        </div>
+        <p class="book-detail-p">A través del método PACOZOM, aprenderás a ordenar tu mente, tu tiempo, tu energía y tu propósito para construir un negocio y una vida con sentido.</p>
+        <div class="book-pricing">
+          <div class="book-price-tag book-price-original">
+            <span class="book-price-label">Precio real</span>
+            <span class="book-price-value">69€</span>
+          </div>
+          <div class="book-price-tag book-price-offer">
+            <span class="book-price-label">Precio de preorden</span>
+            <span class="book-price-value">7,99€</span>
+          </div>
+          <div class="book-price-info">Pago anticipado único. Este precio especial solo estará disponible durante la preventa.</div>
+        </div>
+        <ul class="book-features">
+          <li class="book-feature">Estrategias claras para pasar de sobrevivir a construir un negocio con propósito.</li>
+          <li class="book-feature">Hábitos, sistemas y decisiones inteligentes para multiplicar resultados.</li>
+          <li class="book-feature">Preorden exclusivo antes del lanzamiento: sé de los primeros en recibirlo.</li>
+        </ul>
+        <div class="book-actions">
+          <a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02" target="_blank" rel="noopener noreferrer" class="button primary">Preordena ahora</a>
+          <span class="book-launch-note">Lanzamiento estimado en julio de 2026. Oferta de preorden disponible hasta agotar existencias. </span>
+        </div>
+        <div class="book-cross-sell">
+          <a href="https://es.wallapop.com/item/el-metodo-healthy-transforma-tu-vida-con-habitos-1248243618?utm_medium=AppShare&utm_source=ShareItem" target="_blank" rel="noopener noreferrer" class="book-cross-link">
+            📚 También disponible: <strong>El Método Healthy</strong> — guía práctica para transformar tu vida desde la identidad, con hábitos sostenibles, longevidad y pérdida de peso.
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <main class="container">
+      <!-- VIDEO: embed de YouTube (estilo NFT page) -->
+      <div class="video-container" role="region" aria-label="Vídeo Pacozom">
+        <iframe src="https://www.youtube.com/embed/5bQSid8A-AA?rel=0" title="Pacozom Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+
+      <!-- Se ha eliminado el bloque de texto/CTA para dejar solo el vídeo integrado -->
+
+    <!-- Sección: Servicios y Detalle - ENTRE VÍDEO Y CARRUSEL -->
+    <section id="servicios-detalle" class="container about-section">
+      <div class="about-inner">
+        <div class="about-text">
+          <h3><span class="text-amarillo">¿A quién ayudo? / ¿Qué ofrezco?</span></h3>
+          <ul class="about-list">
+            <li class="has-tooltip">🛒 Vender online con tiendas funcionales y atractivas
+              <span class="tooltip">Tiendas online optimizadas para conversión. Diseño + velocidad + seguridad = ventas reales.</span>
+            </li>
+            <li class="has-tooltip">📱 Conectar con tus clientes a través de redes sociales
+              <span class="tooltip">Estrategia en redes que genera engagement real. Instagram, TikTok, Facebook y LinkedIn con resultados medibles.</span>
+            </li>
+            <li class="has-tooltip">🎯 Construir una marca sólida y memorable
+              <span class="tooltip">Tu marca es tu valor: posicionamiento estratégico que diferencia y atrae a clientes premium.</span>
+            </li>
+            <li class="has-tooltip">🎓 Formación práctica en marketing digital
+              <span class="tooltip">De principiante a experto: formación paso a paso que te ahorra años de prueba y error.</span>
+            </li>
+          </ul>
+
+          <h4><span class="text-amarillo">Contenido de valor</span></h4>
+          <p>En Pacozom, comparto contenido semanal para ayudarte a crecer:</p>
+          <ul class="about-list">
+            <li class="has-tooltip">💡 Consejos inspiradores para emprender
+              <span class="tooltip">Historias y lecciones prácticas que aceleran tu camino: aprende de quienes ya lo han logrado.</span>
+            </li>
+            <li class="has-tooltip">🛠 Herramientas prácticas para redes sociales
+              <span class="tooltip">Stack de herramientas recomendadas: automatiza, programa y analiza para ahorrar tiempo y mejorar resultados.</span>
+            </li>
+            <li class="has-tooltip">📈 Trucos efectivos para vender más
+              <span class="tooltip">Estrategias probadas: copywriting, funnels y CTA que convierten visitantes en clientes.</span>
+            </li>
+            <li class="has-tooltip">🧠 Ideas de negocio para destacar
+              <span class="tooltip">Generador de ideas + validación rápida: encuentra nichos rentables y lánzalos con confianza.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image Carousel -->
+    <section class="hero-section-moved">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <h1><span class="text-amarillo">Vende más online con Pacozom</span></h1>
+          <p class="subhead">Consultoría, tiendas y cursos prácticos para emprendedores y comercios que quieren resultados reales.</p>
+          <div class="hero-ctas">
+            <a class="button outline" href="servicios2.html">Ver servicios</a>
+            <button class="button primary" data-open-consulta>Solicita una consulta gratis</button>
+            <a class="button" href="#reseñas">Ver mis reseñas</a>
+          </div>
+          <p class="hero-note">Consulta gratuita de 30 min · Respuesta en 24 h</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image Carousel -->
+    <div class="swiper-container" aria-label="Carrusel de imágenes">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <figure>
+            <img src="images/carrusel1.png" alt="Pacozom - servicios digitales">
+            <figcaption>Pacozom — Soluciones digitales que venden</figcaption>
+          </figure>
+        </div>
+        <div class="swiper-slide">
+          <figure>
+            <img src="images/carrusel2.png" alt="Pacozom - estrategia">
+            <figcaption>Estrategias que convierten visitas en clientes</figcaption>
+          </figure>
+        </div>
+        <div class="swiper-slide">
+          <figure>
+            <img src="images/carrusel3.png" alt="Pacozom - presentación">
+            <figcaption>Recursos y plantillas profesionales</figcaption>
+          </figure>
+        </div>
+        <div class="swiper-slide">
+          <figure>
+            <img src="images/carrrusel-11.png" alt="Pacozom - contenido 11">
+            <figcaption>Optimización de tiendas online</figcaption>
+          </figure>
+        </div>
+        <div class="swiper-slide">
+          <figure>
+            <img src="images/carrrusel-12.png" alt="Pacozom - contenido 12">
+            <figcaption>Campañas publicitarias con ROI real</figcaption>
+          </figure>
+        </div>
+        <div class="swiper-slide">
+          <figure>
+            <img src="images/carrrusel-13.png" alt="Pacozom - contenido 13">
+            <figcaption>Diseño de marca que destaca</figcaption>
+          </figure>
+        </div>
+        <div class="swiper-slide">
+          <figure>
+            <img src="images/carrrusel-14.png" alt="Pacozom - contenido 14">
+            <figcaption>Automatización y crecimiento escalable</figcaption>
+          </figure>
+        </div>
+        <div class="swiper-slide">
+          <figure>
+            <img src="images/carrrusel-15.png" alt="Pacozom - contenido 15">
+            <figcaption>Formación práctica para emprendedores</figcaption>
+          </figure>
+        </div>
+      </div>
+      <!-- Add Navigation -->
+      <div class="swiper-button-next" aria-label="Siguiente slide"></div>
+      <div class="swiper-button-prev" aria-label="Slide anterior"></div>
+      <!-- Pagination bullets (clickable) -->
+      <div class="swiper-pagination" aria-hidden="false"></div>
+    </div>
+  </main>
+
+  <!-- NUEVO: Carrusel de Servicios de Mentoría Pacozom -->
+  <section id="mentoria-carrusel" class="mentoria-section container">
+    <div class="mentoria-header">
+      <h2>🎓 <span class="text-amarillo">Servicios de Mentoría de Pacozom</span></h2>
+      <p class="mentoria-subtitle">Transformamos tu visión en resultados reales. Mentoría personalizada, estrategia a medida y acompañamiento directo para escalar tu negocio digital.</p>
+      <div class="mentoria-features">
+        <span class="feature-badge">✓ Mentoría 1-a-1</span>
+        <span class="feature-badge">✓ Estrategia personalizada</span>
+        <span class="feature-badge">✓ Acompañamiento integral</span>
+      </div>
+    </div>
+
+    <!-- Mentorship Carousel using Swiper -->
+    <div class="mentoria-swiper-container">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="mentoria-card">
+            <figure>
+              <img src="images/1.png" alt="Consultoría de Marketing Digital - Pacozom">
+              <figcaption>Consultoría de Marketing Digital</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="mentoria-card">
+            <figure>
+              <img src="images/2.png" alt="Estrategia de Posicionamiento en Redes Sociales - Pacozom">
+              <figcaption>Estrategia de Posicionamiento en Redes Sociales</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="mentoria-card">
+            <figure>
+              <img src="images/3.png" alt="Optimización de Tienda Online - Pacozom">
+              <figcaption>Optimización de Tienda Online</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="mentoria-card">
+            <figure>
+              <img src="images/4.png" alt="Branding y Diseño de Marca - Pacozom">
+              <figcaption>Branding y Diseño de Marca</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="mentoria-card">
+            <figure>
+              <img src="images/5.png" alt="Mentoría en Crecimiento Empresarial - Pacozom">
+              <figcaption>Mentoría en Crecimiento Empresarial</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="mentoria-card">
+            <figure>
+              <img src="images/6.png" alt="Formación en Automatización y IA - Pacozom">
+              <figcaption>Formación en Automatización y IA</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="mentoria-card">
+            <figure>
+              <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Vende tus Productos y Bienes - Pacozom" style="object-fit: cover; filter: brightness(0.85);">
+              <figcaption>💰 Vende tus Productos, Bienes & Propiedades</figcaption>
+            </figure>
+            <button class="venta-cta-btn" data-open-venta-modal style="position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); padding: 10px 18px; background: linear-gradient(135deg, #e3d043, #ffeb99); color: #172f3e; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; box-shadow: 0 4px 12px rgba(227, 208, 67, 0.3); transition: all 0.3s ease; z-index: 10;">Cotiza Ahora</button>
+          </div>
+        </div>
+      </div>
+      <!-- Navigation and pagination -->
+      <div class="swiper-button-prev mentoria-prev" aria-label="Servicio anterior"></div>
+      <div class="swiper-button-next mentoria-next" aria-label="Siguiente servicio"></div>
+      <div class="swiper-pagination mentoria-pagination" aria-hidden="false"></div>
+    </div>
+
+    <!-- CTA después del carrusel -->
+    <div class="mentoria-cta">
+      <h3>¿Listo para llevar tu negocio al siguiente nivel?</h3>
+      <p>Sesión inicial de diagnóstico gratuita. Sin compromisos, solo resultados.</p>
+      <button class="button primary" data-open-consulta>Solicita tu sesión de mentoría</button>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECCIÓN VUELOS CON DRON - PAGINAHOME
+       ========================================== -->
+  <section id="servicio-drones" class="container servicio-drones-section" aria-label="Vuelos con dron">
+    <div class="servicio-drones-inner">
+      <div class="servicio-drones-header">
+        <h2>Vuelos con Dron</h2>
+        <p>Fotografía y video aéreo profesional para inmuebles, eventos y proyectos comerciales. Entregas en alta resolución, edición incluida y opciones de entrega rápida.</p>
+      </div>
+
+      <div class="servicio-drones-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 18px;">
+        <figure style="margin:0;">
+          <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/captura-de-pantalla-2026-02-06-182230.png" alt="Grabación aérea con dron - Pacozom" loading="lazy" style="width:100%; height:220px; object-fit:cover; border-radius:10px; box-shadow: 0 8px 24px rgba(0,0,0,0.12);">
+        </figure>
+        <figure style="margin:0;">
+          <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/captura-de-pantalla-2026-02-06-182248.png" alt="Inspección aérea con dron - Pacozom" loading="lazy" style="width:100%; height:220px; object-fit:cover; border-radius:10px; box-shadow: 0 8px 24px rgba(0,0,0,0.12);">
+        </figure>
+        <figure style="margin:0;">
+          <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/captura-de-pantalla-2026-02-06-175216.png" alt="Video promocional con dron - Pacozom" loading="lazy" style="width:100%; height:220px; object-fit:cover; border-radius:10px; box-shadow: 0 8px 24px rgba(0,0,0,0.12);">
+        </figure>
+      </div>
+
+      <div class="servicio-drones-actions" style="display:flex; justify-content:center; gap:12px; margin-top:20px; flex-wrap:wrap;">
+        <button class="button primary" data-open-contact-modal data-contact-service="vuelos-dron" style="padding:12px 18px;">Solicitar presupuesto</button>
+      </div>
+
+      <p style="margin-top:12px; font-size:14px; color:#e3d043; text-align:center;">Ofrecemos opciones para fotos aéreas, videos promocionales, renders de terrenos y seguimiento de obra. Seguro y operado por pilotos certificados.</p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECCIÓN PODCAST WIDGET - PAGINAHOME
+       ========================================== -->
+  <section class="podcast-widget-section">
+    <div class="podcast-widget-container">
+      <div class="podcast-widget-header">
+        <span class="podcast-widget-emoji">🎙️</span>
+        <h2 class="podcast-widget-title">Marca Personal & Growth</h2>
+        <p class="podcast-widget-subtitle">
+          Descubre nuestro podcast con episodios sobre branding, logo, estrategias de crecimiento y consejos prácticos para escalar tu negocio.
+        </p>
+      </div>
+
+      <div class="podcast-widget-grid">
+        <!-- CARD 1: Episodio 1 -->
+        <article class="podcast-widget-card" itemscope itemtype="https://schema.org/PodcastEpisode">
+          <img 
+            src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/whatsapp-image-2026-02-06-at-12.48.13-2.jpeg" 
+            alt="Episodio 1: Mi Presentación - Pacozom Podcast"
+            style="width: 100%; height: auto; aspect-ratio: 1; border-radius: 10px; object-fit: cover; margin-bottom: 20px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);"
+            loading="lazy"
+            itemprop="image"
+          >
+          <h3 class="podcast-widget-title" style="font-size: 20px; margin: 0 0 6px;">Episodio 1</h3>
+          <p class="podcast-widget-label" style="margin: 0 0 12px;">Mi Presentación</p>
+          <p style="font-size: 14px; color: rgba(255, 255, 255, 0.7); margin: 0 0 20px; line-height: 1.6;" itemprop="description">
+            Conoce quién soy y por qué espero ayudarte con marca personal y branding.
+          </p>
+          <div style="display: flex; gap: 12px; flex-direction: column; width: 100%;">
+            <a 
+              href="https://open.spotify.com/show/5YdmeQ7OiEYU9Ioc3Ebi8l?si=H-8jAnxdQzi7shEjcjKDMw" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="podcast-btn podcast-btn-primary"
+              style="width: 100%; padding: 14px 24px; font-size: 14px; margin: 0;"
+              aria-label="Escuchar episodio 1 en Spotify"
+            >
+              <span class="podcast-btn-icon">🎵</span>
+              Escuchar en Spotify
+            </a>
+            <button 
+              type="button" 
+              class="podcast-btn podcast-btn-secondary"
+              style="width: 100%; padding: 14px 24px; font-size: 14px; margin: 0; border-radius: 10px;"
+              aria-label="Compartir este episodio"
+              onclick="compartirEpisodio('episodio-1')"
+            >
+              <span class="podcast-btn-icon">📲</span>
+              Compartir Episodio
+            </button>
+          </div>
+        </article>
+
+        <!-- CARD 2: Próximamente -->
+        <article class="podcast-widget-card" style="background: linear-gradient(135deg, rgba(227, 208, 67, 0.08) 0%, rgba(18, 49, 59, 0.8) 100%); border-color: rgba(227, 208, 67, 0.25); display: flex; flex-direction: column; justify-content: center;">
+          <div style="text-align: center;">
+            <span style="font-size: 2.2rem; display: block; margin-bottom: 12px;">✨</span>
+            <h3 class="podcast-widget-title" style="font-size: 20px; margin: 0 0 6px;">Próximos Episodios</h3>
+            <p class="podcast-widget-label" style="margin: 0 0 12px;">Contenido Exclusivo</p>
+            <p style="font-size: 14px; color: rgba(255, 255, 255, 0.7); margin: 0 0 20px; line-height: 1.6;">
+              Episodios sobre marca personal, logo, branding y estrategias probadas para escalar tu negocio.
+            </p>
+            <p style="font-size: 12px; color: rgba(227, 208, 67, 0.8); font-weight: 600;">🎯 Suscríbete en Spotify</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+    <div class="telegram-content-wrapper">
+      <!-- Badge de urgencia -->
+      <div class="telegram-urgency-badge">
+        <span class="urgency-icon">⏱️</span>
+        <span class="urgency-text">ACCESO GRATUITO - TIEMPO LIMITADO</span>
+      </div>
+
+      <!-- Título principal -->
+      <h2 class="telegram-title">¡Únete a nuestro grupo de Telegram!</h2>
+
+      <!-- Descripción -->
+      <p class="newsletter-description">📊 Conecta con emprendedores como tú | 💰 Acceso GRATIS | 🔒 Próximamente: Membresía Premium</p>
+
+      <!-- Countdown Timer -->
+      <div class="countdown-container">
+        <div class="countdown-label">⏳ Acceso gratuito disponible por:</div>
+        <div class="countdown-timer" id="countdown-timer">
+          <div class="countdown-item">
+            <span class="countdown-value" id="countdown-days">30</span>
+            <span class="countdown-label">Días</span>
+          </div>
+          <span class="countdown-separator">:</span>
+          <div class="countdown-item">
+            <span class="countdown-value" id="countdown-hours">23</span>
+            <span class="countdown-label">Horas</span>
+          </div>
+          <span class="countdown-separator">:</span>
+          <div class="countdown-item">
+            <span class="countdown-value" id="countdown-minutes">59</span>
+            <span class="countdown-label">Minutos</span>
+          </div>
+          <span class="countdown-separator">:</span>
+          <div class="countdown-item">
+            <span class="countdown-value" id="countdown-seconds">59</span>
+            <span class="countdown-label">Segundos</span>
+          </div>
+        </div>
+        <div class="price-transition-notice">
+          <div class="price-now">
+            <span class="price-label">Ahora:</span>
+            <span class="price-amount">GRATIS</span>
+          </div>
+          <span class="price-arrow">→</span>
+          <div class="price-later">
+            <span class="price-label">Después:</span>
+            <span class="price-amount">69€/mes</span>
+          </div>
+        </div>
+        <p class="countdown-note">Acceso exclusivo de por vida a precio especial si te unes ahora</p>
+      </div>
+
+      <!-- Botón de acción -->
+      <a href="https://t.me/+73RwEETHmWkyNzI0" target="_blank" rel="noopener noreferrer" class="telegram-cta-button">
+        <span class="button-icon">✅</span>
+        <span class="button-text">ÚNETE AHORA - ES GRATIS</span>
+        <span class="button-emoji">🚀</span>
+      </a>
+
+      <!-- Beneficios rápidos con tooltips accesibles (igual que en blog.html) -->
+      <div class="telegram-benefits-blog" role="list" aria-label="Beneficios del grupo">
+        <div class="benefit-item-blog" role="listitem">
+          <button class="benefit-button" aria-describedby="home-tip-tips" type="button">
+            <span class="benefit-emoji-blog" aria-hidden="true">💡</span>
+            <span class="benefit-text-blog">Tips de Marketing</span>
+            <span class="benefit-tooltip" id="home-tip-tips">Hacks y consejos prácticos para aumentar conversiones y ventas en tu negocio.</span>
+          </button>
+        </div>
+
+        <div class="benefit-item-blog" role="listitem">
+          <button class="benefit-button" aria-describedby="home-tip-estrategias" type="button">
+            <span class="benefit-emoji-blog" aria-hidden="true">📈</span>
+            <span class="benefit-text-blog">Estrategias Comprobadas</span>
+            <span class="benefit-tooltip" id="home-tip-estrategias">Estrategias paso a paso que han generado resultados reales para otros negocios.</span>
+          </button>
+        </div>
+
+        <div class="benefit-item-blog" role="listitem">
+          <button class="benefit-button" aria-describedby="home-tip-contenido" type="button">
+            <span class="benefit-emoji-blog" aria-hidden="true">🎁</span>
+            <span class="benefit-text-blog">Contenido Premium</span>
+            <span class="benefit-tooltip" id="home-tip-contenido">Recursos exclusivos: plantillas, guías y material formativo para miembros.</span>
+          </button>
+        </div>
+
+        <div class="benefit-item-blog" role="listitem">
+          <button class="benefit-button" aria-describedby="home-tip-comunidad" type="button">
+            <span class="benefit-emoji-blog" aria-hidden="true">👥</span>
+            <span class="benefit-text-blog">Comunidad Exclusiva</span>
+            <span class="benefit-tooltip" id="home-tip-comunidad">Únete a otros emprendedores: networking, feedback y oportunidades de colaboración.</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials / Reviews Carousel Section -->
+  <section id="reseñas" class="container reviews-section">
+    <div class="reviews-header">
+      <h2>Valoraciones de nuestros clientes</h2>
+      <p>Mira qué dicen quienes confían en nuestros servicios</p>
+      <div class="trust-badge">⭐ Valoraciones y clientes satisfechos</div>
+    </div>
+    
+    <!-- Reviews Carousel using Swiper -->
+    <div class="reviews-swiper-container">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="review-card">
+            <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/2-1.png" alt="Valoración cliente 1" loading="lazy">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/1-2.jpg" alt="Valoración cliente 2" loading="lazy">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/3-1.png" alt="Valoración cliente 3" loading="lazy">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/4-1.png" alt="Valoración cliente 4" loading="lazy">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/5-1.png" alt="Valoración cliente 5" loading="lazy">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/6-1.png" alt="Valoración cliente 6" loading="lazy">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/7-1.png" alt="Valoración cliente 7" loading="lazy">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/8-1.png" alt="Valoración cliente 8" loading="lazy">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/9-1.png" alt="Valoración cliente 9" loading="lazy">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/10-1.png" alt="Valoración cliente 10" loading="lazy">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/11-1.png" alt="Valoración cliente 11" loading="lazy">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <img src="https://pacozom.wordpress.com/wp-content/uploads/2026/02/12-1.png" alt="Valoración cliente 12" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <!-- Navigation and pagination -->
+      <div class="swiper-button-prev reviews-prev" aria-label="Reseña anterior"></div>
+      <div class="swiper-button-next reviews-next" aria-label="Siguiente reseña"></div>
+      <div class="swiper-pagination reviews-pagination" aria-hidden="false"></div>
+    </div>
+  </section>
+   <!-- Widget de Pinterest: mostrará los pines del perfil (incluye vídeos cuando los haya) -->
+      <div class="pinterest-embed" aria-label="Pinterest">
+        <a data-pin-do="embedUser" href="https://www.pinterest.com/pacovalverdepealver/">Pacovalverde en Pinterest</a>
+      </div>
+
+  <!-- Modal de Merchandising -->
+  <div id="merchandising-modal-backdrop" class="consulta-modal-backdrop consulta-modal-hidden"></div>
+  <div id="merchandising-modal-container" class="consulta-modal-container consulta-modal-hidden">
+    <div class="consulta-modal-box" role="dialog" aria-modal="true" aria-labelledby="merchandising-modal-title">
+      <button id="merchandising-modal-close" class="consulta-modal-close" aria-label="Cerrar diálogo">×</button>
+      
+      <div class="consulta-modal-header">
+        <h2 id="merchandising-modal-title">🎁 Solicitud de Merchandising</h2>
+        <p>Cuéntame qué tipo de merchandising necesitas. Te haré una propuesta personalizada.</p>
+      </div>
+
+      <form id="merchandising-form">
+        <div class="consulta-form-section">
+          <h3>Tu información</h3>
+          
+          <label for="merch-nombre">Nombre:</label>
+          <input 
+            type="text" 
+            id="merch-nombre" 
+            name="nombre" 
+            required 
+            placeholder="Tu nombre y apellidos"
+          >
+
+          <label for="merch-email">Email:</label>
+          <input 
+            type="email" 
+            id="merch-email" 
+            name="email" 
+            required 
+            placeholder="Tu correo electrónico"
+          >
+
+          <label for="merch-empresa">Empresa / Proyecto:</label>
+          <input 
+            type="text" 
+            id="merch-empresa" 
+            name="empresa" 
+            placeholder="Nombre de tu empresa o proyecto"
+          >
+
+          <label for="merch-cantidad">Cantidad aproximada:</label>
+          <input 
+            type="number" 
+            id="merch-cantidad" 
+            name="cantidad" 
+            placeholder="ej. 100, 500, 1000 unidades"
+            min="1"
+          >
+        </div>
+
+        <div class="consulta-form-section">
+          <h3>¿Qué tipo de merchandising?</h3>
+          
+          <label for="merch-tipo">Tipo de producto:</label>
+          <select id="merch-tipo" name="tipo" required>
+            <option value="">Selecciona una opción...</option>
+            <option value="camisetas">Camisetas / Polos</option>
+            <option value="gorras">Gorras / Sombreros</option>
+            <option value="bolsas">Bolsas / Mochilas</option>
+            <option value="tazas">Tazas / Vasos</option>
+            <option value="botellas">Botellas / Cantimploras</option>
+            <option value="chapas">Chapas / Pulseras</option>
+            <option value="libretas">Libretas / Cuadernos</option>
+            <option value="stickers">Stickers / Pegatinas</option>
+            <option value="tote-bags">Tote Bags</option>
+            <option value="ropa-deportiva">Ropa deportiva</option>
+            <option value="otro">Otro tipo de producto</option>
+          </select>
+
+          <label for="merch-mensaje">Detalles de tu solicitud:</label>
+          <textarea 
+            id="merch-mensaje" 
+            name="mensaje" 
+            placeholder="Cuéntame: colores, diseño, presupuesto aproximado, fechas de entrega, etc."
+            style="min-height: 120px;"
+          ></textarea>
+        </div>
+
+        <div class="consulta-options-section">
+          <h3>¿Por dónde prefieres hablarme?</h3>
+          
+          <div class="consulta-options">
+            <button type="button" class="consulta-option-btn" data-option="merch-whatsapp">
+              <span class="consulta-option-icon">💬</span>
+              <div class="consulta-option-content">
+                <div class="consulta-option-title">WhatsApp</div>
+                <div class="consulta-option-desc">Rápido y directo</div>
+              </div>
+              <div class="consulta-option-check"></div>
+            </button>
+
+            <button type="button" class="consulta-option-btn" data-option="merch-telegram">
+              <span class="consulta-option-icon">✈️</span>
+              <div class="consulta-option-content">
+                <div class="consulta-option-title">Telegram</div>
+                <div class="consulta-option-desc">Privado y seguro</div>
+              </div>
+              <div class="consulta-option-check"></div>
+            </button>
+
+            <button type="button" class="consulta-option-btn" data-option="merch-email">
+              <span class="consulta-option-icon">📧</span>
+              <div class="consulta-option-content">
+                <div class="consulta-option-title">Email</div>
+                <div class="consulta-option-desc">Formal y profesional</div>
+              </div>
+              <div class="consulta-option-check"></div>
+            </button>
+          </div>
+        </div>
+
+        <button id="merchandising-send-btn" type="button" class="consulta-send-btn">
+          Enviar solicitud de merchandising
+        </button>
+
+        <div id="merchandising-feedback" class="consulta-feedback"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal anterior de Consulta -->
+  <div id="consulta-modal-backdrop" class="consulta-modal-backdrop consulta-modal-hidden"></div>
+  <div id="consulta-modal-container" class="consulta-modal-container consulta-modal-hidden">
+    <div class="consulta-modal-box" role="dialog" aria-modal="true" aria-labelledby="consulta-modal-title">
+      <button id="consulta-modal-close" class="consulta-modal-close" aria-label="Cerrar diálogo">×</button>
+      
+      <div class="consulta-modal-header">
+        <h2 id="consulta-modal-title">Consulta Gratuita</h2>
+        <p>Cuéntame tu proyecto y te asesoraré sin compromiso. Respuesta en 24h.</p>
+      </div>
+
+      <form id="consulta-form">
+        <!-- Sección del Formulario -->
+        <div class="consulta-form-section">
+          <h3>Tu información</h3>
+          
+          <label for="consulta-nombre">Nombre:</label>
+          <input 
+            type="text" 
+            id="consulta-nombre" 
+            name="nombre" 
+            required 
+            placeholder="Tu nombre y apellidos"
+          >
+
+          <label for="consulta-email">Email:</label>
+          <input 
+            type="email" 
+            id="consulta-email" 
+            name="email" 
+            required 
+            placeholder="Tu correo electrónico"
+          >
+
+          <label for="consulta-web">Web / Tienda (opcional):</label>
+          <input 
+            type="url" 
+            id="consulta-web" 
+            name="web" 
+            placeholder="https://"
+          >
+
+          <label for="consulta-mensaje">Mensaje (opcional):</label>
+          <textarea 
+            id="consulta-mensaje" 
+            name="mensaje" 
+            placeholder="Cuéntame sobre tu proyecto (ej. vender online, mejorar redes sociales, cursos digitales, etc.)"
+          ></textarea>
+        </div>
+
+        <!-- Sección de Opciones de Contacto -->
+        <div class="consulta-options-section">
+          <h3>¿Por dónde prefieres hablarme?</h3>
+          
+          <div class="consulta-options">
+            <!-- Opción WhatsApp -->
+            <button 
+              type="button" 
+              class="consulta-option-btn" 
+              data-option="whatsapp"
+            >
+              <span class="consulta-option-icon">💬</span>
+              <div class="consulta-option-content">
+                <div class="consulta-option-title">Enviar por WhatsApp</div>
+                <div class="consulta-option-desc">Respuesta rápida · Mensaje instantáneo</div>
+              </div>
+              <div class="consulta-option-check"></div>
+            </button>
+
+            <!-- Opción Telegram -->
+            <button 
+              type="button" 
+              class="consulta-option-btn" 
+              data-option="telegram"
+            >
+              <span class="consulta-option-icon">✈️</span>
+              <div class="consulta-option-content">
+                <div class="consulta-option-title">Enviar por Telegram</div>
+                <div class="consulta-option-desc">Chat privado · Seguro y discreto</div>
+              </div>
+              <div class="consulta-option-check"></div>
+            </button>
+
+            <!-- Opción Email -->
+            <button 
+              type="button" 
+              class="consulta-option-btn" 
+              data-option="email"
+            >
+              <span class="consulta-option-icon">📧</span>
+              <div class="consulta-option-content">
+                <div class="consulta-option-title">Enviar por Email</div>
+                <div class="consulta-option-desc">Profesional · Más formal</div>
+              </div>
+              <div class="consulta-option-check"></div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Botón de Envío -->
+        <button id="consulta-send-btn" type="button" class="consulta-send-btn">
+          Enviar solicitud
+        </button>
+
+        <!-- Feedback -->
+        <div id="consulta-feedback" class="consulta-feedback"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- CTA final con botones antes del footer -->
+  <section class="final-cta-section">
+    <div class="container">
+      <p class="final-cta-text"><span class="text-amarillo">Tu éxito digital empieza aquí. ¿Listo para transformar tu negocio?</span></p>
+      <div class="final-cta-buttons">
+        <a class="button outline" href="servicios2.html">Ver servicios</a>
+        <button class="button primary" data-open-consulta>Solicita una consulta gratis</button>
+        <a class="button" href="#reseñas">Ver mis reseñas</a>
+      </div>
+      
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="social-links footer-row" aria-label="Redes y página web de Pacozom">
+        <!-- Left web link (Instagram photo as left image) -->
+        <a class="social small-web web-left" href="paginahome.html" target="_blank" rel="noopener noreferrer" aria-label="Web Pacozom izquierda">
+          <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Pacozom" class="small-footer-logo" />
+        </a>
+
+        <!-- Center social icons: Facebook + Instagram -->
+        <div class="social-center">
+          <a class="social fb-center" href="https://www.facebook.com/profile.php?id=100093509592951" target="_blank" rel="noopener noreferrer" aria-label="Facebook Pacozom">
+            <!-- Facebook SVG -->
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M22 12C22 6.48 17.52 2 12 2S2 6.48 2 12c0 4.84 3.44 8.84 7.94 9.8v-6.93H7.9v-2.87h2.04V9.41c0-2.02 1.2-3.13 3.03-3.13.88 0 1.8.16 1.8.16v1.98h-1.01c-1 0-1.31.62-1.31 1.26v1.5h2.23l-.36 2.87h-1.87V21.8C18.56 20.84 22 16.84 22 12z" fill="#1877F2"/>
+            </svg>
+          </a>
+          <a class="social ig-center" href="https://www.instagram.com/pacozom/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pacozom">
+            <!-- Instagram SVG -->
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919A118.66 118.66 0 0 1 12 2.163zm0 1.441c-3.143 0-3.505.012-4.73.068-2.79.128-3.975 1.31-4.103 4.103-.056 1.225-.068 1.586-.068 4.73s.012 3.505.068 4.73c.128 2.793 1.31 3.975 4.103 4.103 1.225.056 1.586.068 4.73.068 3.143 0 3.505-.012 4.73-.068 2.79-.128 3.975-1.31 4.103-4.103.056-1.225.068-1.586-.068-4.73s-.012-3.505-.068-4.73c-.128-2.793-1.31-3.975-4.103-4.103-1.225-.056-1.586-.068-4.73-.068zm0 2.882a4.51 4.51 0 1 0 0 9.02 4.51 4.51 0 0 0 0-9.02zm0 7.538a3.028 3.028 0 1 1 0-6.056 3.028 3.028 0 0 1 0 6.056zm4.908-7.167a1.08 1.08 0 1 0 0-2.16 1.08 1.08 0 0 0 0 2.16z" fill="#E1306C"/>
+            </svg>
+          </a>
+          <a class="social" href="https://www.youtube.com/channel/UCYglOKrAM95nyPqcSDPjG0Q" target="_blank" rel="noopener noreferrer" aria-label="YouTube Pacozom">
+            <i class="fa-brands fa-youtube" style="font-size: 24px; color: #FF0000;"></i>
+          </a>
+          <a class="social" href="https://www.tiktok.com/@pacozom" target="_blank" rel="noopener noreferrer" aria-label="TikTok Pacozom">
+            <i class="fa-brands fa-tiktok" style="font-size: 24px; color: #000000; background-color: white; padding: 5px; border-radius: 5px;"></i>
+          </a>
+          <a class="social" href="https://es.pinterest.com/pacovalverdepealver/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest Pacozom">
+            <i class="fa-brands fa-pinterest" style="font-size: 24px; color: #E60023;"></i>
+          </a>
+          <a class="social x-center" href="https://x.com/ValverdePaco" target="_blank" rel="noopener noreferrer" aria-label="X Pacozom">
+            <!-- Icono X como imagen subida por el usuario -->
+            <img src="images/x.png" alt="X Pacozom" class="x-icon" />
+          </a>
+          <a class="social li-center" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Pacozom">
+            <i class="fa-brands fa-linkedin" style="font-size: 24px; color: #0077b5;"></i>
+          </a>
+        </div>
+
+        <!-- Right web link (logo) -->
+        <a class="social small-web web-right" href="paginahome.html" target="_blank" rel="noopener noreferrer" aria-label="Web Pacozom derecha">
+          <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" class="small-footer-logo" />
+        </a>
+      </div>
+     
+
+      <p>© 2025 Pacozom — Propuesta profesional. Autor: Paco Valverde</p>
+    </div>
+  </footer>
+
+
+  <!-- ===== MODAL DE CONTACTO DIRECTO (Premium Mejorado) - Generico ===== -->
+  <div id="contact-modal-backdrop" class="contact-modal-backdrop contact-modal-hidden" aria-hidden="true"></div>
+  <div id="contact-modal-container" class="contact-modal-container contact-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="contact-modal-box">
+      <!-- Botón cerrar -->
+      <button id="contact-modal-close" class="contact-modal-close" aria-label="Cerrar diálogo">×</button>
+
+      <!-- Header -->
+      <div class="contact-modal-header">
+        <h2 id="contact-modal-title">¿Cómo puedo ayudarte?</h2>
+        <p>Cuéntame primero en qué puedo ayudarte, luego elige tu método de contacto preferido</p>
+      </div>
+
+      <!-- Formulario con campo de servicio -->
+      <div class="contact-form-section">
+        <!-- Campo de servicio -->
+        <div class="contact-service-field">
+          <label for="contact-service">¿En qué necesitas ayuda? <span class="required">*</span></label>
+          <select id="contact-service" class="contact-service-select" aria-label="Selecciona el tipo de servicio">
+            <option value="">-- Elige una opción --</option>
+            <option value="tienda-online">🛒 Tienda Online</option>
+            <option value="marketing-digital">📱 Marketing Digital</option>
+            <option value="mentoria">🎓 Mentoría y Consultoría</option>
+            <option value="cursos">📚 Cursos y Formación</option>
+            <option value="branding">🎨 Branding y Diseño</option>
+            <option value="seo">🔍 SEO y Posicionamiento</option>
+            <option value="redes-sociales">📲 Redes Sociales</option>
+            <option value="otro">💡 Otro (especificar en mensaje)</option>
+          </select>
+        </div>
+
+        <!-- Campo de descripción adicional -->
+        <div class="contact-details-field">
+          <label for="contact-details">Cuéntame más (opcional)</label>
+          <textarea id="contact-details" class="contact-details-textarea" placeholder="Ejemplo: Quiero crear una tienda online para vender cursos..." maxlength="200" aria-label="Detalles adicionales"></textarea>
+          <span class="char-count"><span id="char-count">0</span>/200</span>
+        </div>
+      </div>
+
+      <!-- Opciones de contacto -->
+      <div class="contact-options">
+        <!-- WhatsApp -->
+        <button class="contact-option-btn" data-contact-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="contact-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Chat rápido e inmediato</p>
+        </button>
+
+        <!-- Email -->
+        <button class="contact-option-btn" data-contact-method="email" aria-label="Contactar por Email">
+          <div class="contact-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Mensaje profesional con detalles</p>
+        </button>
+
+        <!-- Telegram -->
+        <button class="contact-option-btn" data-contact-method="telegram" aria-label="Contactar por Telegram">
+          <div class="contact-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Contacto privado y seguro</p>
+        </button>
+      </div>
+
+      <!-- Mensaje de validación -->
+      <div id="contact-validation-msg" class="contact-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Footer con info -->
+      <div class="contact-modal-footer">
+        <p><strong>⏱️ Respuesta en 24h</strong></p>
+        <p>Estaré encantado de ayudarte a escalar tu negocio digital</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MODAL DE VENTA DE PRODUCTOS ===== -->
+  <div id="venta-modal-backdrop" class="venta-modal-backdrop venta-modal-hidden" aria-hidden="true"></div>
+  <div id="venta-modal-container" class="venta-modal-container venta-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="venta-modal-title">
+    <div class="venta-modal-box">
+      <button id="venta-modal-close" class="venta-modal-close" aria-label="Cerrar diálogo">×</button>
+      
+      <div class="venta-modal-header">
+        <h2 id="venta-modal-title">💰 Vende tu Producto o Bien</h2>
+        <p>Comparte fotos, describe qué vendes y fija el precio. Te ayudaré a venderlo rápido.</p>
+      </div>
+
+      <form class="venta-form" id="venta-form">
+        <!-- Upload de fotos -->
+        <div class="venta-form-group">
+          <label>Fotos del Producto/Bien</label>
+          <div class="venta-photo-upload" id="venta-photo-upload">
+            <span class="venta-photo-upload-icon">📸</span>
+            <p class="venta-photo-upload-text">Arrastra fotos aquí o haz clic para seleccionar<br><small>Máximo 5 fotos, PNG/JPG</small></p>
+            <input type="file" id="venta-photo-input" accept="image/*" multiple>
+          </div>
+          <div class="venta-photo-preview" id="venta-photo-preview"></div>
+        </div>
+
+        <!-- Descripción -->
+        <div class="venta-form-group">
+          <label for="venta-description">¿Qué vendes? Describe el producto o bien *</label>
+          <textarea id="venta-description" placeholder="Ej: Moto Honda CB 500, coche Renault Clio, Casa con terreno en..." maxlength="300" required></textarea>
+        </div>
+
+        <!-- Precio -->
+        <div class="venta-form-group">
+          <label for="venta-price">Precio que pides (€) *</label>
+          <input type="number" id="venta-price" placeholder="Ej: 5000" step="0.01" min="0" required>
+        </div>
+
+        <!-- Información de contacto (opcional) -->
+        <div class="venta-form-group">
+          <label for="venta-contact">Tu teléfono o nombre (opcional)</label>
+          <input type="text" id="venta-contact" placeholder="Para que te contacte sobre tu anuncio">
+        </div>
+      </form>
+
+      <!-- Opciones de contacto -->
+      <div class="venta-contact-options">
+        <button class="venta-contact-btn venta-btn-whatsapp" data-venta-method="whatsapp" aria-label="Enviar por WhatsApp">
+          <span class="venta-contact-btn-icon">💬</span>
+          WhatsApp
+        </button>
+        <button class="venta-contact-btn venta-btn-email" data-venta-method="email" aria-label="Enviar por Email">
+          <span class="venta-contact-btn-icon">📧</span>
+          Email
+        </button>
+        <button class="venta-contact-btn venta-btn-telegram" data-venta-method="telegram" aria-label="Enviar por Telegram">
+          <span class="venta-contact-btn-icon">✈️</span>
+          Telegram
+        </button>
+      </div>
+
+      <div class="venta-modal-footer">
+        <p>📋 Comparte tus fotos y te pondré a buscar comprador rápido</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MODAL DE COLABORACIONES ===== -->
+  <div id="collab-modal-backdrop" class="collab-modal-backdrop collab-modal-hidden" aria-hidden="true"></div>
+  <div id="collab-modal-container" class="collab-modal-container collab-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="collab-modal-title">
+    <div class="collab-modal-box">
+      <!-- Botón cerrar -->
+      <button id="collab-modal-close" class="collab-modal-close" aria-label="Cerrar diálogo">×</button>
+
+      <!-- Header -->
+      <div class="collab-modal-header">
+        <h2 id="collab-modal-title">🤝 Colaboremos Juntos</h2>
+        <p>Cuéntame tu propuesta de colaboración y elige cómo quieres contactarme</p>
+      </div>
+
+      <!-- Formulario -->
+      <div class="collab-form-section">
+        <!-- Campo de tipo de colaboración -->
+        <div class="collab-type-field">
+          <label for="collab-type">Tipo de Colaboración <span class="required">*</span></label>
+          <select id="collab-type" class="collab-type-select" aria-label="Selecciona el tipo de colaboración">
+            <option value="">-- Elige una opción --</option>
+            <option value="podcast-entrevista">🎙️ Podcast/Entrevista</option>
+            <option value="affiliate-programa">💰 Programa Afiliado</option>
+            <option value="contenido-colaborativo">📝 Contenido Colaborativo</option>
+            <option value="alianza-estrategica">🏢 Alianza Estratégica</option>
+            <option value="evento-conferencia">🎤 Evento/Conferencia</option>
+            <option value="producto-conjunto">🛍️ Producto Conjunto</option>
+            <option value="otro-propuesta">✨ Otra Propuesta</option>
+          </select>
+        </div>
+
+        <!-- Campo de detalles -->
+        <div class="collab-details-field">
+          <label for="collab-details">Cuéntame más sobre tu propuesta (opcional)</label>
+          <textarea id="collab-details" class="collab-details-textarea" placeholder="Comparte los detalles de tu propuesta de colaboración..." maxlength="300" aria-label="Detalles de colaboración"></textarea>
+          <span class="char-count"><span id="collab-char-count">0</span>/300</span>
+        </div>
+      </div>
+
+      <!-- Opciones de contacto -->
+      <div class="collab-options two-col">
+        <!-- WhatsApp -->
+        <button class="collab-option-btn" data-collab-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="collab-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Mensaje rápido</p>
+        </button>
+
+        <!-- Email -->
+        <button class="collab-option-btn" data-collab-method="email" aria-label="Contactar por Email">
+          <div class="collab-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Propuesta formal</p>
+        </button>
+
+        <!-- Telegram -->
+        <button class="collab-option-btn" data-collab-method="telegram" aria-label="Contactar por Telegram">
+          <div class="collab-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Chat privado</p>
+        </button>
+      </div>
+
+      <!-- Mensaje de validación -->
+      <div id="collab-validation-msg" class="collab-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Footer con info -->
+      <div class="collab-modal-footer">
+        <p><strong>⚡ Me encanta colaborar</strong></p>
+        <p>Exploremos oportunidades juntos para crear algo genial</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/podcast.js"></script>
+  <script src="js/consulta-modal.js"></script>
+  <script src="js/contact-direct-modal.js"></script>
+  <script src="js/venta-productos-modal.js"></script>
+  <!-- Lightbox modal para ampliar imágenes del carrusel -->
+  <div id="image-modal" class="image-modal" aria-hidden="true" hidden>
+    <div class="image-modal-backdrop" id="image-modal-backdrop"></div>
+    <div class="image-modal-content" role="dialog" aria-modal="true">
+      <button class="image-modal-close" id="image-modal-close" aria-label="Cerrar imagen">×</button>
+      <button class="image-modal-prev image-modal-nav" id="image-modal-prev" aria-label="Imagen anterior">‹</button>
+      <button class="image-modal-next image-modal-nav" id="image-modal-next" aria-label="Siguiente imagen">›</button>
+      <figure>
+        <img id="image-modal-img" src="" alt="Imagen ampliada" />
+        <figcaption id="image-modal-caption"></figcaption>
+      </figure>
+    </div>
+  </div>
+  <!-- Script oficial de Pinterest: renderiza widgets (perfil, tableros, pins) -->
+  <script async defer src="https://assets.pinterest.com/js/pinit.js"></script>
+  <script>
+    // El iframe de YouTube se carga directamente en la página para mostrar el vídeo.
+    // Si prefieres lazy-load para mejorar rendimiento, puedo restaurar el placeholder.
+  </script>
+  <script>
+    // El código de inicialización de Swiper se ha movido a js/script.js
+  </script>
+  <script src="js/merchandising-modal.js"></script>
+  <script src="js/collab-modal.js"></script>
+  
+  <!-- Countdown Timer para Telegram Premium CTA -->
+  <script>
+    function initTelegramCountdown() {
+      const countdownTimerElement = document.getElementById('countdown-timer');
+      
+      if (!countdownTimerElement) {
+        console.log('Countdown timer element not found');
+        return;
+      }
+
+      // Configurar la fecha de finalización: 30 días desde ahora
+      // Puedes cambiar esto a una fecha específica si lo necesitas
+      const endDate = new Date();
+      endDate.setDate(endDate.getDate() + 30);
+      endDate.setHours(23, 59, 59, 999);
+      
+      // También puedes usar una fecha fija si lo prefieres:
+      // const endDate = new Date('February 27, 2026 23:59:59').getTime();
+
+      function updateCountdown() {
+        const now = new Date().getTime();
+        const endTime = endDate.getTime();
+        const distance = endTime - now;
+
+        // Si el countdown terminó
+        if (distance < 0) {
+          document.getElementById('countdown-days').textContent = '00';
+          document.getElementById('countdown-hours').textContent = '00';
+          document.getElementById('countdown-minutes').textContent = '00';
+          document.getElementById('countdown-seconds').textContent = '00';
+          
+          // Cambiar el mensaje y estilo
+          const countdownNote = document.querySelector('.countdown-note');
+          if (countdownNote) {
+            countdownNote.textContent = '¡El acceso gratuito ha terminado! Ahora es membresía premium.';
+            countdownNote.style.color = '#e3d043';
+            countdownNote.style.fontWeight = 'bold';
+          }
+          
+          const countdownLabel = document.querySelector('.countdown-label');
+          if (countdownLabel) {
+            countdownLabel.innerHTML = '⏳ Oferta terminada - Acceso premium disponible';
+            countdownLabel.style.color = '#ff6b6b';
+          }
+          
+          return;
+        }
+
+        // Calcular días, horas, minutos, segundos
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        // Actualizar el DOM con valores formateados (con ceros a la izquierda)
+        document.getElementById('countdown-days').textContent = String(days).padStart(2, '0');
+        document.getElementById('countdown-hours').textContent = String(hours).padStart(2, '0');
+        document.getElementById('countdown-minutes').textContent = String(minutes).padStart(2, '0');
+        document.getElementById('countdown-seconds').textContent = String(seconds).padStart(2, '0');
+
+        // Efecto visual: pulsación cuando quedan menos de 3 horas
+        if (distance < (3 * 60 * 60 * 1000)) {
+          countdownTimerElement.style.animation = 'pulse-glow 2s ease-in-out infinite';
+          const badge = document.querySelector('.telegram-urgency-badge');
+          if (badge) {
+            badge.style.animation = 'badge-pulse 1.5s ease-in-out infinite, pulse-glow 2s ease-in-out infinite';
+          }
+        }
+      }
+
+      // Actualizar el countdown inmediatamente al cargar
+      updateCountdown();
+
+      // Actualizar cada segundo
+      const countdownInterval = setInterval(updateCountdown, 1000);
+
+      // Limpiar el intervalo si la página se descarga
+      window.addEventListener('beforeunload', function() {
+        clearInterval(countdownInterval);
+      });
+    }
+
+    // Esperar a que el DOM esté completamente cargado
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initTelegramCountdown);
+      document.addEventListener('DOMContentLoaded', initBookLaunchCountdown);
+    } else {
+      // Si el DOM ya está cargado
+      initTelegramCountdown();
+      initBookLaunchCountdown();
+    }
+
+    function initBookLaunchCountdown() {
+      const monthsEl = document.getElementById('book-months');
+      const daysEl = document.getElementById('book-days');
+      const hoursEl = document.getElementById('book-hours');
+      const minutesEl = document.getElementById('book-minutes');
+      const secondsEl = document.getElementById('book-seconds');
+      if (!monthsEl || !daysEl || !hoursEl || !minutesEl || !secondsEl) return;
+
+      const launchDate = new Date('July 19, 2026 23:07:00');
+
+      function updateBookCountdown() {
+        const nowDate = new Date();
+        if (nowDate >= launchDate) {
+          monthsEl.textContent = '00';
+          daysEl.textContent = '00';
+          hoursEl.textContent = '00';
+          minutesEl.textContent = '00';
+          secondsEl.textContent = '00';
+          return;
+        }
+
+        let months = (launchDate.getFullYear() - nowDate.getFullYear()) * 12 + (launchDate.getMonth() - nowDate.getMonth());
+        const monthCheck = new Date(nowDate.getTime());
+        monthCheck.setMonth(monthCheck.getMonth() + months);
+        if (monthCheck > launchDate) {
+          months -= 1;
+          monthCheck.setMonth(monthCheck.getMonth() - 1);
+        }
+
+        const remainder = launchDate.getTime() - monthCheck.getTime();
+        const days = Math.floor(remainder / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((remainder % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((remainder % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((remainder % (1000 * 60)) / 1000);
+
+        monthsEl.textContent = String(months).padStart(2, '0');
+        daysEl.textContent = String(days).padStart(2, '0');
+        hoursEl.textContent = String(hours).padStart(2, '0');
+        minutesEl.textContent = String(minutes).padStart(2, '0');
+        secondsEl.textContent = String(seconds).padStart(2, '0');
+      }
+
+      updateBookCountdown();
+      const bookInterval = setInterval(updateBookCountdown, 1000);
+      window.addEventListener('beforeunload', function() {
+        clearInterval(bookInterval);
+      });
+    }
+  </script>
+</body>
+</html>

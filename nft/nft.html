@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔥 Descubre mis NFT exclusivos | Paco Valverde 🔥</title>
+    <meta name="description" content="Colección exclusiva de NFT de Paco Valverde. Compra un NFT y desbloquea servicios únicos de salud, marketing y cocina saludable. ¡Oferta limitada!">
+    <meta name="keywords" content="NFT, Paco Valverde, salud, marketing digital, cocina saludable, coleccionables, servicios exclusivos">
+    <meta name="author" content="Paco Valverde">
+    <meta property="og:title" content="Descubre mis NFT exclusivos | Paco Valverde">
+    <meta property="og:description" content="Colección exclusiva de NFT con servicios únicos. ¡No te lo pierdas!">
+    <meta property="og:image" content="URL_DE_TU_IMAGEN_DESTACADA">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/consulta-modal.css">
+    <link rel="stylesheet" href="../css/contact-direct-modal.css">
+        <!-- Fallback CSS minimal -->
+        <style>
+            body{background:#172f3e;color:#fff;font-family:Arial, Helvetica, sans-serif;margin:0;padding:18px}
+            a{color:#1e90ff}
+        </style>
+    <link rel="stylesheet" href="../css/collab-modal.css">
+    <style>
+        :root {
+            --azul-marca: #172f3e;
+            --amarillo-marca: #e3d043;
+            --blanco-marca: #fff;
+        }
+        body {
+            background: linear-gradient(135deg, var(--azul-marca) 60%, #223344 100%);
+            color: var(--blanco-marca);
+        }
+        header {
+            padding: 40px 0 10px 0;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 3em;
+            color: var(--amarillo-marca);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0;
+            animation: parpadeo 1.5s infinite alternate;
+            text-shadow: 0 2px 12px #172f3e99;
+        }
+        @keyframes parpadeo {
+            0% { opacity: 1; }
+            100% { opacity: 0.7; }
+        }
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 10px 0 10px;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+            align-items: stretch;
+        }
+        article.nft-item {
+            background: var(--azul-marca);
+            border-radius: 18px;
+            box-shadow: 0 4px 24px rgba(23,47,62,0.25);
+            padding: 22px 18px 28px 18px;
+            flex: 0 1 calc((100% - 90px) / 4);
+            max-width: calc((100% - 90px) / 4);
+            box-sizing: border-box;
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            border: 2px solid var(--amarillo-marca);
+            display: flex;
+            flex-direction: column;
+        }
+        article.nft-item:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 8px 32px var(--amarillo-marca, #e3d04333);
+        }
+        .nft-img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin-bottom: 18px;
+            box-shadow: 0 2px 12px #172f3e55;
+            transition: transform 0.4s;
+            background: var(--blanco-marca);
+            object-fit: cover;
+        }
+        article.nft-item:hover .nft-img {
+            transform: scale(1.07);
+        }
+        .nft-title {
+            font-size: 1.45em;
+            color: var(--amarillo-marca);
+            font-weight: 700;
+            margin-bottom: 8px;
+            text-shadow: 0 1px 6px #172f3e88;
+        }
+        .nft-subtitle {
+            color: var(--blanco-marca);
+            font-weight: 700;
+            margin-bottom: 8px;
+            font-size: 1.02em;
+        }
+        .nft-access {
+            color: var(--blanco-marca);
+            font-weight: 700;
+            margin-top: 6px;
+            margin-bottom: 10px;
+            font-size: 0.98em;
+        }
+        .nft-description {
+            font-size: 1.08em;
+            color: var(--blanco-marca);
+            margin-bottom: 14px;
+        }
+        .nft-price {
+            font-size: 1.18em;
+            color: var(--amarillo-marca);
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        /* Estilos destacados para el precio Elite */
+        .nft-price.elite {
+            color: var(--blanco-marca);
+            background: linear-gradient(90deg, rgba(227,208,67,0.14), rgba(255,255,255,0.02));
+            padding: 8px 14px;
+            border-radius: 12px;
+            display: inline-block;
+            font-weight: 900;
+            box-shadow: 0 10px 30px rgba(227,208,67,0.12);
+            border: 1px solid rgba(227,208,67,0.9);
+            animation: pulseElite 2.8s ease-in-out infinite;
+            letter-spacing: 0.6px;
+        }
+
+        @keyframes pulseElite {
+            0% { transform: translateY(0) scale(1); box-shadow: 0 8px 20px rgba(227,208,67,0.10); }
+            50% { transform: translateY(-6px) scale(1.03); box-shadow: 0 18px 40px rgba(227,208,67,0.20); }
+            100% { transform: translateY(0) scale(1); box-shadow: 0 8px 20px rgba(227,208,67,0.10); }
+        }
+        .offer {
+            background: linear-gradient(90deg, var(--amarillo-marca) 60%, var(--azul-marca) 100%);
+            color: var(--azul-marca);
+            padding: 7px 0;
+            font-weight: bold;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            font-size: 1.05em;
+            box-shadow: 0 2px 8px var(--amarillo-marca, #e3d04333);
+        }
+        .bonus {
+            color: var(--amarillo-marca);
+            font-weight: 600;
+            margin-bottom: 12px;
+            font-size: 1.05em;
+        }
+        .cta-btn {
+            display: inline-block;
+            background: var(--amarillo-marca);
+            color: var(--azul-marca);
+            font-weight: bold;
+            padding: 10px 28px;
+            border-radius: 8px;
+            font-size: 1.1em;
+            margin-top: 12px;
+            text-decoration: none;
+            box-shadow: 0 2px 8px var(--amarillo-marca, #e3d04333);
+            transition: background 0.2s, color 0.2s;
+            margin-top: auto; /* empuja el botón al fondo de la tarjeta */
+            align-self: center;
+        }
+        /* Styles for expandable details without breaking button alignment */
+        details.nft-details {
+            margin-top: 10px;
+        }
+        details.nft-details summary {
+            cursor: pointer;
+            color: var(--amarillo-marca);
+            font-weight: 700;
+            list-style: none;
+            margin-bottom: 6px;
+        }
+        details.nft-details summary::-webkit-details-marker { display:none; }
+        details.nft-details .detail-body {
+            color: var(--blanco-marca);
+            font-size: 0.98em;
+            line-height: 1.35;
+            margin-top: 8px;
+        }
+        .cta-btn:hover {
+            background: var(--azul-marca);
+            color: var(--blanco-marca);
+            border: 2px solid var(--amarillo-marca);
+        }
+        .promo-text {
+            font-size: 2em;
+            color: var(--amarillo-marca);
+            font-weight: 900;
+            text-align: center;
+            margin: 60px auto 30px auto;
+            letter-spacing: 1px;
+            text-shadow: 0 2px 8px #172f3e;
+            display: block;
+            width: fit-content;
+            padding: 8px 18px;
+            border-radius: 12px;
+            background: linear-gradient(180deg, rgba(0,0,0,0.02), rgba(0,0,0,0.04));
+            animation: ignite 3s ease-in-out infinite;
+            will-change: text-shadow, transform, color;
+        }
+
+        @keyframes ignite {
+            0%   { color: rgba(227,208,67,0.55); text-shadow: 0 2px 6px rgba(23,47,62,0.35); transform: scale(1); opacity: 0.9 }
+            12%  { color: var(--amarillo-marca); text-shadow: 0 6px 18px rgba(227,208,67,0.28), 0 1px 2px rgba(23,47,62,0.35); transform: scale(1.02); opacity: 1 }
+            30%  { color: rgba(227,208,67,0.45); text-shadow: 0 2px 6px rgba(23,47,62,0.25); transform: scale(1); opacity: 0.95 }
+            50%  { color: var(--amarillo-marca); text-shadow: 0 10px 40px rgba(227,208,67,0.28), 0 2px 6px rgba(23,47,62,0.35); transform: scale(1.04); opacity: 1 }
+            72%  { color: rgba(227,208,67,0.5); text-shadow: 0 3px 10px rgba(23,47,62,0.28); transform: scale(1.01); opacity: 0.96 }
+            100% { color: rgba(227,208,67,0.55); text-shadow: 0 2px 6px rgba(23,47,62,0.35); transform: scale(1); opacity: 0.9 }
+        }
+
+        .promo-text:hover {
+            animation-play-state: paused;
+            transform: translateY(-6px) scale(1.04);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .promo-text {
+                animation: none !important;
+            }
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            background: #000;
+            margin: 20px auto;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        /* Levitar / flotar animación para el NFT central (más marcado) */
+        @keyframes floaty {
+            0% { transform: translateY(0px) scale(1); filter: drop-shadow(0 8px 14px rgba(0,0,0,0.12)); }
+            30% { transform: translateY(-20px) scale(1.06); filter: drop-shadow(0 26px 40px rgba(0,0,0,0.18)); }
+            60% { transform: translateY(-12px) scale(1.03); filter: drop-shadow(0 18px 30px rgba(0,0,0,0.14)); }
+            100% { transform: translateY(0px) scale(1); filter: drop-shadow(0 8px 14px rgba(0,0,0,0.12)); }
+        }
+
+        /* Animación específica para CriptoZOM (flotante, sutil) */
+        .nft-elite {
+            animation: floatyElite 4.5s ease-in-out infinite;
+            will-change: transform, filter;
+        }
+
+        @keyframes floatyElite {
+            0% { transform: translateY(0px) rotate(-0.4deg) scale(1); }
+            25% { transform: translateY(-14px) rotate(0.6deg) scale(1.03); }
+            50% { transform: translateY(-8px) rotate(-0.6deg) scale(1.02); }
+            75% { transform: translateY(-12px) rotate(0.4deg) scale(1.03); }
+            100% { transform: translateY(0px) rotate(-0.4deg) scale(1); }
+        }
+
+        /* Estilos para el contador de la edición Elite */
+        .elite-countdown {
+            display: inline-block;
+            background: linear-gradient(90deg, var(--amarillo-marca), rgba(227,208,67,0.85));
+            color: var(--azul-marca);
+            padding: 6px 10px;
+            border-radius: 12px;
+            font-weight: 900;
+            margin: 10px 0;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+            font-size: 0.98em;
+            text-align: center;
+        }
+
+        /* Imagen central: tamaño, animación, sombra y halo sutil */
+        .nft-central {
+            display: block;
+            margin: 6px auto 18px auto;
+            width: 280px;
+            max-width: 78%;
+            border-radius: 14px;
+            background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+            box-shadow: 0 8px 30px rgba(23,47,62,0.22);
+            transition: transform 0.35s ease, box-shadow 0.35s ease, filter 0.35s ease;
+            animation: floaty 3.8s cubic-bezier(.25,.8,.25,1) infinite;
+            will-change: transform, filter;
+            transform-origin: center bottom;
+        }
+
+        /* Halo sutil alrededor de la imagen central */
+        .nft-central::after {
+            content: '';
+            display: block;
+            width: 110%;
+            height: 38px;
+            margin: -18px auto 0 auto;
+            filter: blur(18px);
+            background: radial-gradient(ellipse at center, rgba(227,208,67,0.14), rgba(23,47,62,0.00));
+            border-radius: 50%;
+            opacity: 0.95;
+            pointer-events: none;
+        }
+
+        /* Pequeña interacción al pasar el ratón: pausa y sutil ascenso */
+        .nft-central:hover {
+            animation-play-state: paused;
+            transform: translateY(-8px) scale(1.06);
+            box-shadow: 0 26px 60px rgba(23,47,62,0.28);
+            filter: saturate(1.04) contrast(1.02);
+        }
+
+        /* Mantener respeto por la preferencia de reducir movimiento */
+        @media (prefers-reduced-motion: reduce) {
+            .nft-central {
+                animation: none !important;
+                transform: none !important;
+            }
+        }
+
+        /* Estilos del contador en amarillo de marca (más grande) */
+        .countdown-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .countdown-title {
+            font-size: 1.3em;
+            color: var(--blanco-marca);
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        #countdown {
+            display: inline-block;
+            font-size: 2.0em;
+            color: var(--amarillo-marca);
+            background: rgba(227,208,67,0.14);
+            padding: 10px 18px;
+            border-radius: 12px;
+            font-weight: 900;
+            box-shadow: 0 6px 24px rgba(227,208,67,0.14);
+            text-shadow: 0 3px 10px rgba(23,47,62,0.55);
+        }
+        /* Mensaje cuando expire la oferta */
+        #countdown .expired, #countdown.expired {
+            font-size: 1.25em;
+            padding: 12px 18px;
+            display: inline-block;
+            color: var(--blanco-marca);
+            background: linear-gradient(90deg, rgba(200,30,30,0.12), rgba(227,208,67,0.12));
+            border-radius: 10px;
+            font-weight: 900;
+        }
+        /* Clase alterna que pediste: levitando (aplicable a la imagen) */
+        .levitando {
+            display: block;
+            margin: 30px auto; /* centrada */
+            width: 200px;      /* tamaño sugerido */
+            animation: levitar 3s ease-in-out infinite;
+            will-change: transform;
+        }
+
+        @keyframes levitar {
+            0%   { transform: translateY(0); }
+            50%  { transform: translateY(-15px); }
+            100% { transform: translateY(0); }
+        }
+        /* Sección motivadora NFT sostenibilidad */
+        .nft-impact-section {
+            background: linear-gradient(135deg, rgba(227, 208, 67, 0.08) 0%, rgba(76, 175, 80, 0.08) 100%);
+            border: 2px solid rgba(76, 175, 80, 0.3);
+            border-radius: 20px;
+            padding: 60px 40px;
+            margin: 60px auto;
+            max-width: 900px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(76, 175, 80, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+        .nft-impact-section h2 {
+            font-size: 2.2em;
+            color: #e3d043;
+            margin-bottom: 24px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-shadow: 0 2px 10px rgba(23, 47, 62, 0.5);
+        }
+        .nft-impact-section p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+        .nft-impact-section .green-accent {
+            color: #4caf50;
+            font-weight: 700;
+        }
+        .nft-impact-divider {
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #4caf50, transparent);
+            margin: 30px 0;
+            border-radius: 2px;
+        }
+        
+        @media (max-width: 768px) {
+            .gallery {
+                flex-direction: column;
+                align-items: center;
+            }
+            article.nft-item {
+                width: 90vw;
+                max-width: 350px;
+            }
+            .nft-impact-section {
+                padding: 40px 20px;
+                margin: 40px 10px;
+            }
+            .nft-impact-section h2 {
+                font-size: 1.6em;
+            }
+            .nft-impact-section p {
+                font-size: 0.95em;
+            }
+        }
+        @media (max-width: 1200px) {
+            article.nft-item {
+                flex: 0 1 48%;
+                max-width: 48%;
+            }
+        }
+        /* Bloque sugerido debajo del vídeo */
+        .after-video {
+            max-width: 1100px;
+            margin: 26px auto 50px auto;
+            background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+            border-radius: 12px;
+            padding: 18px 20px;
+            text-align: center;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.2);
+        }
+        .after-video h2 {
+            color: var(--amarillo-marca);
+            margin: 0 0 8px 0;
+            font-size: 1.45em;
+            letter-spacing: 0.6px;
+        }
+        .after-video p { color: var(--blanco-marca); font-size: 1.05em; line-height: 1.5; margin: 6px 0; }
+        .after-video .cta-small { display: inline-block; background: var(--amarillo-marca); color: var(--azul-marca); padding: 10px 18px; border-radius: 8px; font-weight: 800; text-decoration: none; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <!-- MENÚ RESPONSIVE CON EMOJIS - PACOZOM -->
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <button class="menu-toggle-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+
+        <nav id="main-menu" class="main-menu" aria-hidden="true" role="navigation">
+          <button class="menu-close" aria-label="Cerrar menú">✕</button>
+          <ul class="menu-list">
+            <li><a href="../paginahome.html">🏠 Home</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">🛒 Tienda Online<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu tienda online">
+                <li><a href="https://es.wallapop.com/user/francov-473397259">Primera Mano</a></li>
+                <li><a href="https://es.wallapop.com/user/franciscov-445021808">Segunda Mano</a></li>
+                <li><a href="https://es.wallapop.com/user/nuriab-470208504">Electrónica y Componentes</a></li>
+                <li><a href="../casas-prefabricadas.html">Casas Prefabricadas</a></li>
+                <li><a href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746">Terrenos</a></li>
+                <li class="has-submenu">
+                  <button class="submenu-trigger" aria-expanded="false">📚 Libros<span class="submenu-arrow">▼</span></button>
+                  <ul class="submenu" aria-label="submenu libros">
+                    <li><a href="https://www.vinted.es/member/121968348-pacovalverde1987">📖 Libros de segunda mano</a></li>
+                    <li><a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02">📘 Mi libro - El Método Pacozom</a></li>
+                  </ul>
+                </li>
+                <li><a href="nft.html">Tienda NFT</a></li>
+                <li><a href="https://pacozom.wordpress.com/cuidado-de-la-piel-productos-y-cremas/">Cuidado de la piel</a></li>
+                <li class="has-submenu">
+                  <button class="submenu-trigger" aria-expanded="false">Salud & Bienestar<span class="submenu-arrow">▼</span></button>
+                  <ul class="submenu" aria-label="submenu salud y bienestar">
+                    <li><a href="https://healthyandhappyvalverde.wordpress.com/prueba-de-pagina/">Boots</a></li>
+                    <li><a href="https://healthyandhappyvalverde.wordpress.com/super-suplemento-fusion-copiar/">Fusion</a></li>
+                    <li><a href="https://healthyandhappyvalverde.wordpress.com/blog-2/">Indigo</a></li>
+                  </ul>
+                </li>
+                <li><a href="https://healthyandhappyvalverde.wordpress.com/home/">Zona Fitness</a></li>
+                <li><a href="#muebles">Muebles, Próximamente</a></li>
+              </ul>
+            </li>
+
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">📚 Cursos<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu cursos">
+                <li><a href="../cursos/cursos.html">Curso Marketing digital</a></li>
+                <li><a href="#">Inversión Segura en Criptomonedas, Próximamente</a></li>
+                <li><a href="#">Curso de Ventas, Próximamente</a></li>
+                <li><a href="#">Curso de Branding, Próximamente</a></li>
+                <li><a href="#chatgpt">Chat GPT, Próximamente</a></li>
+                <li><a href="#potcaster">Potcaster, próximamente</a></li>
+                <li><a href="#canva">Canva, Próximamente</a></li>
+                <li><a href="#woocommerce">Venta online, woocommerce, Próximamente</a></li>
+                <li><a href="#">Creador de Páginas Web, Próximamente</a></li>
+              </ul>
+            </li>
+
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">🎯 Servicios<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu servicios">
+                <li><a href="../servicios2.html">Nuestros Servicios</a></li>
+                <li><a href="../servicios2.html">Nuestros Presupuestos</a></li>
+                <li><a href="../servicios-ayuda-vender.html">💰 Ayuda a Vender</a></li>
+                <li style="display: flex;"><a href="../merchandising.html">🎁 Merchandising</a></li>
+                <li><a href="../vuelos-dron.html">🚁 Vuelos con Dron</a></li>
+                <li><a href="#">Marketing Digital, Próximamente</a></li>
+                <li><a href="#">SEO, Próximamente</a></li>
+                <li><a href="#">Publicidad, Próximamente</a></li>
+                <li><a href="#">Gestión de Redes Sociales, Próximamente</a></li>
+                <li><a href="#">Email Marketing, Próximamente</a></li>
+                <li><a href="#">Branding, Próximamente</a></li>
+              </ul>
+            </li>
+
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">📖 Blog<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu blog">
+                <li><a href="../blog.html">Blog Pacozom</a></li>
+              </ul>
+            </li>
+
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">ℹ️ Sobre Nosotros<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu sobre nosotros">
+                <li><a href="https://pacozom.wordpress.com/dondeestamosquienessomos/">¿Quiénes Somos?</a></li>
+                <li><a href="https://pacozom.wordpress.com/historia-manual-corporativo/">Historia</a></li>
+                <li><a href="https://pacozom.wordpress.com/historia-manual-corporativo/">Manual Corporativo</a></li>
+                <li><button class="menu-collab-premium" data-open-collab-modal aria-label="Colaboraciones y sinergias con Paco" role="menuitem">🤝 Colaboraciones &amp; Sinergias</button></li>
+                <li><a href="https://healthyandhappyvalverde.wordpress.com/blog/">Donación Criptomonedas</a></li>
+                <li><a href="https://es.wallapop.com/user/franciscov-445021808">Donación Comprando Afiliación</a></li>
+              </ul>
+            </li>
+
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">📞 Contáctanos<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu contáctanos">
+                <li><button class="menu-contact-premium" data-open-contact-modal aria-label="Contacto directo con Paco" role="menuitem">🚀 Contacto Directo</button></li>
+                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhPK91KPSCJB4-ZLhxTHnD9JTOB9YDy7W8Dfpz0TqrMXrUQ/viewform">📬 Newsletter</a></li>
+                <li><a href="#">📋 Formulario, Próximamente</a></li>
+                <li><a href="https://t.me/+73RwEETHmWkyNzI0">💬 Grupo Telegram</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+        <div class="menu-overlay" aria-hidden="true"></div>
+      </div>
+    </header>
+    <header>
+        <h1>🔥 Descubre mis NFT 🔥</h1>
+    </header>
+    <main>
+        <section class="gallery" aria-label="Galería de NFT exclusivos">
+            <article class="nft-item">
+                <img class="nft-img" src="./images/healthy-and-happy-muneco-de-accion.png" alt="Healthy and Happy Valverde NFT">
+                <div class="nft-title">Healthy and Happy Valverde</div>
+                <div class="nft-description">"No es el peso que pierdes, es la vida que ganas." Edición limitada Nº 5.</div>
+                <div class="nft-price">Precio: 1.5 BTC</div>
+                <div class="bonus">🎁 Regalo: Te ayudo a mantenerte en forma y saludable durante 5 días</div>
+                <a href="https://wa.me/34632367168?text=Hola%20Paco%20👋%20Quiero%20comprar%20el%20NFT%20Healthy%20and%20Happy%20Valverde%20(Edición%20Nº%205)%20💎" target="_blank" class="cta-btn">Comprar NFT</a>
+            </article>
+                <article class="nft-item central-item">
+                    <img class="nft-img nft-central" src="./images/nftpacozom.png" alt="Pacozom Edición Especial NFT">
+                <div class="nft-title">Pacozom Edición Especial</div>
+                <div class="nft-description">"Si quieres destacar, no dudes a Pacozom hablar." Edición coleccionable Nº 1.</div>
+                <div class="nft-price">Precio: 5 BTC</div>
+                <div class="offer">OFERTA LIMITADA</div>
+                <div class="bonus">🎁 Regalo: Servicios de marketing digital por 7 días</div>
+                <a href="https://wa.me/34632367168?text=Hola%20Paco%20👋%20Quiero%20comprar%20el%20NFT%20Pacozom%20Edición%20Especial%20(Nº%201%20-%20OFERTA%20LIMITADA)%20💎🔥" target="_blank" class="cta-btn">Comprar NFT</a>
+            </article>
+            <article class="nft-item">
+                <img class="nft-img" src="./images/nftcocinero.jpg" alt="Healthy Chef Valverde NFT">
+                <div class="nft-title">Healthy Chef Valverde</div>
+                <div class="nft-description">"¡No vivas para comer, come para vivir!" Edición limitada Nº 6.</div>
+                <div class="nft-price">Precio: 2 BTC</div>
+                <div class="bonus">🎁 Regalo: Asesoramiento exclusivo en alimentación saludable y una clase de cocina personalizada para aprender recetas saludables y deliciosas durante 6 días.</div>
+                <a href="https://wa.me/34632367168?text=Hola%20Paco%20👋%20Quiero%20comprar%20el%20NFT%20Healthy%20Chef%20Valverde%20(Edición%20Nº%206)%20💎" target="_blank" class="cta-btn">Comprar NFT</a>
+            </article>
+            <article class="nft-item">
+                <img class="nft-img nft-elite" src="../images/nftgenialcripto.png" alt="Criptozom Elite Edition NFT">
+                <div class="nft-title">CryptoZOM</div>
+                <div class="nft-subtitle">El gestor que nunca duerme</div>
+                <div class="nft-subtitle" style="color:var(--blanco-marca); font-weight:600; margin-bottom:8px;">Edición Coleccionable Nº 33 – Elite Edition</div>
+                <div class="nft-access">¡Acceso gratuito! tú eliges cuánto aportar y yo haré crecer tus criptos con visión a largo plazo.</div>
+                <details class="nft-details">
+                    <summary>Leer más</summary>
+                    <div class="detail-body">
+                        <p>💬 “Mientras otros duermen, tu cartera crece. Vigilando tus criptos 24/7.”</p>
+                        <p>Precio: 0 BTC — ¡Acceso gratuito! (La formación y asesoría incluidas están valoradas entre 300 € y 700 €, pero tú decides cuánto invertir para que gestione tus criptos a largo plazo)</p>
+                        <p>🔐 ¿Quieres que te gestione tus criptos? Con total transparencia y compromiso, pongo tu inversión a trabajar mientras tú descansas. Tú eliges la cantidad, yo me encargo de hacerlo crecer con visión estratégica y segura.</p>
+                        <p>🎁 Regalo exclusivo con tu NFT:</p>
+                        <ul>
+                            <li>🚀 Formación personalizada (valorada entre 300 € y 700 €): te enseño paso a paso a crear tu billetera digital, proteger tus activos y moverte con seguridad en el mundo cripto.</li>
+                            <li>📈 Gestión de inversión a largo plazo: más de 1 año de estrategia enfocada en crecimiento sostenido.</li>
+                            <li>📄 PDF descargable: plataformas recomendadas, estrategias probadas y criptomonedas con mayor potencial de éxito.</li>
+                        </ul>
+                        <p>✨ Ideal para principiantes que quieren empezar con seguridad y para quienes buscan un gestor confiable que nunca duerme.</p>
+                        <p>📩 Solicita tu acceso ahora y empieza a invertir con visión de futuro.</p>
+                    </div>
+                </details>
+                <div class="elite-countdown" aria-hidden="false">Oferta termina en: <span id="countdown-elite">calculando...</span></div>
+                <div class="nft-price elite">Precio: 0 BTC — ¡Acceso gratuito!</div>
+                <div class="bonus">🎁 Formación + Asesoría valorada en ( 300 € a 700 € ) + PDF descargable gratis </div>
+                <a href="https://wa.me/34632367168?text=Hola%20Paco%20%F0%9F%91%8B%20Quiero%20el%20NFT%20CryptoZOM%20Ed.%20N%C2%BA%2033%20Elite%20Edition%20-%20Solicito%20gesti%C3%B3n%20y%20formaci%C3%B3n.%20Gracias." target="_blank" class="cta-btn">Comprar NFT</a>
+            </article>
+        </section>
+        <div class="countdown-container">
+            <div class="countdown-title">¡Oferta termina en:</div>
+            <div id="countdown" class="countdown"></div>
+        </div>
+        <div class="promo-text">🔥 ¡Compra un NFT y desbloquea un servicio exclusivo! 🔥</div>
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/oGWOApyO4zY?start=6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+
+        <!-- Bloque sugerido debajo del vídeo -->
+        <div class="after-video" aria-label="Resumen y llamada a la acción">
+            <h2>¿Listo para que tus criptos trabajen por ti?</h2>
+            <p>Compra la edición <strong>CryptoZOM Elite</strong> y desbloquea formación personalizada, gestión de inversión a largo plazo y nuestro PDF estratégico. Plazas limitadas — reserva tu acceso y recibe soporte prioritario.</p>
+            <a class="cta-small" href="https://wa.me/34632367168?text=Hola%20Paco%20👋%20Quiero%20reservar%20mi%20acceso%20a%20CryptoZOM%20Elite%20(Ed.%2033)%20-%20Solicito%20informaci%C3%B3n%20y%20gesti%C3%B3n." target="_blank">Solicitar acceso Elite</a>
+        </div>
+    </main>
+
+    <!-- Sección Motivadora: Impacto y Sostenibilidad -->
+    <section class="nft-impact-section" aria-label="Impacto ambiental y propósito de nuestros NFTs">
+        <h2>🌍 Creatividad que transforma el mundo</h2>
+        
+        <p>Invertir en estos NFTs no solo es arte digital, es <span class="green-accent">invertir en futuro</span>. Porque juntos transformamos creatividad en acción: parte de cada compra se dedica a apoyar <span class="green-accent">proyectos medioambientales</span> que generan impacto real.</p>
+        
+        <div class="nft-impact-divider"></div>
+        
+        <p>Creemos en un futuro donde la creatividad impulsa la sostenibilidad. Cada NFT que adquieres no solo es una obra digital, es un paso hacia un <span class="green-accent">mundo más verde</span>. Gracias por ser parte de este cambio. 🌱</p>
+    </section>
+
+        <footer class="footer">
+                <div class="container">
+                    <div class="social-links footer-row" aria-label="Redes y página web de Pacozom">
+                        <!-- Left web link (Instagram photo as left image) -->
+                        <a class="social small-web web-left" href="../paginahome.html" target="_blank" rel="noopener noreferrer" aria-label="Web Pacozom izquierda">
+                            <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Pacozom" class="small-footer-logo" />
+                        </a>
+
+                        <!-- Center social icons: Facebook + Instagram -->
+                        <div class="social-center">
+                            <a class="social fb-center" href="https://www.facebook.com/profile.php?id=100093509592951" target="_blank" rel="noopener noreferrer" aria-label="Facebook Pacozom">
+                                <!-- Facebook SVG -->
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path d="M22 12C22 6.48 17.52 2 12 2S2 6.48 2 12c0 4.84 3.44 8.84 7.94 9.8v-6.93H7.9v-2.87h2.04V9.41c0-2.02 1.2-3.13 3.03-3.13.88 0 1.8.16 1.8.16v1.98h-1.01c-1 0-1.31.62-1.31 1.26v1.5h2.23l-.36 2.87h-1.87V21.8C18.56 20.84 22 16.84 22 12z" fill="#1877F2"/>
+                                </svg>
+                            </a>
+                            <a class="social ig-center" href="https://www.instagram.com/pacozom/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pacozom">
+                                <!-- Instagram SVG -->
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919A118.66 118.66 0 0 1 12 2.163zm0 1.441c-3.143 0-3.505.012-4.73.068-2.79.128-3.975 1.31-4.103 4.103-.056 1.225-.068 1.586-.068 4.73s.012 3.505.068 4.73c.128 2.793 1.31 3.975 4.103 4.103 1.225.056 1.586.068 4.73.068 3.143 0 3.505-.012 4.73-.068 2.79-.128 3.975-1.31 4.103-4.103.056-1.225.068-1.586-.068-4.73s-.012-3.505-.068-4.73c-.128-2.793-1.31-3.975-4.103-4.103-1.225-.056-1.586-.068-4.73-.068zm0 2.882a4.51 4.51 0 1 0 0 9.02 4.51 4.51 0 0 0 0-9.02zm0 7.538a3.028 3.028 0 1 1 0-6.056 3.028 3.028 0 0 1 0 6.056zm4.908-7.167a1.08 1.08 0 1 0 0-2.16 1.08 1.08 0 0 0 0 2.16z" fill="#E1306C"/>
+                                </svg>
+                            </a>
+                            <a class="social" href="https://www.youtube.com/channel/UCYglOKrAM95nyPqcSDPjG0Q" target="_blank" rel="noopener noreferrer" aria-label="YouTube Pacozom">
+                                <i class="fa-brands fa-youtube" style="font-size: 24px; color: #FF0000;"></i>
+                            </a>
+                            <a class="social" href="https://www.tiktok.com/@pacozom" target="_blank" rel="noopener noreferrer" aria-label="TikTok Pacozom">
+                                <i class="fa-brands fa-tiktok" style="font-size: 24px; color: #000000; background-color: white; padding: 5px; border-radius: 5px;"></i>
+                            </a>
+                            <a class="social" href="https://es.pinterest.com/pacovalverdepealver/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest Pacozom">
+                                <i class="fa-brands fa-pinterest" style="font-size: 24px; color: #E60023;"></i>
+                            </a>
+                            <a class="social x-center" href="https://x.com/ValverdePaco" target="_blank" rel="noopener noreferrer" aria-label="X Pacozom">
+                                <!-- Icono X como imagen localizada en la carpeta images/ raíz -->
+                                <img src="../images/x.png" alt="X Pacozom" class="x-icon" />
+                            </a>
+                            <a class="social li-center" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Pacozom">
+                                <i class="fa-brands fa-linkedin" style="font-size: 24px; color: #0077b5;"></i>
+                            </a>
+                        </div>
+
+                        <!-- Right web link (logo) -->
+                        <a class="social small-web web-right" href="../paginahome.html" target="_blank" rel="noopener noreferrer" aria-label="Web Pacozom derecha">
+                            <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" class="small-footer-logo" />
+                        </a>
+                    </div>
+
+                    <p>© 2025 Paco Valverde — Todos los derechos reservados</p>
+                </div>
+            </footer>
+    <script>
+        // Cuenta atrás hasta una fecha objetivo
+        function startCountdown(targetDate, elementId) {
+            const countdown = document.getElementById(elementId);
+            function updateCountdown() {
+                const now = new Date().getTime();
+                const distance = targetDate - now;
+                if (distance < 0) {
+                    countdown.innerHTML = '<span class="expired">¡La oferta ha terminado!</span>';
+                    countdown.classList.add('expired');
+                    return;
+                }
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+                countdown.innerHTML = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+            }
+            updateCountdown();
+            return setInterval(updateCountdown, 1000);
+        }
+
+        // Iniciar el contador global existente (7 días desde ahora + 5 minutos)
+        const targetDate = new Date();
+        targetDate.setDate(targetDate.getDate() + 7);
+        targetDate.setMinutes(targetDate.getMinutes() + 5);
+        startCountdown(targetDate.getTime(), 'countdown');
+
+        // Contador para la edición Elite: 3 meses desde ahora (aprox. 3 meses)
+        function startEliteCountdown(targetDate, elementId) {
+            const countdown = document.getElementById(elementId);
+            function update() {
+                const now = new Date().getTime();
+                const distance = targetDate - now;
+                if (distance < 0) {
+                    countdown.innerHTML = '<span class="expired">¡Oferta Elite finalizada!</span>';
+                    countdown.classList.add('expired');
+                    return;
+                }
+                const totalDays = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const months = Math.floor(totalDays / 30);
+                const days = totalDays % 30;
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+                countdown.innerHTML = `${months} meses ${days}d ${hours}h ${minutes}m ${seconds}s`;
+            }
+            update();
+            return setInterval(update, 1000);
+        }
+
+        const eliteTarget = new Date();
+        eliteTarget.setMonth(eliteTarget.getMonth() + 3);
+        startEliteCountdown(eliteTarget.getTime(), 'countdown-elite');
+    </script>
+
+
+  <!-- ===== MODAL DE COLABORACIONES ===== -->
+  <div id="contact-modal-backdrop" class="contact-modal-backdrop contact-modal-hidden" aria-hidden="true"></div>
+  <div id="contact-modal-container" class="contact-modal-container contact-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="contact-modal-box">
+      <!-- Botón cerrar -->
+      <button id="contact-modal-close" class="contact-modal-close" aria-label="Cerrar diálogo">×</button>
+
+      <!-- Header -->
+      <div class="contact-modal-header">
+        <h2 id="contact-modal-title">¿Cómo puedo ayudarte?</h2>
+        <p>Cuéntame primero en qué puedo ayudarte, luego elige tu método de contacto preferido</p>
+      </div>
+
+      <!-- Formulario con campo de servicio -->
+      <div class="contact-form-section">
+        <!-- Campo de servicio -->
+        <div class="contact-service-field">
+          <label for="contact-service">¿En qué necesitas ayuda? <span class="required">*</span></label>
+          <select id="contact-service" class="contact-service-select" aria-label="Selecciona el tipo de servicio">
+            <option value="">-- Elige una opción --</option>
+            <option value="tienda-online">🛒 Tienda Online</option>
+            <option value="marketing-digital">📱 Marketing Digital</option>
+            <option value="mentoria">🎓 Mentoría y Consultoría</option>
+            <option value="cursos">📚 Cursos y Formación</option>
+            <option value="branding">🎨 Branding y Diseño</option>
+            <option value="seo">🔍 SEO y Posicionamiento</option>
+            <option value="redes-sociales">📲 Redes Sociales</option>
+            <option value="otro">💡 Otro (especificar en mensaje)</option>
+          </select>
+        </div>
+
+        <!-- Campo de descripción adicional -->
+        <div class="contact-details-field">
+          <label for="contact-details">Cuéntame más (opcional)</label>
+          <textarea id="contact-details" class="contact-details-textarea" placeholder="Ejemplo: Quiero crear una tienda online para vender cursos..." maxlength="200" aria-label="Detalles adicionales"></textarea>
+          <span class="char-count"><span id="char-count">0</span>/200</span>
+        </div>
+      </div>
+
+      <!-- Opciones de contacto -->
+      <div class="contact-options">
+        <!-- WhatsApp -->
+        <button class="contact-option-btn" data-contact-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="contact-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Chat rápido e inmediato</p>
+        </button>
+
+        <!-- Email -->
+        <button class="contact-option-btn" data-contact-method="email" aria-label="Contactar por Email">
+          <div class="contact-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Mensaje profesional con detalles</p>
+        </button>
+
+        <!-- Telegram -->
+        <button class="contact-option-btn" data-contact-method="telegram" aria-label="Contactar por Telegram">
+          <div class="contact-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Contacto privado y seguro</p>
+        </button>
+      </div>
+
+      <!-- Mensaje de validación -->
+      <div id="contact-validation-msg" class="contact-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Footer con info -->
+      <div class="contact-modal-footer">
+        <p><strong>⏱️ Respuesta en 24h</strong></p>
+        <p>Estaré encantado de ayudarte a escalar tu negocio digital</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MODAL DE COLABORACIONES ===== -->
+  <div id="collab-modal-backdrop" class="collab-modal-backdrop collab-modal-hidden" aria-hidden="true"></div>
+  <div id="collab-modal-container" class="collab-modal-container collab-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="collab-modal-title">
+    <div class="collab-modal-box">
+      <!-- Botón cerrar -->
+      <button id="collab-modal-close" class="collab-modal-close" aria-label="Cerrar diálogo">×</button>
+
+      <!-- Header -->
+      <div class="collab-modal-header">
+        <h2 id="collab-modal-title">🤝 Colaboremos Juntos</h2>
+        <p>Cuéntame tu propuesta de colaboración y elige cómo quieres contactarme</p>
+      </div>
+
+      <!-- Formulario -->
+      <div class="collab-form-section">
+        <!-- Campo de tipo de colaboración -->
+        <div class="collab-type-field">
+          <label for="collab-type">Tipo de Colaboración <span class="required">*</span></label>
+          <select id="collab-type" class="collab-type-select" aria-label="Selecciona el tipo de colaboración">
+            <option value="">-- Elige una opción --</option>
+            <option value="podcast-entrevista">🎙️ Podcast/Entrevista</option>
+            <option value="affiliate-programa">💰 Programa Afiliado</option>
+            <option value="contenido-colaborativo">📝 Contenido Colaborativo</option>
+            <option value="alianza-estrategica">🏢 Alianza Estratégica</option>
+            <option value="evento-conferencia">🎤 Evento/Conferencia</option>
+            <option value="producto-conjunto">🛍️ Producto Conjunto</option>
+            <option value="otro-propuesta">✨ Otra Propuesta</option>
+          </select>
+        </div>
+
+        <!-- Campo de detalles -->
+        <div class="collab-details-field">
+          <label for="collab-details">Cuéntame más sobre tu propuesta (opcional)</label>
+          <textarea id="collab-details" class="collab-details-textarea" placeholder="Comparte los detalles de tu propuesta de colaboración..." maxlength="300" aria-label="Detalles de colaboración"></textarea>
+          <span class="char-count"><span id="collab-char-count">0</span>/300</span>
+        </div>
+      </div>
+
+      <!-- Opciones de contacto -->
+      <div class="collab-options two-col">
+        <!-- WhatsApp -->
+        <button class="collab-option-btn" data-collab-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="collab-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Mensaje rápido</p>
+        </button>
+
+        <!-- Email -->
+        <button class="collab-option-btn" data-collab-method="email" aria-label="Contactar por Email">
+          <div class="collab-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Propuesta formal</p>
+        </button>
+
+        <!-- Telegram -->
+        <button class="collab-option-btn" data-collab-method="telegram" aria-label="Contactar por Telegram">
+          <div class="collab-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Chat privado</p>
+        </button>
+      </div>
+
+      <!-- Mensaje de validación -->
+      <div id="collab-validation-msg" class="collab-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Footer con info -->
+      <div class="collab-modal-footer">
+        <p><strong>⚡ Me encanta colaborar</strong></p>
+        <p>Exploremos oportunidades juntos para crear algo genial</p>
+      </div>
+    </div>
+  </div>
+  <!-- Scripts comunes: Swiper + lógica de menús y modales (rutas relativas) -->
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+  <script src="../js/consulta-modal.js"></script>
+  <script src="../js/contact-direct-modal.js"></script>
+  <script src="../js/merchandising-modal.js"></script>
+  <script src="../js/collab-modal.js"></script>
+</body>
+</html>
