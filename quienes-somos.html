@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¿Quiénes somos? — Pacozom y Healthy &amp; Happy Valverde</title>
+  <meta name="description" content="Conoce a Paco Valverde: con PACOZOM enseña marketing digital y venta online a emprendedores; con Healthy &amp; Happy Valverde comparte hábitos saludables, ejercicio y recetas.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/consulta-modal.css">
+  <link rel="stylesheet" href="css/contact-direct-modal.css">
+  <link rel="stylesheet" href="css/collab-modal.css">
+  <link rel="stylesheet" href="css/venta-productos-modal.css">
+  <link rel="stylesheet" href="css/select-styles.css">
+  <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- Estilos propios de esta página (misma base que impresion-3d.html) -->
+  <style>
+    body{background:#172f3e;color:#fff;font-family:Arial, Helvetica, sans-serif;margin:0;padding:18px}
+    a{color:#e3d043}
+    :focus-visible{outline:3px solid #e3d043;outline-offset:3px}
+    /* Color de acento de Healthy & Happy (rojo de su logo, aclarado para que se lea bien sobre fondo oscuro) */
+    .qs-hh{--qs-accent:#ff6b6b}
+
+    .qs-badge{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(227,208,67,0.15);border:1px solid rgba(227,208,67,0.5);color:#e3d043;font-weight:700;font-size:14px}
+    .qs-hh .qs-badge{background:rgba(255,107,107,0.12);border-color:rgba(255,107,107,0.5);color:var(--qs-accent)}
+
+    /* Cabecera */
+    .qs-hero{padding:34px 0 10px}
+    .qs-hero__grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,0.85fr);gap:32px;align-items:center}
+    .qs-hero h1{margin:12px 0 14px;font-size:clamp(32px,4.4vw,50px);line-height:1.12;color:#fff}
+    .qs-hero h1 span{color:#e3d043}
+    .qs-hero__lead{margin:0 0 18px;font-size:clamp(17px,1.6vw,20px);line-height:1.6;color:rgba(255,255,255,0.9)}
+    .qs-hero__photo{margin:0}
+    .qs-hero__photo img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid rgba(227,208,67,0.35);box-shadow:0 20px 50px rgba(0,0,0,0.35);cursor:zoom-in}
+    .qs-hero__photo figcaption{margin-top:8px;font-size:14px;text-align:center;color:rgba(255,255,255,0.75)}
+    .qs-brands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+    .qs-brands a{display:flex;align-items:center;gap:12px;min-height:44px;padding:12px 14px;border-radius:14px;background:#0f2430;border:1px solid rgba(227,208,67,0.35);color:#fff;text-decoration:none}
+    .qs-brands a:hover{background:rgba(227,208,67,0.1)}
+    .qs-brands img{width:52px;height:52px;object-fit:contain;border-radius:10px;background:#fff;flex:0 0 auto}
+    .qs-brands .qs-brands__pcz img{background:#172f3e}
+    .qs-brands strong{display:block;color:#e3d043}
+    .qs-brands .qs-brands__hh{border-color:rgba(255,107,107,0.45)}
+    .qs-brands .qs-brands__hh strong{color:#ff6b6b}
+    .qs-brands span{font-size:14px;color:rgba(255,255,255,0.8)}
+
+    /* Secciones */
+    main.qs-main{padding:18px 36px 28px}
+    .qs-section{margin-top:18px;padding:24px;scroll-margin-top:90px}
+    .qs-section h2{margin:12px 0 6px;color:#e3d043;font-size:clamp(26px,3vw,36px);line-height:1.15}
+    .qs-hh h2{color:var(--qs-accent)}
+    .qs-role{margin:0 0 14px;font-weight:700;color:rgba(255,255,255,0.85)}
+    .qs-section p,.qs-section li{color:#fff;font-size:16px;line-height:1.65}
+    .qs-section h3{margin:22px 0 10px;color:#fff;font-size:20px}
+    .qs-h-icon{color:#e3d043;margin-right:4px}
+    .qs-pcz .qs-cards{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+    @media(max-width:720px){ .qs-pcz .qs-cards{grid-template-columns:1fr} }
+    .qs-pcz{border:1px solid rgba(227,208,67,0.35)}
+    .qs-hh{border:1px solid rgba(255,107,107,0.4)}
+
+    .qs-split{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px;align-items:start}
+    .qs-logo{margin:0;padding:18px;border-radius:18px;background:#0f2430;border:1px solid rgba(255,255,255,0.08);text-align:center}
+    .qs-logo img{display:block;width:100%;height:auto;border-radius:12px;cursor:zoom-in}
+    .qs-hh .qs-logo{background:#fff}
+    .qs-logo figcaption{margin-top:10px;font-weight:800;font-size:15px;color:#e3d043}
+    .qs-hh .qs-logo figcaption{color:#8a1c1c}
+
+    .qs-quote{margin:16px 0 0;padding:14px 18px;border-left:4px solid #e3d043;border-radius:10px;background:rgba(227,208,67,0.1);font-size:18px !important;font-style:italic}
+    .qs-hh .qs-quote{border-left-color:var(--qs-accent);background:rgba(255,107,107,0.1)}
+
+    /* Tarjetas de "lo que hago" */
+    .qs-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:0;padding:0;list-style:none}
+    .qs-cards li{display:flex}
+    .qs-card{display:flex;flex-direction:column;gap:4px;width:100%;padding:16px;border-radius:14px;background:#0f2430;border:1px solid rgba(255,255,255,0.08);color:#fff;text-decoration:none;line-height:1.5}
+    a.qs-card:hover,button.qs-card:hover{border-color:rgba(227,208,67,0.6);background:rgba(227,208,67,0.06)}
+    button.qs-card{font:inherit;line-height:1.5;text-align:left;cursor:pointer}
+    .qs-card strong{font-size:17px;color:#e3d043}
+    .qs-hh .qs-card strong{color:var(--qs-accent)}
+    .qs-card span{font-size:15px;color:rgba(255,255,255,0.85)}
+    .qs-card em{margin-top:auto;padding-top:6px;font-style:normal;font-size:14px;font-weight:700;color:#e3d043}
+    .qs-hh .qs-card em{color:var(--qs-accent)}
+    .qs-hh a.qs-card:hover{border-color:rgba(255,107,107,0.6);background:rgba(255,107,107,0.06)}
+
+    /* Tarjetas de visita */
+    .qs-bizcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:4px}
+    .qs-bizcards figure{margin:0}
+    .qs-bizcards img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 10px 26px rgba(0,0,0,0.3);cursor:zoom-in}
+
+    .qs-box{margin:18px 0 0;padding:16px 18px;border-radius:12px;background:#0f2430;border:1px solid rgba(227,208,67,0.35)}
+    .qs-box p{margin:0}
+    .qs-box strong{color:#e3d043}
+    .qs-hh .qs-box{border-color:rgba(255,107,107,0.4)}
+    .qs-hh .qs-box strong{color:var(--qs-accent)}
+    .qs-book{scroll-margin-top:90px}
+    .qs-book p + p{margin-top:10px}
+    .qs-book__title{font-size:19px !important;font-weight:700}
+    .qs-book__tag{display:inline-block;margin-left:6px;padding:3px 10px;border-radius:999px;background:rgba(255,107,107,0.15);border:1px solid rgba(255,107,107,0.5);color:#ff6b6b;font-size:13px;font-weight:700;vertical-align:middle}
+    .qs-note{margin-top:14px;font-size:14px !important;color:rgba(255,255,255,0.72) !important;font-style:italic}
+
+    .qs-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+    .qs-actions .button{min-height:44px;white-space:normal;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+    .qs-btn-hh{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border-radius:8px;background:#ff6b6b;color:#172f3e;font-weight:800;text-decoration:none;border:2px solid #ff6b6b}
+    .qs-btn-hh:hover{background:#ff8585;border-color:#ff8585}
+    .qs-btn-hh--outline{background:transparent;color:#ff6b6b}
+    .qs-btn-hh--outline:hover{background:rgba(255,107,107,0.12);color:#ff8585}
+
+    /* Historia */
+    .qs-story{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start}
+    .qs-story__icon{font-size:40px;line-height:1}
+    .qs-story__lead{font-size:clamp(20px,2vw,24px) !important;font-weight:800;color:#e3d043 !important;margin-top:4px}
+    .qs-story__punch{font-size:clamp(18px,1.8vw,21px) !important;font-weight:700}
+
+    /* Tip de marketing */
+    .qs-tip ul{margin:0;padding-left:20px}
+    .qs-tip li{margin-bottom:8px}
+
+    /* Contacto */
+    .qs-contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .qs-contact__card{padding:20px;border-radius:14px;background:#0f2430;border:1px solid rgba(227,208,67,0.35)}
+    .qs-contact__card.is-hh{border-color:rgba(255,107,107,0.45)}
+    .qs-contact__card h3{margin:0 0 4px;color:#e3d043}
+    .qs-contact__card.is-hh h3{color:#ff6b6b}
+    .qs-contact__card ul{list-style:none;margin:12px 0 0;padding:0}
+    .qs-contact__card li{margin-bottom:6px;word-break:break-word}
+    .qs-contact__card li a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+    /* Sígueme */
+    .qs-follow-line{margin:36px 0 0;text-align:center;font-size:clamp(20px,2.2vw,26px);font-weight:800;color:#fff}
+    /* Visor ampliado (mismo patrón que vuelos-dron) */
+    .lightbox-modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px}
+    .lightbox-modal[aria-hidden="true"]{display:none}
+    .lightbox-modal__inner{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+    .lightbox-modal__image{max-width:90%;max-height:85%;object-fit:contain;cursor:zoom-in}
+    .lightbox-modal__close{position:absolute;top:20px;right:20px;background:none;border:none;font-size:32px;color:#fff;cursor:pointer;z-index:10000;min-width:44px;min-height:44px}
+    .lightbox-modal__nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.2);border:none;color:#fff;font-size:24px;cursor:pointer;padding:12px 16px;border-radius:4px;min-width:44px;min-height:44px}
+    .lightbox-modal__prev{left:16px}
+    .lightbox-modal__next{right:16px}
+    .lightbox-modal__counter{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,0.6);color:#fff;padding:8px 12px;border-radius:4px;font-size:14px}
+    .lightbox-modal__zoom{position:absolute;top:20px;left:20px;z-index:10000;min-height:44px;padding:8px 14px;border:1px solid #e3d043;border-radius:10px;background:rgba(23,47,62,0.9);color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+    .lightbox-modal.is-zoomed .lightbox-modal__inner{display:block;overflow:auto;-webkit-overflow-scrolling:touch}
+    .lightbox-modal.is-zoomed .lightbox-modal__image{max-width:none;max-height:none;width:auto;height:auto;margin:0 auto;display:block;cursor:zoom-out}
+    .lightbox-modal.is-zoomed .lightbox-modal__close,.lightbox-modal.is-zoomed .lightbox-modal__zoom,.lightbox-modal.is-zoomed .lightbox-modal__nav,.lightbox-modal.is-zoomed .lightbox-modal__counter{position:fixed}
+
+    @media(max-width:860px){
+      .qs-hero__grid,.qs-split{grid-template-columns:1fr;gap:20px}
+      .qs-hero__photo{max-width:440px;margin:0 auto}
+      .qs-logo{max-width:320px;margin:0 auto}
+    }
+    @media(max-width:720px){
+      body{padding:12px}
+      main.qs-main{padding:12px 0 20px}
+      .qs-section{padding:16px}
+      .qs-brands,.qs-bizcards,.qs-contact{grid-template-columns:1fr}
+      .qs-actions .button,.qs-actions .qs-btn-hh{width:100%}
+      .qs-story{grid-template-columns:1fr;gap:8px}
+      .lightbox-modal__nav{font-size:18px;padding:8px 12px}
+    }
+  </style>
+</head>
+<body>
+<!-- Header (copiado de impresion-3d para mantener consistencia) -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <button class="menu-toggle-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <nav id="main-menu" class="main-menu" aria-hidden="true" role="navigation">
+      <button class="menu-close" aria-label="Cerrar menú">✕</button>
+      <ul class="menu-list">
+        <li><a href="paginahome.html">🏠 Home</a></li>
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🛒 Tienda Online<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu tienda online">
+            <li><a href="https://es.wallapop.com/user/francov-473397259">Primera Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Segunda Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franv-483168789">Electrónica y Componentes</a></li>
+            <li><a href="detectores-metales.html">🧲 Detectores de metales</a></li>
+            <li><a href="casas-prefabricadas.html">Casas Prefabricadas</a></li>
+            <li><a href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746">Terrenos</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">📚 Libros<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu libros">
+                <li><a href="https://www.vinted.es/member/3222495350" target="_blank" rel="noopener noreferrer">📖 Libros de segunda mano</a></li>
+                <li><a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02">📘 Mi libro - El Método Pacozom</a></li>
+              </ul>
+            </li>
+            <li><a href="nft/nft.html">Tienda NFT</a></li>
+            <li><a href="cuidado-piel.html">Cuidado de la piel</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">Salud & Bienestar<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu salud y bienestar">
+                <li><a href="suplemento-boost.html">Boost</a></li>
+                <li><a href="suplemento-fusion.html">Fusion</a></li>
+                <li><a href="suplemento-indigo.html">Indigo</a></li>
+              </ul>
+            </li>
+            <li><a href="zona-fitness.html">Zona Fitness</a></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📚 Cursos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu cursos">
+            <li><a href="cursos/cursos.html">Curso Marketing digital</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Inversión Segura en Criptomonedas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Ventas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Branding, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Chat GPT, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Potcaster, próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Canva, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Venta online, woocommerce, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Creador de Páginas Web, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🎯 Servicios<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu servicios">
+            <li><a href="servicios2.html">Nuestros Servicios</a></li>
+            <li><a href="servicios2.html#presupuesto">Nuestros Presupuestos</a></li>
+            <li><a href="servicios-ayuda-vender.html">💰 Ayuda a Vender</a></li>
+                <li style="display: flex;"><a href="merchandising.html">🎁 Merchandising</a></li>
+                <li><a href="vuelos-dron.html">🚁 Vuelos con Dron</a></li>
+                <li><a href="impresion-3d.html">🖨️ Impresión 3D</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Marketing Digital, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">SEO, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Publicidad, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Gestión de Redes Sociales, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Email Marketing, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Branding, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📖 Blog<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu blog">
+            <li><a href="blog.html">Blog Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">ℹ️ Sobre Nosotros<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu sobre nosotros">
+            <li><a href="quienes-somos.html" aria-current="page">¿Quiénes Somos?</a></li>
+            <li><a href="#qs-historia">Historia</a></li>
+            <li><a href="manual-corporativo.html">Manual Corporativo</a></li>
+            <li><button class="menu-collab-premium" data-open-collab-modal aria-label="Colaboraciones y sinergias con Paco" role="menuitem">🤝 Colaboraciones &amp; Sinergias</button></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
+            <li><a href="donaciones.html">💛 Donaciones</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808" target="_blank" rel="noopener noreferrer">🛍️ Donación Comprando Afiliación</a></li>
+            <li><a href="gracias.html">🙏 Gracias a mis clientes</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📞 Contáctanos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu contáctanos">
+            <li><button class="menu-contact-premium" data-open-contact-modal aria-label="Contacto directo con Paco" role="menuitem">🚀 Contacto Directo</button></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhPK91KPSCJB4-ZLhxTHnD9JTOB9YDy7W8Dfpz0TqrMXrUQ/viewform">📬 Newsletter</a></li>
+            <li><a class="menu-soon" aria-disabled="true">📋 Formulario, Próximamente</a></li>
+            <li><a href="https://t.me/+73RwEETHmWkyNzI0">💬 Grupo Telegram</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="menu-overlay" aria-hidden="true"></div>
+  </div>
+</header>
+
+<!--
+  PÁGINA ¿QUIÉNES SOMOS?
+  - Primero PACOZOM (Paco Valverde) y después HEALTHY & HAPPY VALVERDE (Francisco Valverde).
+  - Fotos en WordPress (wp-content/uploads/2026/11/). data-full = versión grande para el visor (js/vuelos-dron-lightbox.js).
+  - Salud: se habla de hábitos y estilo de vida, sin promesas de resultados ni planes de dieta (en España los hace un dietista-nutricionista).
+-->
+<section class="qs-hero" aria-labelledby="qs-title">
+  <div class="container">
+    <div class="qs-hero__grid">
+      <div>
+        <span class="qs-badge">👋 ¿Quiénes somos?</span>
+        <h1 id="qs-title">Dos marcas, una misión: <span>ayudarte a crecer por fuera y por dentro</span></h1>
+        <p class="qs-hero__lead">Soy Paco Valverde. Con <strong>PACOZOM</strong> te enseño marketing digital y venta online para que tu negocio crezca. Con <strong>Healthy &amp; Happy Valverde</strong>, como Francisco Valverde, te acompaño a cuidar tu salud con hábitos saludables.</p>
+        <ul class="qs-brands" aria-label="Mis dos marcas">
+          <li><a class="qs-brands__pcz" href="#qs-pacozom">
+            <img src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-11-20-205051.png?w=120&amp;quality=80" width="52" height="52" alt="" loading="lazy" decoding="async">
+            <span><strong>PACOZOM</strong>Marketing digital y ventas</span></a></li>
+          <li><a class="qs-brands__hh" href="#qs-healthy">
+            <img src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-11-20-204851.png?w=120&amp;quality=80" width="52" height="52" alt="" loading="lazy" decoding="async">
+            <span><strong>Healthy &amp; Happy</strong>Salud y bienestar</span></a></li>
+        </ul>
+      </div>
+      <figure class="qs-hero__photo">
+        <img class="vuelos-dron-lightbox-trigger" tabindex="0"
+             src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/e4hej4eh.jpeg?w=800&amp;quality=80"
+             data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/e4hej4eh.jpeg?w=1600&amp;quality=80"
+             width="700" height="932" fetchpriority="high" decoding="async"
+             alt="Paco Valverde en la puerta de su casa, con los brazos abiertos bajo los letreros de sus marcas: PACOZOM, Marketing y Ventas, Healthy and Happy, y Salud y Bienestar">
+        <figcaption>En la puerta de casa, bajo los letreros de mis dos marcas.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<main class="container qs-main">
+
+  <!-- MI HISTORIA (contraportada de El Método PACOZOM + puestos en hostelería que indicó el autor). -->
+  <section id="qs-historia" class="card qs-section" aria-labelledby="qs-historia-title">
+    <div class="qs-story">
+      <span class="qs-story__icon" aria-hidden="true">🧭</span>
+      <div>
+        <h2 id="qs-historia-title" style="margin-top:0">Mi historia</h2>
+        <p class="qs-story__lead">Empecé desde abajo. Muy abajo.</p>
+        <p>En la hostelería he tocado todos los palos: <strong>lavaplatos, ayudante de cocina, cocinero, carnicero, parrillero y brasero, confitero y panadero</strong>. Jornadas interminables, fines de semana trabajando y ni un minuto para pensar en mi futuro.</p>
+        <p>En la cocina aprendí tres cosas que hoy uso en todo lo que hago: <strong>sin trabajo duro no hay resultados, si eres constante al final se nota, y si tratas bien a un cliente, vuelve.</strong></p>
+        <p>Pero también aprendí algo más duro: trabajar sin parar no es lo mismo que avanzar. Por el camino descuidé mi salud y llegué a tener sobrepeso. Así que decidí cambiar. Puse el foco en lo que de verdad importaba, cambié mis hábitos y empecé a construir algo propio.</p>
+        <p>Hoy llevo <strong>más de 3 años</strong> ayudando a emprendedores y negocios a vender más con <strong>PACOZOM</strong>, y a personas que quieren bajar de peso y sentirse mejor con <strong>Healthy &amp; Happy</strong>. Todo lo que te enseño lo he vivido antes en primera persona.</p>
+        <p>Sí, soy <strong>polifacético</strong>. Me encanta aprender de todo, y cada cosa que aprendo la convierto en algo útil para ti: marketing, ventas, branding, copywriting, inteligencia artificial, impresión 3D, vuelos con dron y salud. Todo tiene un mismo hilo: <strong>ayudarte a crecer, por fuera y por dentro.</strong></p>
+        <p class="qs-story__punch">Si yo pude pasar de fregar platos a crear mis propias marcas, tú también puedes dar el paso.</p>
+        <p class="qs-quote">“Pon el foco. Empieza hoy.” — <a href="paginahome.html#book-launch">El Método PACOZOM</a>, mi libro.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACOZOM -->
+  <section id="qs-pacozom" class="card qs-section qs-pcz" aria-labelledby="qs-pacozom-title">
+    <div class="qs-split">
+      <figure class="qs-logo">
+        <img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-11-20-205051.png?w=640&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-11-20-205051.png?quality=80" width="357" height="287" loading="lazy" decoding="async" alt="Logotipo de PACOZOM: escudo dorado con alas, corona y las letras PCZ">
+        <figcaption>Tu éxito es nuestra misión</figcaption>
+      </figure>
+      <div>
+        <span class="qs-badge">🏆 Marca 1 · Marketing, branding y ventas</span>
+        <h2 id="qs-pacozom-title">PACOZOM</h2>
+        <p class="qs-role">Paco Valverde · Agente comercial, consultor en marketing y branding y CEO de PACOZOM</p>
+        <p>Llevo <strong>más de 3 años ayudando a emprendedores y negocios a vender más</strong>. En PACOZOM te enseño <strong>marketing digital y venta online</strong> con contenido semanal: estrategias, herramientas para vender más y trucos para mejorar tus estadísticas en redes. Mi objetivo es que puedas emprender, conseguir más seguidores y más clientes, y ganar dinero desde casa.</p>
+        <p>Ayudo sobre todo a <strong>emprendedores, negocios online y autónomos</strong> que quieren crecer. También te ayudo a <strong>crear o mejorar tu marca</strong>: desde el logo y los colores hasta la imagen que transmites, para que destaques y te recuerden. Y como agente comercial, hago de intermediario para que compres o vendas productos a mejores precios.</p>
+        <p class="qs-quote">“Haz que tu marca conecte; yo te ayudo a que enamore.”</p>
+      </div>
+    </div>
+
+    <h3><i class="fa-solid fa-toolbox qs-h-icon" aria-hidden="true"></i> Lo que hago en PACOZOM</h3>
+    <ul class="qs-cards">
+      <li><a class="qs-card" href="blog.html"><strong>📈 Contenido de marketing</strong><span>Cada semana, ideas y herramientas para vender más y crecer en redes.</span><em>Ir al blog →</em></a></li>
+      <li><button type="button" class="qs-card" data-open-contact-modal><strong>🎨 Branding y diseño gráfico</strong><span>Te ayudo a crear o mejorar tu marca: logo, colores, tipografía y todo lo que hace que te reconozcan y te recuerden.</span><em>Pídeme información →</em></button></li>
+      <li><button type="button" class="qs-card" data-open-contact-modal><strong>✍️ Copywriting</strong><span>Textos que venden: para tu web, tus anuncios, tus redes y tus emails. Palabras que conectan con tu cliente y le invitan a actuar.</span><em>Pídeme información →</em></button></li>
+      <li><button type="button" class="qs-card" data-open-contact-modal><strong>🤖 Inteligencia artificial</strong><span>Te enseño a usar la IA para crear contenido, ahorrar tiempo y vender más en tu negocio.</span><em>Pídeme información →</em></button></li>
+      <li><a class="qs-card" href="servicios-ayuda-vender.html"><strong>🤝 Agente comercial</strong><span>Te ayudo a comprar o vender productos a mejores precios.</span><em>Ayuda a vender →</em></a></li>
+      <li><a class="qs-card" href="merchandising.html"><strong>🎁 Merchandising</strong><span>Tu logo en mecheros, camisetas, bolsas y mucho más.</span><em>Ver merchandising →</em></a></li>
+      <li><a class="qs-card" href="impresion-3d.html"><strong>🖨️ Impresión 3D</strong><span>Nombres con luz LED, letreros, llaveros y soportes con tu marca.</span><em>Ver impresión 3D →</em></a></li>
+      <li><a class="qs-card" href="vuelos-dron.html"><strong>🚁 Vuelos con dron</strong><span>Fotos y vídeos aéreos de terrenos, naves e inmuebles.</span><em>Ver vuelos con dron →</em></a></li>
+      <li><a class="qs-card" href="https://open.spotify.com/show/5YdmeQ7OiEYU9Ioc3Ebi8l" target="_blank" rel="noopener noreferrer"><strong>🎙️ Pódcast “Tu marca de éxito”</strong><span>Estrategias de marca personal y branding. Ya está el primer episodio y pronto subiré más.</span><em>Escuchar en Spotify →</em></a></li>
+      <li><a class="qs-card" href="cursos/cursos.html"><strong>📚 Curso de marketing</strong><span>Aprende marketing digital paso a paso.</span><em>Ver el curso →</em></a></li>
+      <li><a class="qs-card" href="paginahome.html#book-launch"><strong>📘 Mi libro</strong><span>El Método PACOZOM: estrategias de éxito y dónde poner el foco.</span><em>Ver el libro →</em></a></li>
+    </ul>
+
+    <!-- Cuando la tienda esté en la propia web, cambiar estos enlaces por el de la tienda. -->
+    <div class="qs-box">
+      <p>🛒 <strong>Mi tienda online:</strong> de momento vendo mis productos en <strong>Wallapop</strong> y <strong>Vinted</strong>. 🚀 Mi próximo reto es abrir aquí, en la web, <strong>la tienda online PACOZOM</strong>: productos seleccionados por mí, a buen precio y con la confianza de comprar directamente a quien conoces. ¡Te iré contando cómo lo hago paso a paso!</p>
+      <div class="qs-actions" style="margin-top:12px">
+        <a class="button outline" href="https://es.wallapop.com/user/francov-473397259" target="_blank" rel="noopener noreferrer">Ver en Wallapop</a>
+        <a class="button outline" href="https://www.vinted.es/member/121968348-pacovalverde1987" target="_blank" rel="noopener noreferrer">Ver en Vinted</a>
+      </div>
+    </div>
+
+    <h3>💼 Mi tarjeta de visita</h3>
+    <div class="qs-bizcards">
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-11-20-205454.png?w=800&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-11-20-205454.png?quality=80" width="699" height="404" loading="lazy" decoding="async" alt="Tarjeta de visita de PACOZOM, cara delantera: logotipo PCZ con alas y corona; Branding, Marketing digital, Merchandising y Agente comercial. Tu éxito es nuestra misión."></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-11-20-205538.png?w=800&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-11-20-205538.png?quality=80" width="700" height="402" loading="lazy" decoding="async" alt="Tarjeta de visita de Paco Valverde, consultor en marketing y branding: transformo ideas en ingresos reales. Teléfono, email, web, LinkedIn y código QR."></figure>
+    </div>
+
+    <div class="qs-actions">
+      <button class="button primary" data-open-contact-modal>¿Listo para destacar? Escríbeme</button>
+      <a class="button outline" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer">Conecta en LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- TIP DE MARKETING -->
+  <section class="card qs-section qs-tip" aria-labelledby="qs-tip-title">
+    <h2 id="qs-tip-title" style="margin-top:0">💡 Tip de marketing: ¿por qué tengo dos marcas?</h2>
+    <p>Mucha gente intenta hablar de todo en una sola marca y acaba sin llegar a nadie. Yo separé mis dos pasiones, y esto es lo que puedes aprender de ello:</p>
+    <ul>
+      <li><strong>Cada marca busca a su cliente ideal:</strong> en PACOZOM me dirijo a <strong>emprendedores y empresarios</strong> que quieren empezar o vender más; en Healthy &amp; Happy, a <strong>personas que quieren bajar de peso y mejorar su salud</strong>. Son personas distintas, con problemas distintos, y cada una necesita escuchar un mensaje pensado para ella.</li>
+      <li><strong>Cada público, su lenguaje:</strong> al emprendedor le hablo de clientes, ventas y redes; a quien quiere cuidarse, de hábitos, energía y bienestar. Si mezclara los dos mensajes, ninguno de los dos se sentiría identificado.</li>
+      <li><strong>Una identidad que se reconoce:</strong> PACOZOM usa el dorado y el azul marino; Healthy &amp; Happy, el rojo del corazón. De un vistazo sabes dónde estás.</li>
+      <li><strong>Hasta el nombre ayuda:</strong> en una soy Paco Valverde y en la otra Francisco Valverde. Es la misma persona, pero cada nombre encaja con el tono de su marca.</li>
+      <li><strong>Unidas por los mismos valores:</strong> constancia, mejora continua y ganas de ayudar. Así una marca puede recomendar a la otra sin confundir a nadie.</li>
+    </ul>
+    <div class="qs-box">
+      <p>🎯 <strong>Haz este ejercicio con tu negocio:</strong> describe a tu cliente ideal en una frase. ¿Quién es? ¿Qué problema quiere resolver? ¿Dónde pasa el tiempo (Instagram, Facebook, LinkedIn…)? Cuando lo tengas claro, escribe cada publicación como si le hablaras solo a esa persona. Si intentas hablarle a todo el mundo, no le hablas a nadie.</p>
+    </div>
+  </section>
+
+  <!-- HEALTHY & HAPPY VALVERDE -->
+  <section id="qs-healthy" class="card qs-section qs-hh" aria-labelledby="qs-healthy-title">
+    <div class="qs-split">
+      <figure class="qs-logo">
+        <img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-11-20-204851.png?w=640&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-11-20-204851.png?quality=80" width="537" height="540" loading="lazy" decoding="async" alt="Logotipo de Healthy and Happy Valverde: un corazón rojo con una línea de latido y el texto 'Ayudo a personas con sus hábitos de salud'">
+        <figcaption>Tu salud es tu mayor riqueza</figcaption>
+      </figure>
+      <div>
+        <span class="qs-badge">❤️ Marca 2 · Salud y bienestar</span>
+        <h2 id="qs-healthy-title">Healthy &amp; Happy Valverde</h2>
+        <p class="qs-role">Francisco Valverde · Guía en hábitos saludables, creador de contenido y embajador de marca de B-HIP</p>
+        <p><strong>Yo también tuve sobrepeso.</strong> Aprendí, cambié mis hábitos poco a poco y empecé a bajar de peso. Hoy enseño todo lo que aprendí por el camino, para que tú no tengas que empezar de cero.</p>
+        <p>Llevo <strong>más de 3 años ayudando a personas a través de las redes sociales</strong> a cuidarse un poco más cada día.</p>
+        <p>En Healthy &amp; Happy te ayudo a <strong>mejorar tu salud y a sentirte mejor</strong> con hábitos saludables, ejercicios efectivos y comidas que te cuidan. Si quieres perder peso o simplemente tener más energía, aquí encontrarás motivación y pequeños cambios que puedes empezar hoy.</p>
+        <p class="qs-quote">“No es el peso que pierdes, es la vida que ganas.”</p>
+      </div>
+    </div>
+
+    <h3>🌱 Qué encontrarás en Healthy &amp; Happy</h3>
+    <ul class="qs-cards">
+      <li><a class="qs-card" href="https://xxhealthyandhappyxx-cpu.github.io/-Healthy-And-happy-valverde/pagina.coach.html" target="_blank" rel="noopener noreferrer"><strong>🧑‍🏫 Mi guía de hábitos</strong><span>Te acompaño a cambiar tus hábitos paso a paso, a tu ritmo.</span><em>Ver la guía →</em></a></li>
+      <li><a class="qs-card" href="https://xxhealthyandhappyxx-cpu.github.io/-Healthy-And-happy-valverde/paginarecetas.html" target="_blank" rel="noopener noreferrer"><strong>🥗 Recetas saludables</strong><span>Platos sabrosos y fáciles que cuidan de ti.</span><em>Ver recetas →</em></a></li>
+      <li><a class="qs-card" href="https://xxhealthyandhappyxx-cpu.github.io/-Healthy-And-happy-valverde/blog.html" target="_blank" rel="noopener noreferrer"><strong>📰 Blog con tips gratuitos</strong><span>Consejos para perder peso, ganar fuerza y músculo, y mejorar tu salud con hábitos que duran.</span><em>Leer el blog →</em></a></li>
+      <li><a class="qs-card" href="https://open.spotify.com/show/3GxyeYXVj1YRKqYBv7h8an" target="_blank" rel="noopener noreferrer"><strong>🎙️ Pódcast “Transformación Fitness”</strong><span>Escúchame en Spotify mientras entrenas, cocinas o caminas.</span><em>Escuchar en Spotify →</em></a></li>
+      <li><a class="qs-card" href="#qs-libro-healthy"><strong>📕 Mi libro “El Método Healthy”</strong><span>Mi segundo libro: salud, hábitos y pérdida de peso. Ya puedes leer una muestra gratuita.</span><em>Ver el libro ↓</em></a></li>
+      <li><div class="qs-card"><strong>🏋️ Ejercicios y retos semanales</strong><span>En mis redes: rutinas efectivas y retos para motivarte cada semana.</span></div></li>
+    </ul>
+
+    <!-- LIBRO EL MÉTODO HEALTHY: el autor indica que aún está en revisión (repeticiones y mejoras). Cuando esté terminado, cambiar el texto de "En revisión final". -->
+    <div id="qs-libro-healthy" class="qs-box qs-book">
+      <p class="qs-book__title">📕 Mi libro: <strong>“El Método Healthy”</strong> <span class="qs-book__tag">✍️ En revisión final</span></p>
+      <p>Todo lo que aprendí cuando cambié mis hábitos y empecé a bajar de peso, explicado paso a paso: recetas, hábitos saludables y consejos prácticos para sentirte mejor.</p>
+      <p><strong>Te lo cuento con total sinceridad:</strong> el libro ya se puede descargar, pero todavía le estoy dando los últimos retoques. Estoy quitando algunas repeticiones y añadiendo mejoras para que quede genial. Mientras tanto, puedes leer la muestra gratuita y ver si es para ti.</p>
+      <div class="qs-actions" style="margin-top:12px">
+        <a class="qs-btn-hh" href="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2026/04/el-metodo-healthy-muestra-gratuita-pdf.pdf" target="_blank" rel="noopener noreferrer">📖 Descargar muestra gratuita (PDF)</a>
+        <a class="qs-btn-hh qs-btn-hh--outline" href="https://xxhealthyandhappyxx-cpu.github.io/-Healthy-And-happy-valverde/intro.html" target="_blank" rel="noopener noreferrer">❤️ Ver el libro en mi web</a>
+      </div>
+    </div>
+
+    <div class="qs-box">
+      <p>🎁 <strong>Análisis de hábitos gratuito:</strong> cuéntame cómo es tu día a día. Observo tus hábitos de alimentación y de vida, y te doy consejos para mejorar lo que ya haces. Muchas personas tienen hábitos que no saben que les están perjudicando; detectarlos es el primer paso para sentirte mejor.</p>
+    </div>
+
+    <h3>💼 Mi tarjeta de visita</h3>
+    <div class="qs-bizcards">
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-11-20-205308.png?w=800&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-11-20-205308.png?quality=80" width="699" height="400" loading="lazy" decoding="async" alt="Tarjeta de visita de Healthy and Happy Valverde, cara delantera: corazón con latido. No es el peso que pierdes, es la vida que ganas. Ayudo a personas con sus hábitos de salud."></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-11-20-205402.png?w=800&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-11-20-205402.png?quality=80" width="700" height="400" loading="lazy" decoding="async" alt="Tarjeta de visita de Francisco Valverde, CEO de Healthy and Happy Valverde, consultor y mentor de vida más saludable: tu salud es tu mayor riqueza y tu mejor inversión. Teléfono, email, Murcia Zarandona, web, LinkedIn y código QR."></figure>
+    </div>
+
+    <div class="qs-actions">
+      <a class="qs-btn-hh" href="https://xxhealthyandhappyxx-cpu.github.io/-Healthy-And-happy-valverde/intro.html" target="_blank" rel="noopener noreferrer">❤️ Visitar Healthy &amp; Happy</a>
+      <a class="qs-btn-hh qs-btn-hh--outline" href="https://wa.me/34632634363?text=Hola%20Francisco%2C%20me%20gustar%C3%ADa%20pedir%20mi%20an%C3%A1lisis%20de%20alimentaci%C3%B3n%20gratuito." target="_blank" rel="noopener noreferrer">💬 Pide tu análisis gratuito</a>
+    </div>
+
+    <p class="qs-note">Mi contenido sobre salud es divulgativo y se basa en hábitos de vida. No sustituye el consejo de un médico ni de un dietista-nutricionista. Cada persona es distinta y los resultados dependen de cada caso.</p>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="card qs-section" aria-labelledby="qs-contacto-title">
+    <h2 id="qs-contacto-title" style="margin-top:0">📞 Hablemos</h2>
+    <p>Elige la marca con la que quieres hablar. Estaré encantado de ayudarte.</p>
+    <div class="qs-contact">
+      <div class="qs-contact__card">
+        <h3>🏆 PACOZOM</h3>
+        <p style="margin:0">Marketing digital, ventas y servicios</p>
+        <ul>
+          <li>📱 <a href="tel:+34632367168">+34 632 367 168</a></li>
+          <li>📧 <a href="mailto:Pacozom@hotmail.com">Pacozom@hotmail.com</a></li>
+        </ul>
+        <div class="qs-actions" style="margin-top:12px">
+          <button class="button primary" data-open-contact-modal>Escríbeme</button>
+        </div>
+      </div>
+      <div class="qs-contact__card is-hh">
+        <h3>❤️ Healthy &amp; Happy Valverde</h3>
+        <p style="margin:0">Hábitos saludables y bienestar · Murcia</p>
+        <ul>
+          <li>📱 <a href="tel:+34632634363">+34 632 634 363</a></li>
+          <li>📧 <a href="mailto:xxhealthyandhappyxx@hotmail.com">xxhealthyandhappyxx@hotmail.com</a></li>
+        </ul>
+        <div class="qs-actions" style="margin-top:12px">
+          <a class="qs-btn-hh" href="https://wa.me/34632634363?text=Hola%20Francisco%2C%20me%20gustar%C3%ADa%20mejorar%20mis%20h%C3%A1bitos%20de%20salud." target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SÍGUEME: frase sencilla justo encima de los iconos de redes del pie -->
+  <p class="qs-follow-line">Sígueme en redes y no te pierdas nada</p>
+</main>
+
+<!-- Footer (copiado de vuelos-dron.html para consistencia de redes) -->
+<footer class="footer">
+  <div class="container">
+    <div class="social-links footer-row" aria-label="Redes y página web de Pacozom">
+      <a class="social small-web web-left" href="paginahome.html" aria-label="Web Pacozom izquierda">
+        <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Pacozom" class="small-footer-logo" />
+      </a>
+      <div class="social-center">
+        <a class="social fb-center" href="https://www.facebook.com/profile.php?id=100093509592951" target="_blank" rel="noopener noreferrer" aria-label="Facebook Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 12C22 6.48 17.52 2 12 2S2 6.48 2 12c0 4.84 3.44 8.84 7.94 9.8v-6.93H7.9v-2.87h2.04V9.41c0-2.02 1.2-3.13 3.03-3.13.88 0 1.8.16 1.8.16v1.98h-1.01c-1 0-1.31.62-1.31 1.26v1.5h2.23l-.36 2.87h-1.87V21.8C18.56 20.84 22 16.84 22 12z" fill="#1877F2"/></svg>
+        </a>
+        <a class="social ig-center" href="https://www.instagram.com/pacozom/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919A118.66 118.66 0 0 1 12 2.163zm0 1.441c-3.143 0-3.505.012-4.73.068-2.79.128-3.975 1.31-4.103 4.103-.056 1.225-.068 1.586-.068 4.73s.012 3.505.068 4.73c.128 2.793 1.31 3.975 4.103 4.103 1.225.056 1.586.068 4.73.068 3.143 0 3.505-.012 4.73-.068 2.79-.128 3.975-1.31 4.103-4.103.056-1.225.068-1.586.068-4.73s-.012-3.505-.068-4.73c-.128-2.793-1.31-3.975-4.103-4.103-1.225-.056-1.586-.068-4.73-.068zm0 2.882a4.51 4.51 0 1 0 0 9.02 4.51 4.51 0 0 0 0-9.02zm0 7.538a3.028 3.028 0 1 1 0-6.056 3.028 3.028 0 0 1 0 6.056zm4.908-7.167a1.08 1.08 0 1 0 0-2.16 1.08 1.08 0 0 0 0 2.16z" fill="#E1306C"/></svg>
+        </a>
+        <a class="social" href="https://www.youtube.com/channel/UCYglOKrAM95nyPqcSDPjG0Q" target="_blank" rel="noopener noreferrer" aria-label="YouTube Pacozom"><i class="fa-brands fa-youtube" style="font-size:24px;color:#FF0000"></i></a>
+        <a class="social" href="https://www.tiktok.com/@pacozom" target="_blank" rel="noopener noreferrer" aria-label="TikTok Pacozom"><i class="fa-brands fa-tiktok" style="font-size:24px;color:#000;background:#fff;padding:5px;border-radius:5px"></i></a>
+        <a class="social" href="https://es.pinterest.com/pacovalverdepealver/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest Pacozom"><i class="fa-brands fa-pinterest" style="font-size:24px;color:#E60023"></i></a>
+        <a class="social x-center" href="https://x.com/ValverdePaco" target="_blank" rel="noopener noreferrer" aria-label="X Pacozom"><img src="images/x.png" alt="X Pacozom" class="x-icon"/></a>
+        <a class="social li-center" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Pacozom"><i class="fa-brands fa-linkedin" style="font-size:24px;color:#0077b5"></i></a>
+        <a class="social tg-center" href="https://t.me/Pacozom" target="_blank" rel="noopener noreferrer" aria-label="Telegram Pacozom"><i class="fa-brands fa-telegram" style="font-size:24px;color:#26A5E4" aria-hidden="true"></i></a>
+      </div>
+      <a class="social small-web web-right" href="paginahome.html" aria-label="Web Pacozom derecha"><img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" class="small-footer-logo"/></a>
+    </div>
+    <p>© 2026 Pacozom y Healthy &amp; Happy Valverde. Autor: Paco Valverde</p>
+  </div>
+</footer>
+
+<!-- MODAL DE CONTACTO (genérico de Pacozom; js/contact-direct-modal.js) -->
+<div id="contact-modal-backdrop" class="contact-modal-backdrop contact-modal-hidden" aria-hidden="true"></div>
+<div id="contact-modal-container" class="contact-modal-container contact-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+  <div class="contact-modal-box">
+    <button id="contact-modal-close" class="contact-modal-close" aria-label="Cerrar diálogo">×</button>
+    <div class="contact-modal-header">
+      <h2 id="contact-modal-title">¿Cómo puedo ayudarte?</h2>
+      <p>Cuéntame primero en qué puedo ayudarte, luego elige tu método de contacto preferido</p>
+    </div>
+    <div class="contact-form-section">
+      <div class="contact-service-field">
+        <label for="contact-service">¿En qué puedo ayudarte? <span class="required">*</span></label>
+        <select id="contact-service" class="contact-service-select" aria-label="Selecciona el tipo de servicio">
+          <option value="">-- Elige una opción --</option>
+          <option value="tienda-online">🛒 Tienda Online</option>
+          <option value="marketing-digital">📱 Marketing Digital</option>
+          <option value="mentoria">🎓 Mentoría y Consultoría</option>
+          <option value="cursos">📚 Cursos y Formación</option>
+          <option value="branding">🎨 Branding y Diseño</option>
+          <option value="seo">🔍 SEO y Posicionamiento</option>
+          <option value="redes-sociales">📲 Redes Sociales</option>
+          <option value="otro">💡 Otro (especificar en mensaje)</option>
+        </select>
+      </div>
+      <div class="contact-details-field">
+        <label for="contact-details">Cuéntame más (opcional)</label>
+        <textarea id="contact-details" class="contact-details-textarea" placeholder="Ejemplo: Quiero conseguir más clientes en Instagram..." maxlength="200" aria-label="Detalles adicionales"></textarea>
+        <span class="char-count"><span id="char-count">0</span>/200</span>
+      </div>
+    </div>
+    <div class="contact-options">
+      <button class="contact-option-btn" data-contact-method="whatsapp" aria-label="Contactar por WhatsApp">
+        <div class="contact-icon">💬</div>
+        <h3>💬 WhatsApp</h3>
+        <p>Chat rápido e inmediato</p>
+      </button>
+      <button class="contact-option-btn" data-contact-method="email" aria-label="Contactar por Email">
+        <div class="contact-icon">📧</div>
+        <h3>📧 Email</h3>
+        <p>Mensaje profesional con detalles</p>
+      </button>
+      <button class="contact-option-btn" data-contact-method="telegram" aria-label="Contactar por Telegram">
+        <div class="contact-icon">✈️</div>
+        <h3>✈️ Telegram</h3>
+        <p>Contacto privado y seguro</p>
+      </button>
+    </div>
+    <div id="contact-validation-msg" class="contact-validation-msg" aria-live="polite" aria-atomic="true"></div>
+    <div class="contact-modal-footer">
+      <p><strong>⏱️ Respuesta en 24h</strong></p>
+      <p>Estaré encantado de ayudarte</p>
+    </div>
+  </div>
+</div>
+
+<!-- VISOR AMPLIADO DE FOTOS (mismo script que vuelos-dron e impresion-3d) -->
+<div id="vuelos-dron-lightbox-modal" class="lightbox-modal" aria-hidden="true">
+  <div class="lightbox-modal__inner" role="dialog" aria-label="Visualizador de fotos">
+    <button id="vuelos-dron-lightbox-close" class="lightbox-modal__close" aria-label="Cerrar galería">✕</button>
+    <button id="vuelos-dron-lightbox-zoom" class="lightbox-modal__zoom" type="button" aria-pressed="false">➕ Acercar</button>
+    <button id="vuelos-dron-lightbox-prev" class="lightbox-modal__nav lightbox-modal__prev" aria-label="Imagen anterior">❮</button>
+    <img id="vuelos-dron-lightbox-image" src="" alt="" class="lightbox-modal__image">
+    <button id="vuelos-dron-lightbox-next" class="lightbox-modal__nav lightbox-modal__next" aria-label="Siguiente imagen">❯</button>
+    <div class="lightbox-modal__counter">
+      <span id="vuelos-dron-lightbox-current">1</span> / <span id="vuelos-dron-lightbox-total">1</span>
+    </div>
+  </div>
+</div>
+
+  <!-- ===== MODAL DE COLABORACIONES ===== -->
+  <div id="collab-modal-backdrop" class="collab-modal-backdrop collab-modal-hidden" aria-hidden="true"></div>
+  <div id="collab-modal-container" class="collab-modal-container collab-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="collab-modal-title">
+    <div class="collab-modal-box">
+      <!-- Botón cerrar -->
+      <button id="collab-modal-close" class="collab-modal-close" aria-label="Cerrar diálogo">×</button>
+
+      <!-- Header -->
+      <div class="collab-modal-header">
+        <h2 id="collab-modal-title">🤝 Colaboremos Juntos</h2>
+        <p>Cuéntame tu propuesta de colaboración y elige cómo quieres contactarme</p>
+      </div>
+
+      <!-- Formulario -->
+      <div class="collab-form-section">
+        <!-- Campo de tipo de colaboración -->
+        <div class="collab-type-field">
+          <label for="collab-type">Tipo de Colaboración <span class="required">*</span></label>
+          <select id="collab-type" class="collab-type-select" aria-label="Selecciona el tipo de colaboración">
+            <option value="">-- Elige una opción --</option>
+            <option value="podcast-entrevista">🎙️ Podcast/Entrevista</option>
+            <option value="affiliate-programa">💰 Programa Afiliado</option>
+            <option value="contenido-colaborativo">📝 Contenido Colaborativo</option>
+            <option value="alianza-estrategica">🏢 Alianza Estratégica</option>
+            <option value="evento-conferencia">🎤 Evento/Conferencia</option>
+            <option value="producto-conjunto">🛍️ Producto Conjunto</option>
+            <option value="otro-propuesta">✨ Otra Propuesta</option>
+          </select>
+        </div>
+
+        <!-- Campo de detalles -->
+        <div class="collab-details-field">
+          <label for="collab-details">Cuéntame más sobre tu propuesta (opcional)</label>
+          <textarea id="collab-details" class="collab-details-textarea" placeholder="Comparte los detalles de tu propuesta de colaboración..." maxlength="300" aria-label="Detalles de colaboración"></textarea>
+          <span class="char-count"><span id="collab-char-count">0</span>/300</span>
+        </div>
+      </div>
+
+      <!-- Opciones de contacto -->
+      <div class="collab-options two-col">
+        <!-- WhatsApp -->
+        <button class="collab-option-btn" data-collab-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="collab-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Mensaje rápido</p>
+        </button>
+
+        <!-- Email -->
+        <button class="collab-option-btn" data-collab-method="email" aria-label="Contactar por Email">
+          <div class="collab-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Propuesta formal</p>
+        </button>
+
+        <!-- Telegram -->
+        <button class="collab-option-btn" data-collab-method="telegram" aria-label="Contactar por Telegram">
+          <div class="collab-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Chat privado</p>
+        </button>
+      </div>
+
+      <!-- Mensaje de validación -->
+      <div id="collab-validation-msg" class="collab-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Footer con info -->
+      <div class="collab-modal-footer">
+        <p><strong>⚡ Me encanta colaborar</strong></p>
+        <p>Exploremos oportunidades juntos para crear algo genial</p>
+      </div>
+    </div>
+  </div>
+
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/consulta-modal.js"></script>
+<script src="js/contact-direct-modal.js"></script>
+<script src="js/collab-modal.js"></script>
+<script src="js/venta-productos-modal.js"></script>
+<script src="js/vuelos-dron-lightbox.js"></script>
+</body>
+</html>

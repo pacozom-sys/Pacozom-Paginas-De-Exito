@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Impresión 3D personalizada — Pacozom</title>
+  <meta name="description" content="Impresión 3D personalizada: nombres con luz LED, letreros y logotipos para negocios, soportes de móvil con tu marca, llaveros, huchas, figuras de mascotas y venta de filamentos.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/consulta-modal.css">
+  <link rel="stylesheet" href="css/contact-direct-modal.css">
+  <link rel="stylesheet" href="css/collab-modal.css">
+  <link rel="stylesheet" href="css/venta-productos-modal.css">
+  <link rel="stylesheet" href="css/select-styles.css">
+  <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- Estilos propios de esta página (misma base que vuelos-dron.html) -->
+  <style>
+    body{background:#172f3e;color:#fff;font-family:Arial, Helvetica, sans-serif;margin:0;padding:18px}
+    a{color:#e3d043}
+    :focus-visible{outline:3px solid #e3d043;outline-offset:3px}
+
+    /* Cabecera de la página */
+    .p3d-hero{padding:34px 0 10px;color:#fff}
+    .p3d-hero__grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);gap:32px;align-items:center}
+    .p3d-hero__brand{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+    .p3d-hero__brand img{width:72px;height:72px;object-fit:contain;border-radius:10px}
+    .p3d-badge{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(227,208,67,0.15);border:1px solid rgba(227,208,67,0.5);color:#e3d043;font-weight:700;font-size:14px}
+    .p3d-hero h1{margin:10px 0 12px;font-size:clamp(32px,4.4vw,52px);line-height:1.1;color:#fff}
+    .p3d-hero h1 span{color:#e3d043}
+    .p3d-hero__lead{margin:0 0 18px;font-size:clamp(17px,1.6vw,20px);line-height:1.6;color:rgba(255,255,255,0.9)}
+    .p3d-hero__photo{margin:0}
+    .p3d-hero__photo img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid rgba(227,208,67,0.35);box-shadow:0 20px 50px rgba(0,0,0,0.35);cursor:zoom-in}
+    .p3d-hero__photo figcaption{margin-top:8px;font-size:14px;text-align:center;color:rgba(255,255,255,0.75)}
+    .p3d-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+    .p3d-actions .button{min-height:44px;white-space:normal;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+
+    /* Accesos rápidos */
+    .p3d-chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 4px;padding:0;list-style:none}
+    .p3d-chips a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;background:#0f2430;border:1px solid rgba(227,208,67,0.35);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+    .p3d-chips a:hover{background:rgba(227,208,67,0.15)}
+
+    /* Secciones */
+    main.p3d-main{padding:18px 36px 28px}
+    .p3d-section{margin-top:18px;padding:22px;scroll-margin-top:90px}
+    .p3d-section h2{margin:0 0 8px;color:#e3d043;font-size:clamp(24px,2.6vw,32px);line-height:1.2}
+    .p3d-section > p,.p3d-section li{color:#fff;font-size:16px;line-height:1.6}
+    .p3d-section h3{margin:20px 0 8px;color:#fff;font-size:19px}
+    .p3d-tags{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+    .p3d-tags li{padding:4px 12px;border-radius:999px;background:rgba(255,255,255,0.08);font-size:14px !important}
+
+    /* Galería (el visor ampliado es el mismo que en vuelos-dron) */
+    .p3d-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:14px}
+    .p3d-gallery figure{margin:0;position:relative;overflow:hidden;border-radius:12px;background:#0f2430}
+    .p3d-gallery img{display:block;width:100%;height:240px;object-fit:cover;border-radius:12px;cursor:zoom-in;transition:transform .2s}
+    .p3d-gallery img:hover{transform:scale(1.04)}
+    .p3d-gallery figcaption{position:absolute;left:8px;bottom:8px;padding:4px 10px;border-radius:999px;background:rgba(15,36,48,0.88);color:#fff;font-size:13px;font-weight:700;pointer-events:none}
+    .p3d-gallery--contain img{object-fit:contain;background:#0f2430}
+
+    /* Bloques destacados */
+    .p3d-box{margin:16px 0 0;padding:16px 18px;border-radius:12px;background:#0f2430;border:1px solid rgba(227,208,67,0.35)}
+    .p3d-box p{margin:0;color:#fff;line-height:1.6}
+    .p3d-box strong{color:#e3d043}
+    .p3d-note{margin-top:12px;font-size:14px !important;color:rgba(255,255,255,0.72) !important;font-style:italic}
+
+    /* Dos columnas: imagen + texto */
+    .p3d-split{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:28px;align-items:start}
+    .p3d-split > figure{margin:0}
+    .p3d-split > figure img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 14px 36px rgba(0,0,0,0.35);cursor:zoom-in}
+    .p3d-split > figure figcaption{margin-top:8px;text-align:center;font-size:14px;color:rgba(255,255,255,0.75)}
+
+    /* Mascotas: ejemplo real */
+    .p3d-pet-real{display:grid;grid-template-columns:160px minmax(0,1fr);gap:18px;align-items:center;margin-top:18px;padding:14px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.08)}
+    .p3d-pet-real figure{margin:0}
+    .p3d-pet-real img{display:block;width:100%;height:200px;object-fit:cover;border-radius:10px;cursor:zoom-in}
+    .p3d-pet-real h3{margin:0 0 6px}
+    .p3d-pet-real p{margin:0;color:#fff;line-height:1.6}
+    @media(max-width:520px){ .p3d-pet-real{grid-template-columns:1fr} .p3d-pet-real img{height:240px} }
+    /* Cómo funciona */
+    .p3d-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:14px 0 0;padding:0;list-style:none;counter-reset:paso}
+    .p3d-steps li{position:relative;padding:18px 16px 16px 60px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.08);counter-increment:paso}
+    .p3d-steps li::before{content:counter(paso);position:absolute;left:16px;top:16px;width:32px;height:32px;border-radius:50%;background:#e3d043;color:#172f3e;font-weight:900;display:flex;align-items:center;justify-content:center}
+    .p3d-steps strong{display:block;color:#e3d043;margin-bottom:2px}
+
+    /* Emprende con inteligencia */
+    .p3d-idea{border:1px solid rgba(227,208,67,0.35)}
+    .p3d-calc ul{list-style:none;margin:8px 0 0;padding:0}
+    .p3d-calc li{padding:8px 0;border-bottom:1px dashed rgba(255,255,255,0.15)}
+    .p3d-calc li:last-child{border-bottom:0}
+    .p3d-calc-title{margin:0 0 4px !important;font-weight:800;color:#e3d043 !important}
+    .p3d-calc-table li{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+    .p3d-calc-table strong{white-space:nowrap;color:#fff}
+    .p3d-calc-table li.p3d-calc-total{font-size:18px}
+    .p3d-calc-table li.p3d-calc-total strong{color:#e3d043}
+    .p3d-calc-highlight{margin-top:14px !important;padding:12px 14px;border-radius:10px;background:rgba(227,208,67,0.12);border-left:4px solid #e3d043}
+    .p3d-list{margin:0;padding-left:20px}
+    .p3d-list li{margin-bottom:6px}
+
+    /* Preguntas frecuentes */
+    .p3d-faq details{margin-top:10px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.08)}
+    .p3d-faq summary{min-height:44px;padding:12px 16px;cursor:pointer;font-weight:700;color:#fff;list-style-position:inside}
+    .p3d-faq details[open] summary{color:#e3d043}
+    .p3d-faq details p{margin:0;padding:0 16px 14px;color:#fff;line-height:1.6}
+
+    .p3d-final{text-align:center}
+    .p3d-final .p3d-actions{justify-content:center;margin-top:14px}
+
+    /* Visor ampliado (mismo patrón que vuelos-dron) */
+    .lightbox-modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px}
+    .lightbox-modal[aria-hidden="true"]{display:none}
+    .lightbox-modal__inner{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+    .lightbox-modal__image{max-width:90%;max-height:85%;object-fit:contain;cursor:zoom-in}
+    .lightbox-modal__close{position:absolute;top:20px;right:20px;background:none;border:none;font-size:32px;color:#fff;cursor:pointer;z-index:10000;min-width:44px;min-height:44px}
+    .lightbox-modal__nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.2);border:none;color:#fff;font-size:24px;cursor:pointer;padding:12px 16px;border-radius:4px;min-width:44px;min-height:44px}
+    .lightbox-modal__prev{left:16px}
+    .lightbox-modal__next{right:16px}
+    .lightbox-modal__counter{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,0.6);color:#fff;padding:8px 12px;border-radius:4px;font-size:14px}
+    .lightbox-modal__zoom{position:absolute;top:20px;left:20px;z-index:10000;min-height:44px;padding:8px 14px;border:1px solid #e3d043;border-radius:10px;background:rgba(23,47,62,0.9);color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+    .lightbox-modal.is-zoomed .lightbox-modal__inner{display:block;overflow:auto;-webkit-overflow-scrolling:touch}
+    .lightbox-modal.is-zoomed .lightbox-modal__image{max-width:none;max-height:none;width:auto;height:auto;margin:0 auto;display:block;cursor:zoom-out}
+    .lightbox-modal.is-zoomed .lightbox-modal__close,.lightbox-modal.is-zoomed .lightbox-modal__zoom,.lightbox-modal.is-zoomed .lightbox-modal__nav,.lightbox-modal.is-zoomed .lightbox-modal__counter{position:fixed}
+
+    @media(max-width:860px){
+      .p3d-hero__grid,.p3d-split{grid-template-columns:1fr;gap:20px}
+      .p3d-split > figure{max-width:420px;margin:0 auto}
+    }
+    @media(max-width:720px){
+      body{padding:12px}
+      main.p3d-main{padding:12px 0 20px}
+      .p3d-section{padding:16px}
+      .p3d-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+      .p3d-gallery img{height:180px}
+      .p3d-gallery figcaption{font-size:12px;left:6px;bottom:6px}
+      .p3d-actions .button{width:100%}
+      .lightbox-modal__nav{font-size:18px;padding:8px 12px}
+    }
+    @media (prefers-reduced-motion: reduce){ .p3d-gallery img{transition:none} .p3d-gallery img:hover{transform:none} }
+  </style>
+</head>
+<body>
+<!-- Header (copiado de vuelos-dron para mantener consistencia) -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <button class="menu-toggle-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <nav id="main-menu" class="main-menu" aria-hidden="true" role="navigation">
+      <button class="menu-close" aria-label="Cerrar menú">✕</button>
+      <ul class="menu-list">
+        <li><a href="paginahome.html">🏠 Home</a></li>
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🛒 Tienda Online<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu tienda online">
+            <li><a href="https://es.wallapop.com/user/francov-473397259">Primera Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Segunda Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franv-483168789">Electrónica y Componentes</a></li>
+            <li><a href="detectores-metales.html">🧲 Detectores de metales</a></li>
+            <li><a href="casas-prefabricadas.html">Casas Prefabricadas</a></li>
+            <li><a href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746">Terrenos</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">📚 Libros<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu libros">
+                <li><a href="https://www.vinted.es/member/3222495350" target="_blank" rel="noopener noreferrer">📖 Libros de segunda mano</a></li>
+                <li><a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02">📘 Mi libro - El Método Pacozom</a></li>
+              </ul>
+            </li>
+            <li><a href="nft/nft.html">Tienda NFT</a></li>
+            <li><a href="cuidado-piel.html">Cuidado de la piel</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">Salud & Bienestar<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu salud y bienestar">
+                <li><a href="suplemento-boost.html">Boost</a></li>
+                <li><a href="suplemento-fusion.html">Fusion</a></li>
+                <li><a href="suplemento-indigo.html">Indigo</a></li>
+              </ul>
+            </li>
+            <li><a href="zona-fitness.html">Zona Fitness</a></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📚 Cursos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu cursos">
+            <li><a href="cursos/cursos.html">Curso Marketing digital</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Inversión Segura en Criptomonedas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Ventas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Branding, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Chat GPT, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Potcaster, próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Canva, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Venta online, woocommerce, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Creador de Páginas Web, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🎯 Servicios<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu servicios">
+            <li><a href="servicios2.html">Nuestros Servicios</a></li>
+            <li><a href="servicios2.html#presupuesto">Nuestros Presupuestos</a></li>
+            <li><a href="servicios-ayuda-vender.html">💰 Ayuda a Vender</a></li>
+                <li style="display: flex;"><a href="merchandising.html">🎁 Merchandising</a></li>
+                <li><a href="vuelos-dron.html">🚁 Vuelos con Dron</a></li>
+                <li><a href="impresion-3d.html" aria-current="page">🖨️ Impresión 3D</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Marketing Digital, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">SEO, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Publicidad, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Gestión de Redes Sociales, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Email Marketing, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Branding, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📖 Blog<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu blog">
+            <li><a href="blog.html">Blog Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">ℹ️ Sobre Nosotros<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu sobre nosotros">
+            <li><a href="quienes-somos.html">¿Quiénes Somos?</a></li>
+            <li><a href="quienes-somos.html#qs-historia">Historia</a></li>
+            <li><a href="manual-corporativo.html">Manual Corporativo</a></li>
+            <li><button class="menu-collab-premium" data-open-collab-modal aria-label="Colaboraciones y sinergias con Paco" role="menuitem">🤝 Colaboraciones &amp; Sinergias</button></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
+            <li><a href="donaciones.html">💛 Donaciones</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808" target="_blank" rel="noopener noreferrer">🛍️ Donación Comprando Afiliación</a></li>
+            <li><a href="gracias.html">🙏 Gracias a mis clientes</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📞 Contáctanos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu contáctanos">
+            <li><button class="menu-contact-premium" data-open-contact-modal aria-label="Contacto directo con Paco" role="menuitem">🚀 Contacto Directo</button></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhPK91KPSCJB4-ZLhxTHnD9JTOB9YDy7W8Dfpz0TqrMXrUQ/viewform">📬 Newsletter</a></li>
+            <li><a class="menu-soon" aria-disabled="true">📋 Formulario, Próximamente</a></li>
+            <li><a href="https://t.me/+73RwEETHmWkyNzI0">💬 Grupo Telegram</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="menu-overlay" aria-hidden="true"></div>
+  </div>
+</header>
+
+<!--
+  PÁGINA IMPRESIÓN 3D
+  - Todas las fotos están en WordPress (wp-content/uploads/2026/11/). Miniatura ?w=600; data-full = versión grande para el visor.
+  - Para añadir una foto a una galería: copia un <figure> y cambia src, data-full, alt y figcaption.
+  - El visor ampliado usa js/vuelos-dron-lightbox.js (clase vuelos-dron-lightbox-trigger), el mismo que la página del dron.
+  - [REVISAR] Precios, plazos y envíos: no se ponen hasta que el autor los confirme (no inventar datos).
+-->
+<section class="p3d-hero" aria-labelledby="p3d-title">
+  <div class="container">
+    <div class="p3d-hero__grid">
+      <div>
+        <div class="p3d-hero__brand">
+          <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" width="72" height="72">
+          <span class="p3d-badge">🖨️ Impresión 3D personalizada</span>
+        </div>
+        <h1 id="p3d-title">Tu nombre, tu marca o tu idea, <span>hecha realidad en 3D</span></h1>
+        <p class="p3d-hero__lead">Diseño e imprimo piezas únicas: nombres con luz LED, letreros y logotipos para negocios, soportes de móvil con tu marca, llaveros, huchas y figuras de tu mascota. Puedo poner tu nombre o tu logo en cualquier creación.</p>
+        <div class="p3d-actions">
+          <button class="button primary" data-open-contact-modal data-contact-service="impresion-3d">Pide tu presupuesto</button>
+          <a class="button outline" href="#p3d-letras-led">Ver trabajos reales</a>
+        </div>
+        <ul class="p3d-chips" aria-label="Ir a una sección">
+          <li><a href="#p3d-letras-led">💡 Letras LED</a></li>
+          <li><a href="#p3d-nombres">✨ Nombres</a></li>
+          <li><a href="#p3d-negocios">🏪 Negocios</a></li>
+          <li><a href="#p3d-soportes">📱 Soportes de móvil</a></li>
+          <li><a href="#p3d-llaveros">🔑 Llaveros y huchas</a></li>
+          <li><a href="#p3d-mascotas">🐾 Mascotas</a></li>
+          <li><a href="#p3d-filamentos">🎨 Filamentos</a></li>
+          <li><a href="#p3d-emprende">🚀 Emprende</a></li>
+        </ul>
+      </div>
+      <figure class="p3d-hero__photo">
+        <img class="vuelos-dron-lightbox-trigger" tabindex="0"
+             src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/dhghreh.jpeg?w=800&amp;quality=80"
+             data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/dhghreh.jpeg?w=1600&amp;quality=80"
+             width="800" height="600" fetchpriority="high" decoding="async"
+             alt="Nombre PAOLA impreso en 3D con letras huecas iluminadas por dentro con luz LED rosa">
+        <figcaption>Nombre con letras huecas y luz LED, recién salido de mi impresora.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<main class="container p3d-main">
+
+  <!-- 1. LETRAS CON LUZ LED -->
+  <section id="p3d-letras-led" class="card p3d-section" aria-labelledby="p3d-led-title">
+    <h2 id="p3d-led-title">💡 Nombres con letras huecas y luz LED</h2>
+    <p>Imprimo las letras huecas y les meto luces LED dentro. Quedan geniales en un dormitorio, en una fiesta, en un escaparate o como regalo que nadie olvida.</p>
+    <ul class="p3d-tags" aria-label="Ideas de uso">
+      <li>🎁 Regalos</li><li>🛏️ Habitaciones infantiles</li><li>🎉 Cumpleaños y bodas</li><li>🏪 Escaparates</li>
+    </ul>
+    <div class="p3d-gallery">
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/ujeshuj344hy.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/ujeshuj344hy.jpeg?w=1600&amp;quality=80" width="360" height="479" loading="lazy" decoding="async" alt="Nombre CLAUDIA en letras rosas con luces LED encendidas, sobre la impresora 3D"><figcaption>CLAUDIA</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/awherhawtg.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/awherhawtg.jpeg?w=1600&amp;quality=80" width="360" height="270" loading="lazy" decoding="async" alt="Nombre FRAN con letras huecas iluminadas en azul"><figcaption>FRAN</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/awq3tgaw4h.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/awq3tgaw4h.jpeg?w=1600&amp;quality=80" width="360" height="479" loading="lazy" decoding="async" alt="Logotipo PACOZOM en letras blancas con luz cálida encendida"><figcaption>PACOZOM</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/bnvcvnbv.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/bnvcvnbv.jpeg?w=1600&amp;quality=80" width="359" height="479" loading="lazy" decoding="async" alt="Nombre PAOLA con luz LED rosa vista de frente"><figcaption>PAOLA</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 2. NOMBRES DECORATIVOS -->
+  <section id="p3d-nombres" class="card p3d-section" aria-labelledby="p3d-nombres-title">
+    <h2 id="p3d-nombres-title">✨ Nombres decorativos en el color que quieras</h2>
+    <p>Letras con relieve para poner en una estantería, en la puerta de la habitación o en la mesa de un evento. Tú eliges el nombre y el color.</p>
+    <div class="p3d-gallery">
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/heh34h34h.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/heh34h34h.jpeg?w=1600&amp;quality=80" width="360" height="270" loading="lazy" decoding="async" alt="Nombre FABIO impreso en 3D en color azul claro"><figcaption>FABIO</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/3wy34hu45j.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/3wy34hu45j.jpeg?w=1600&amp;quality=80" width="360" height="640" loading="lazy" decoding="async" alt="Nombre NURIA impreso en 3D en color naranja sobre la impresora"><figcaption>NURIA</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/nsrhjn45qjnw.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/nsrhjn45qjnw.jpeg?w=1600&amp;quality=80" width="360" height="480" loading="lazy" decoding="async" alt="Nombre ALBA impreso en 3D en color blanco"><figcaption>ALBA</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/watgyw3h3e4h.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/watgyw3h3e4h.jpeg?w=1600&amp;quality=80" width="360" height="270" loading="lazy" decoding="async" alt="Nombre FRAN impreso en 3D en color azul"><figcaption>FRAN</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/w4yw4hy34h34.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/w4yw4hy34h34.jpeg?w=1600&amp;quality=80" width="359" height="479" loading="lazy" decoding="async" alt="Nombre CLAUDIA impreso en 3D en color rosa"><figcaption>CLAUDIA</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 3. NEGOCIOS -->
+  <section id="p3d-negocios" class="card p3d-section" aria-labelledby="p3d-negocios-title">
+    <h2 id="p3d-negocios-title">🏪 Letreros y logotipos para negocios</h2>
+    <div class="p3d-split">
+      <figure>
+        <img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/wty3w4h43jh.jpeg?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/wty3w4h43jh.jpeg?w=1600&amp;quality=80" width="359" height="479" loading="lazy" decoding="async" alt="Paco en la puerta de su casa señalando los letreros impresos en 3D de la fachada: PACOZOM, Marketing y Ventas, Healthy and Happy, y Salud y Bienestar">
+        <figcaption>Mis propias marcas en la fachada, impresas en 3D.</figcaption>
+      </figure>
+      <div>
+        <p>El nombre o el logo de tu negocio en relieve, para la fachada, el mostrador, la recepción o un stand. Es lo que yo mismo hice con mis marcas: <strong>PACOZOM, Marketing &amp; Ventas, Healthy &amp; Happy y Salud y Bienestar</strong> están en la entrada de mi casa.</p>
+        <div class="p3d-gallery">
+          <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/wty3w4h43jh.jpeg?crop=0,0,100,30&amp;w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/wty3w4h43jh.jpeg?crop=0,0,100,30&amp;w=1600&amp;quality=80" width="600" height="240" loading="lazy" decoding="async" alt="Detalle de los letreros de la fachada: PACOZOM y Marketing y Ventas en dorado; Healthy and Happy y Salud y Bienestar en rojo"><figcaption>Detalle de la fachada</figcaption></figure>
+          <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/43ewryhwjehy.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/43ewryhwjehy.jpeg?w=1600&amp;quality=80" width="360" height="640" loading="lazy" decoding="async" alt="Logotipo HEALTHY &amp; HAPPY impreso en 3D en color rojo"><figcaption>HEALTHY &amp; HAPPY</figcaption></figure>
+          <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/y34ywyw3yawy.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/y34ywyw3yawy.jpeg?w=1600&amp;quality=80" width="360" height="270" loading="lazy" decoding="async" alt="Logotipo PACOZOM impreso en 3D en color dorado"><figcaption>PACOZOM</figcaption></figure>
+        </div>
+        <div class="p3d-box">
+          <p>💡 <strong>Tip de marketing:</strong> un letrero en relieve se ve desde lejos y transmite que tu negocio es serio y cuidado. Usa un nombre corto, colores que contrasten con la pared y colócalo a la altura de los ojos o encima de la entrada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SOPORTES DE MÓVIL -->
+  <section id="p3d-soportes" class="card p3d-section" aria-labelledby="p3d-soportes-title">
+    <h2 id="p3d-soportes-title">📱 Soportes de móvil y amplificadores de sonido con tu nombre</h2>
+    <p>Sujetan el teléfono para ver vídeos o hacer videollamadas, y algunos modelos además amplían el sonido. Les pongo el nombre de tu empresa o tu logo: un regalo útil para clientes y empleados que se queda encima de la mesa.</p>
+    <div class="p3d-gallery">
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/whatsapp-image-2026-11-13-at-21.31.19.nlkn_.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/whatsapp-image-2026-11-13-at-21.31.19.nlkn_.jpeg?w=1600&amp;quality=80" width="360" height="479" loading="lazy" decoding="async" alt="Teléfono móvil apoyado en un soporte impreso en 3D, mostrando el logo PCZ en la pantalla"><figcaption>Soporte de móvil</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/whatsapp-image-2026-11-13-at-21.31.21gchghcgh.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/whatsapp-image-2026-11-13-at-21.31.21gchghcgh.jpeg?w=1600&amp;quality=80" width="359" height="479" loading="lazy" decoding="async" alt="Amplificador de sonido para móvil impreso en 3D en color dorado, con dos bocinas laterales"><figcaption>Amplificador de sonido</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/hihionoiuoi.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/hihionoiuoi.jpeg?w=1600&amp;quality=80" width="360" height="479" loading="lazy" decoding="async" alt="Soporte de móvil en azul y dorado con el nombre PACOZOM en relieve"><figcaption>Con tu nombre</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/a3eh4j545j4w.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/a3eh4j545j4w.jpeg?w=1600&amp;quality=80" width="359" height="479" loading="lazy" decoding="async" alt="Dos reposateléfonos plegables, uno rojo y otro rosa, con el nombre PACOZOM grabado"><figcaption>Reposateléfonos de empresa</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/whatsapp-image-2026-11-13-at-21.31.19lkbjc2b4lb.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/whatsapp-image-2026-11-13-at-21.31.19lkbjc2b4lb.jpeg?w=1600&amp;quality=80" width="360" height="479" loading="lazy" decoding="async" alt="Móvil colocado en un soporte impreso en 3D con base naranja y nombre en relieve"><figcaption>Base con nombre</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/whatsapp-image-2026-11-13-at-21.31.21vxmffx.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/whatsapp-image-2026-11-13-at-21.31.21vxmffx.jpeg?w=1600&amp;quality=80" width="359" height="479" loading="lazy" decoding="async" alt="Soporte de móvil articulado impreso en 3D en color azul claro"><figcaption>En tu color</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 5. LLAVEROS Y HUCHAS -->
+  <section id="p3d-llaveros" class="card p3d-section" aria-labelledby="p3d-llaveros-title">
+    <h2 id="p3d-llaveros-title">🔑 Llaveros personalizados y huchas</h2>
+    <p>Llaveros con un nombre, una fecha o el logo de tu negocio: perfectos como detalle para invitados, clientes o eventos. Y huchas con forma divertida para empezar a ahorrar.</p>
+    <div class="p3d-gallery">
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/w4yhj45jh34hj.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/w4yhj45jh34hj.jpeg?w=1600&amp;quality=80" width="359" height="479" loading="lazy" decoding="async" alt="Tres llaveros redondos azules impresos en 3D con anilla dorada"><figcaption>Llaveros</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/he3jrt6jkj.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/he3jrt6jkj.jpeg?w=1600&amp;quality=80" width="360" height="270" loading="lazy" decoding="async" alt="Llavero redondo rosa con el nombre PACOZOM en relieve"><figcaption>Con tu marca</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/whatsapp-image-2026-11-13-at-21.31.20chgcghc.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/whatsapp-image-2026-11-13-at-21.31.20chgcghc.jpeg?w=1600&amp;quality=80" width="360" height="479" loading="lazy" decoding="async" alt="Hucha con forma de perro bulldog impresa en 3D en color azul claro"><figcaption>Hucha bulldog</figcaption></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/cghgcgh.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/cghgcgh.jpeg?w=1600&amp;quality=80" width="360" height="479" loading="lazy" decoding="async" alt="La hucha bulldog vista de lado sobre la impresora 3D"><figcaption>Vista lateral</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 6. MASCOTAS (imagen ilustrativa del servicio) -->
+  <section id="p3d-mascotas" class="card p3d-section" aria-labelledby="p3d-mascotas-title">
+    <h2 id="p3d-mascotas-title">🐾 Tu mascota en 3D</h2>
+    <div class="p3d-split">
+      <figure>
+        <img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/designer-3-1.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/designer-3-1.png?w=1400&amp;quality=80" width="360" height="540" loading="lazy" decoding="async" alt="Cartel ilustrativo 'Inmortaliza a tu mascota': una figura de gato junto a un móvil con la foto del mismo gato, y figuras de perro, conejo, loro y hámster. Pasos: envíanos su foto, la diseñamos, te la enviamos.">
+        <figcaption>Imagen ilustrativa del servicio.</figcaption>
+      </figure>
+      <div>
+        <p>Envíame una foto de tu perro, tu gato o tu animal favorito y lo convierto en una figura para tu estantería. Un recuerdo para siempre y un regalo muy especial para cualquier amante de los animales.</p>
+        <ol class="p3d-steps" aria-label="Cómo pedir la figura de tu mascota">
+          <li><strong>Envíame su foto</strong>Mejor si se le ve entero y con buena luz.</li>
+          <li><strong>Preparo el diseño</strong>Te lo enseño antes de imprimir.</li>
+          <li><strong>Lo imprimo</strong>En el color que elijas.</li>
+        </ol>
+        <div class="p3d-pet-real">
+          <figure>
+            <img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/whatsapp-image-2026-11-13-at-21.31.19hcvljhv.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/whatsapp-image-2026-11-13-at-21.31.19hcvljhv.jpeg?w=1600&amp;quality=80" width="360" height="479" loading="lazy" decoding="async" alt="Figura de un perro bulldog francés impresa en 3D en azul claro a partir de un modelo descargado, sobre la cama de la impresora">
+          </figure>
+          <div>
+            <h3>🐶 Así queda una figura impresa</h3>
+            <p>Este bulldog lo imprimí yo a partir de un modelo 3D descargado, para que veas el acabado y el detalle que consigue mi impresora. Para tu mascota, preparo el modelo a partir de sus fotos y lo imprimo en el color que prefieras.</p>
+            <ul class="p3d-tags" aria-label="Animales que puedo hacer">
+              <li>🐕 Perros</li><li>🐈 Gatos</li><li>🐇 Conejos</li><li>🦜 Pájaros</li><li>🐹 Hámsteres</li>
+            </ul>
+          </div>
+        </div>
+        <div class="p3d-box">
+          <p>🎁 <strong>Ideas para regalar:</strong> el cumpleaños de tu mascota, Navidad, el aniversario del día que llegó a casa o como recuerdo de un compañero que ya no está. Es un regalo que emociona porque es único.</p>
+        </div>
+        <div class="p3d-actions" style="margin-top:16px">
+          <button class="button primary" data-open-contact-modal data-contact-service="impresion-3d">Quiero la figura de mi mascota</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CÓMO FUNCIONA -->
+  <section class="card p3d-section" aria-labelledby="p3d-como-title">
+    <h2 id="p3d-como-title">🛠️ Cómo funciona</h2>
+    <ol class="p3d-steps">
+      <li><strong>Cuéntame tu idea</strong>Un nombre, tu logo, una foto o un boceto.</li>
+      <li><strong>Te propongo diseño y colores</strong>Y te doy el presupuesto sin compromiso.</li>
+      <li><strong>Lo imprimo</strong>Con mi propia impresora 3D, pieza a pieza.</li>
+      <li><strong>Lo recibes</strong>Listo para usar, regalar o colgar.</li>
+    </ol>
+  </section>
+
+  <!-- 8. TIP DE MARKETING -->
+  <section class="card p3d-section" aria-labelledby="p3d-clase-title">
+    <h2 id="p3d-clase-title">💡 Tip de marketing: por qué un objeto con tu marca vende por ti</h2>
+    <ul class="p3d-list">
+      <li><strong>Se ve todos los días:</strong> un soporte de móvil en el mostrador o un llavero en el bolsillo del cliente le recuerdan tu marca cada vez que lo usa.</li>
+      <li><strong>Lo personalizado se valora más:</strong> un nombre convierte un objeto sencillo en algo único, y eso hace que la gente lo guarde y lo enseñe.</li>
+      <li><strong>Tu fachada habla por ti:</strong> un letrero cuidado ayuda a que te encuentren y a que se acuerden de ti.</li>
+      <li><strong>Regala con estrategia:</strong> un detalle útil con tu logo en una feria, un evento o con cada pedido crea una buena impresión desde el primer día.</li>
+    </ul>
+    <div class="p3d-box">
+      <p>🎯 <strong>Consejo práctico:</strong> antes de encargar, piensa dónde se va a ver el objeto y quién lo va a usar. Un nombre corto, un logo sencillo y colores que contrasten funcionan mejor que un diseño recargado.</p>
+    </div>
+  </section>
+
+  <!-- 9. FILAMENTOS -->
+  <!-- [REVISAR] Cuando tengas el enlace de Vinted de los filamentos, añádelo como botón junto al de Wallapop. -->
+  <section id="p3d-filamentos" class="card p3d-section" aria-labelledby="p3d-filamentos-title">
+    <h2 id="p3d-filamentos-title">🎨 ¿Tienes impresora 3D? También vendo filamentos</h2>
+    <div class="p3d-split">
+      <figure>
+        <img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/4wya3hy34y.jpeg?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/4wya3hy34y.jpeg?w=1400&amp;quality=80" width="360" height="360" loading="lazy" decoding="async" alt="Cartel de PCZ Filamentos 3D Premium con bobinas de filamento de doce colores: rojo, naranja, amarillo, verde, azul, morado, rosa, negro, blanco y gris, entre otros">
+        <figcaption>PCZ Filamentos 3D.</figcaption>
+      </figure>
+      <div>
+        <p>Si imprimes en casa, tengo bobinas de filamento en varios colores. ¿No encuentras el que buscas? Escríbeme y te digo si lo tengo o si te lo puedo conseguir.</p>
+        <p>Puedes ver los colores que tengo disponibles, con fotos, en mi anuncio de <strong>Wallapop</strong>. Muy pronto también en <strong>Vinted</strong>.</p>
+        <div class="p3d-gallery p3d-gallery--contain" style="grid-template-columns:repeat(auto-fit,minmax(160px,220px))">
+          <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/w3tyj34yhw4y.jpeg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/w3tyj34yhw4y.jpeg?w=1400&amp;quality=80" width="360" height="360" loading="lazy" decoding="async" alt="Cartel de PCZ Filamentos 3D con las bobinas de colores y la invitación a escribir si buscas otro color"></figure>
+        </div>
+        <div class="p3d-actions" style="margin-top:16px">
+          <a class="button primary" href="https://wallapop.com/item/filamentos-impresion-3d-premium-pla-petg-1-75mm-1316828760" target="_blank" rel="noopener noreferrer">🛒 Ver filamentos en Wallapop</a>
+          <button class="button outline" data-open-contact-modal data-contact-service="impresion-3d">Pregúntame por un color</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. EMPRENDE CON INTELIGENCIA: CRUCES (imágenes ilustrativas, sin cifras inventadas) -->
+  <section id="p3d-emprende" class="card p3d-section p3d-idea" aria-labelledby="p3d-emprende-title">
+    <span class="p3d-badge">🚀 Emprende con inteligencia</span>
+    <h2 id="p3d-emprende-title" style="margin-top:12px">Idea de negocio: cómprate una impresora 3D y empieza con cruces personalizadas</h2>
+    <p>Con una impresora 3D de iniciación y un rollo de filamento ya puedes empezar. Un ejemplo sencillo: cruces con el nombre y la fecha para comuniones, bautizos y confirmaciones, como recuerdo para los invitados, o para parroquias y tiendas de artículos religiosos.</p>
+    <div class="p3d-gallery">
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/designer-6.png?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/designer-6.png?w=1600&amp;quality=80" width="360" height="240" loading="lazy" decoding="async" alt="Imagen ilustrativa: cruces blancas y doradas impresas en 3D sobre una mesa de taller, con la impresora al fondo"></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/designer.png?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/designer.png?w=1600&amp;quality=80" width="360" height="240" loading="lazy" decoding="async" alt="Imagen ilustrativa: caja de cartón llena de cruces impresas en 3D junto a una bobina de filamento dorado"></figure>
+      <figure><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/designer-3.png?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/designer-3.png?w=1600&amp;quality=80" width="360" height="240" loading="lazy" decoding="async" alt="Imagen ilustrativa: lote de cruces blancas y doradas preparado en una caja para su envío"></figure>
+    </div>
+    <p class="p3d-note" style="margin-top:8px">Imágenes ilustrativas.</p>
+
+    <!-- [REVISAR] Cifras ORIENTATIVAS de ejemplo (precios habituales de mercado redondeados). Cámbialas por tus costes y precios reales si lo prefieres. -->
+    <div class="p3d-box p3d-calc" role="group" aria-label="Las cuentas del ejemplo">
+      <p class="p3d-calc-title">🧮 Las cuentas, paso a paso (ejemplo)</p>
+      <ul class="p3d-calc-table">
+        <li><span>🖨️ Impresora 3D de iniciación</span><strong>≈ 250 €</strong></li>
+        <li><span>🧵 Rollo de filamento PLA de 1 kg</span><strong>≈ 20 €</strong></li>
+        <li><span>✝️ Material de una cruz de 10 g</span><strong>≈ 0,20 €</strong></li>
+        <li><span>🏷️ Precio de venta de una cruz con nombre y fecha</span><strong>4 €</strong></li>
+      </ul>
+      <p class="p3d-calc-title" style="margin-top:14px !important">📦 Un pedido para una comunión: 50 cruces</p>
+      <ul class="p3d-calc-table">
+        <li><span>Venta: 50 × 4 €</span><strong>200 €</strong></li>
+        <li><span>Material: 50 × 0,20 €</span><strong>− 10 €</strong></li>
+        <li class="p3d-calc-total"><span>Te quedan para cubrir gastos y tu trabajo</span><strong>≈ 190 €</strong></li>
+      </ul>
+      <p class="p3d-calc-highlight">💡 Con un solo rollo de 1 kg salen unas <strong>100 cruces</strong>. Y con <strong>2 pedidos</strong> como este, ya habrías cubierto el precio de la impresora.</p>
+      <p style="margin-top:10px;font-size:14px;color:rgba(255,255,255,0.8)">A esos 190 € aún tendrías que restar la electricidad, el embalaje, los impuestos y tu tiempo. Haz tu propia prueba: imprime una cruz, pésala y apunta cuánto tarda. Así sabrás tu coste real.</p>
+    </div>
+
+    <h3>🎯 Claves de marketing</h3>
+    <ul class="p3d-list">
+      <li><strong>Personaliza:</strong> el nombre y la fecha del sacramento convierten una cruz sencilla en un recuerdo único, y eso aumenta su valor.</li>
+      <li><strong>Vende por lotes:</strong> en una comunión o un bautizo se necesitan varias unidades para los invitados.</li>
+      <li><strong>Adelántate a la temporada:</strong> prepara muestras y fotos antes de que empiecen las comuniones, no cuando ya están encima.</li>
+      <li><strong>Ve donde están tus clientes:</strong> parroquias, catequistas, tiendas religiosas y organizadores de eventos.</li>
+      <li><strong>Enseña bien el producto:</strong> fotos con buena luz en Instagram, Wallapop o Vinted venden mucho más.</li>
+    </ul>
+
+    <h3>⚖️ Antes de empezar</h3>
+    <ul class="p3d-list">
+      <li>Usa diseños propios o modelos con licencia que permita venderlos.</li>
+      <li>Prueba la resistencia y el acabado antes de vender un lote grande.</li>
+      <li>Para cobrar, date de alta como autónomo o factura de forma legal.</li>
+    </ul>
+
+    <p class="p3d-note">Ejemplo orientativo: el precio y la demanda dependen de tu zona, de la temporada y de tu trabajo. No es una promesa de ingresos.</p>
+    <div class="p3d-actions" style="margin-top:14px">
+      <button class="button primary" data-open-contact-modal data-contact-service="impresion-3d">¿Prefieres que te las imprima yo? Pide presupuesto</button>
+    </div>
+  </section>
+
+  <!-- 11. PREGUNTAS FRECUENTES -->
+  <section class="card p3d-section p3d-faq" aria-labelledby="p3d-faq-title">
+    <h2 id="p3d-faq-title">❓ Preguntas frecuentes</h2>
+    <details>
+      <summary>¿Cuánto cuesta una pieza?</summary>
+      <p>Depende del tamaño, de los colores, de si lleva luz LED y de la cantidad: si pides varias unidades, el precio por pieza baja. Cuéntame qué necesitas y te doy un presupuesto sin compromiso.</p>
+    </details>
+    <details>
+      <summary>¿Puedes poner mi logo o mi nombre?</summary>
+      <p>Sí. Puedo poner tu nombre o el logo de tu negocio en cualquier creación: letreros, soportes, llaveros y más.</p>
+    </details>
+    <details>
+      <summary>¿Qué colores tienes?</summary>
+      <p>Tengo filamentos en varios colores. Si buscas uno concreto, pregúntame y te digo si lo tengo o si te lo puedo conseguir.</p>
+    </details>
+    <details>
+      <summary>¿Cuánto tarda y cómo me llega?</summary>
+      <!-- [REVISAR] Añadir plazos y forma de entrega/envío cuando el autor los confirme. -->
+      <p>Depende del tamaño y de cuántas piezas necesites. Al darte el presupuesto te digo el plazo y cómo te lo hago llegar.</p>
+    </details>
+  </section>
+
+  <!-- 12. LLAMADA FINAL -->
+  <section class="card p3d-section p3d-final" aria-labelledby="p3d-final-title">
+    <h2 id="p3d-final-title">¿Tienes una idea? La imprimimos</h2>
+    <p>Cuéntame qué quieres crear y te respondo con el diseño y el presupuesto.</p>
+    <div class="p3d-actions">
+      <button class="button primary" data-open-contact-modal data-contact-service="impresion-3d">Pide tu presupuesto</button>
+    </div>
+  </section>
+</main>
+
+<!-- Footer (copiado de vuelos-dron.html para consistencia de redes) -->
+<footer class="footer">
+  <div class="container">
+    <div class="social-links footer-row" aria-label="Redes y página web de Pacozom">
+      <a class="social small-web web-left" href="paginahome.html" aria-label="Web Pacozom izquierda">
+        <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Pacozom" class="small-footer-logo" />
+      </a>
+      <div class="social-center">
+        <a class="social fb-center" href="https://www.facebook.com/profile.php?id=100093509592951" target="_blank" rel="noopener noreferrer" aria-label="Facebook Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 12C22 6.48 17.520 2 12 2S2 6.48 2 12c0 4.84 3.44 8.840 7.94 9.8v-6.93H7.9v-2.87h2.04V9.41c0-2.02 1.2-3.13 3.03-3.13.88 0 1.8.16 1.8.16v1.98h-1.01c-1 0-1.31.62-1.31 1.26v1.5h2.23l-.36 2.87h-1.87V21.8C18.56 20.84 22 16.84 22 12z" fill="#1877F2"/></svg>
+        </a>
+        <a class="social ig-center" href="https://www.instagram.com/pacozom/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919A118.66 118.66 0 0 1 12 2.163zm0 1.441c-3.143 0-3.505.012-4.73.068-2.790.128-3.975 1.31-4.103 4.103-.056 1.225-.068 1.586-.068 4.73s.012 3.505.068 4.73c.128 2.793 1.310 3.975 4.103 4.103 1.225.056 1.586.068 4.73.068 3.143 0 3.505-.012 4.73-.068 2.790-.128 3.975-1.310 4.103-4.103.056-1.225.068-1.586-.068-4.730s-.012-3.505-.068-4.73c-.128-2.793-1.310-3.975-4.103-4.103-1.225-.056-1.586-.068-4.73-.068zm0 2.882a4.51 4.51 0 1 0 0 9.02 4.51 4.51 0 0 0 0-9.02zm0 7.538a3.028 3.028 0 1 1 0-6.056 3.028 3.028 0 0 1 0 6.056zm4.908-7.167a1.08 1.08 0 1 0 0-2.16 1.08 1.08 0 0 0 0 2.16z" fill="#E1306C"/></svg>
+        </a>
+        <a class="social" href="https://www.youtube.com/channel/UCYglOKrAM95nyPqcSDPjG0Q" target="_blank" rel="noopener noreferrer" aria-label="YouTube Pacozom"><i class="fa-brands fa-youtube" style="font-size:24px;color:#FF0000"></i></a>
+        <a class="social" href="https://www.tiktok.com/@pacozom" target="_blank" rel="noopener noreferrer" aria-label="TikTok Pacozom"><i class="fa-brands fa-tiktok" style="font-size:24px;color:#000;background:#fff;padding:5px;border-radius:5px"></i></a>
+        <a class="social" href="https://es.pinterest.com/pacovalverdepealver/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest Pacozom"><i class="fa-brands fa-pinterest" style="font-size:24px;color:#E60023"></i></a>
+        <a class="social x-center" href="https://x.com/ValverdePaco" target="_blank" rel="noopener noreferrer" aria-label="X Pacozom"><img src="images/x.png" alt="X Pacozom" class="x-icon"/></a>
+        <a class="social li-center" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Pacozom"><i class="fa-brands fa-linkedin" style="font-size:24px;color:#0077b5"></i></a>
+        <a class="social tg-center" href="https://t.me/Pacozom" target="_blank" rel="noopener noreferrer" aria-label="Telegram Pacozom"><i class="fa-brands fa-telegram" style="font-size:24px;color:#26A5E4" aria-hidden="true"></i></a>
+      </div>
+      <a class="social small-web web-right" href="paginahome.html" aria-label="Web Pacozom derecha"><img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" class="small-footer-logo"/></a>
+    </div>
+    <p>© 2026 Pacozom — Impresión 3D. Autor: Paco Valverde</p>
+  </div>
+</footer>
+
+<!-- MODAL DE CONTACTO (js/contact-direct-modal.js lo rellena con las opciones de impresión 3D) -->
+<div id="contact-modal-backdrop" class="contact-modal-backdrop contact-modal-hidden" aria-hidden="true"></div>
+<div id="contact-modal-container" class="contact-modal-container contact-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+  <div class="contact-modal-box">
+    <button id="contact-modal-close" class="contact-modal-close" aria-label="Cerrar diálogo">×</button>
+
+    <div class="contact-modal-header">
+      <h2 id="contact-modal-title">🖨️ Impresión 3D</h2>
+      <p>Cuéntame qué quieres crear y te preparo el diseño y el presupuesto.</p>
+    </div>
+
+    <div class="contact-form-section">
+      <div class="contact-service-field">
+        <label for="contact-service">¿Qué te gustaría que te imprimiera? <span class="required">*</span></label>
+        <select id="contact-service" class="contact-service-select" aria-label="Selecciona el tipo de pieza">
+          <option value="">-- Elige una opción --</option>
+          <option value="letras-led">💡 Nombre con luz LED</option>
+          <option value="nombre-decorativo">✨ Nombre decorativo</option>
+          <option value="letrero-negocio">🏪 Letrero o logotipo para negocio</option>
+          <option value="soporte-movil">📱 Soporte de móvil / amplificador</option>
+          <option value="llaveros">🔑 Llaveros personalizados</option>
+          <option value="hucha">🐷 Hucha</option>
+          <option value="mascota">🐾 Figura de mi mascota</option>
+          <option value="cruces">✝️ Cruces y recuerdos</option>
+          <option value="filamentos">🎨 Comprar filamento</option>
+          <option value="otro">💡 Otro (especificar en mensaje)</option>
+        </select>
+      </div>
+
+      <div class="contact-details-field">
+        <label for="contact-details">Cuéntame más (nombre, colores, tamaño…) (opcional)</label>
+        <textarea id="contact-details" class="contact-details-textarea" placeholder="Ejemplo: Quiero el nombre LUCÍA con luz LED rosa para un cumpleaños..." maxlength="200" aria-label="Detalles adicionales"></textarea>
+        <span class="char-count"><span id="char-count">0</span>/200</span>
+      </div>
+    </div>
+
+    <div class="contact-options">
+      <button class="contact-option-btn" data-contact-method="whatsapp" aria-label="Contactar por WhatsApp">
+        <div class="contact-icon">💬</div>
+        <h3>💬 WhatsApp</h3>
+        <p>Chat rápido e inmediato</p>
+      </button>
+      <button class="contact-option-btn" data-contact-method="email" aria-label="Contactar por Email">
+        <div class="contact-icon">📧</div>
+        <h3>📧 Email</h3>
+        <p>Mensaje profesional con detalles</p>
+      </button>
+      <button class="contact-option-btn" data-contact-method="telegram" aria-label="Contactar por Telegram">
+        <div class="contact-icon">✈️</div>
+        <h3>✈️ Telegram</h3>
+        <p>Contacto privado y seguro</p>
+      </button>
+    </div>
+
+    <div id="contact-validation-msg" class="contact-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+    <div class="contact-modal-footer">
+      <p><strong>⏱️ Respuesta en 24h</strong></p>
+      <p>Estaré encantado de ayudarte con tu idea en 3D</p>
+    </div>
+  </div>
+</div>
+
+<!-- VISOR AMPLIADO DE FOTOS (mismo script que vuelos-dron) -->
+<div id="vuelos-dron-lightbox-modal" class="lightbox-modal" aria-hidden="true">
+  <div class="lightbox-modal__inner" role="dialog" aria-label="Visualizador de fotos de impresión 3D">
+    <button id="vuelos-dron-lightbox-close" class="lightbox-modal__close" aria-label="Cerrar galería">✕</button>
+    <button id="vuelos-dron-lightbox-zoom" class="lightbox-modal__zoom" type="button" aria-pressed="false">➕ Acercar</button>
+    <button id="vuelos-dron-lightbox-prev" class="lightbox-modal__nav lightbox-modal__prev" aria-label="Imagen anterior">❮</button>
+    <img id="vuelos-dron-lightbox-image" src="" alt="" class="lightbox-modal__image">
+    <button id="vuelos-dron-lightbox-next" class="lightbox-modal__nav lightbox-modal__next" aria-label="Siguiente imagen">❯</button>
+    <div class="lightbox-modal__counter">
+      <span id="vuelos-dron-lightbox-current">1</span> / <span id="vuelos-dron-lightbox-total">1</span>
+    </div>
+  </div>
+</div>
+
+  <!-- ===== MODAL DE COLABORACIONES ===== -->
+  <div id="collab-modal-backdrop" class="collab-modal-backdrop collab-modal-hidden" aria-hidden="true"></div>
+  <div id="collab-modal-container" class="collab-modal-container collab-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="collab-modal-title">
+    <div class="collab-modal-box">
+      <!-- Botón cerrar -->
+      <button id="collab-modal-close" class="collab-modal-close" aria-label="Cerrar diálogo">×</button>
+
+      <!-- Header -->
+      <div class="collab-modal-header">
+        <h2 id="collab-modal-title">🤝 Colaboremos Juntos</h2>
+        <p>Cuéntame tu propuesta de colaboración y elige cómo quieres contactarme</p>
+      </div>
+
+      <!-- Formulario -->
+      <div class="collab-form-section">
+        <!-- Campo de tipo de colaboración -->
+        <div class="collab-type-field">
+          <label for="collab-type">Tipo de Colaboración <span class="required">*</span></label>
+          <select id="collab-type" class="collab-type-select" aria-label="Selecciona el tipo de colaboración">
+            <option value="">-- Elige una opción --</option>
+            <option value="podcast-entrevista">🎙️ Podcast/Entrevista</option>
+            <option value="affiliate-programa">💰 Programa Afiliado</option>
+            <option value="contenido-colaborativo">📝 Contenido Colaborativo</option>
+            <option value="alianza-estrategica">🏢 Alianza Estratégica</option>
+            <option value="evento-conferencia">🎤 Evento/Conferencia</option>
+            <option value="producto-conjunto">🛍️ Producto Conjunto</option>
+            <option value="otro-propuesta">✨ Otra Propuesta</option>
+          </select>
+        </div>
+
+        <!-- Campo de detalles -->
+        <div class="collab-details-field">
+          <label for="collab-details">Cuéntame más sobre tu propuesta (opcional)</label>
+          <textarea id="collab-details" class="collab-details-textarea" placeholder="Comparte los detalles de tu propuesta de colaboración..." maxlength="300" aria-label="Detalles de colaboración"></textarea>
+          <span class="char-count"><span id="collab-char-count">0</span>/300</span>
+        </div>
+      </div>
+
+      <!-- Opciones de contacto -->
+      <div class="collab-options two-col">
+        <!-- WhatsApp -->
+        <button class="collab-option-btn" data-collab-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="collab-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Mensaje rápido</p>
+        </button>
+
+        <!-- Email -->
+        <button class="collab-option-btn" data-collab-method="email" aria-label="Contactar por Email">
+          <div class="collab-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Propuesta formal</p>
+        </button>
+
+        <!-- Telegram -->
+        <button class="collab-option-btn" data-collab-method="telegram" aria-label="Contactar por Telegram">
+          <div class="collab-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Chat privado</p>
+        </button>
+      </div>
+
+      <!-- Mensaje de validación -->
+      <div id="collab-validation-msg" class="collab-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Footer con info -->
+      <div class="collab-modal-footer">
+        <p><strong>⚡ Me encanta colaborar</strong></p>
+        <p>Exploremos oportunidades juntos para crear algo genial</p>
+      </div>
+    </div>
+  </div>
+
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/consulta-modal.js"></script>
+<script src="js/contact-direct-modal.js"></script>
+<script src="js/collab-modal.js"></script>
+<script src="js/venta-productos-modal.js"></script>
+<script src="js/vuelos-dron-lightbox.js"></script>
+</body>
+</html>

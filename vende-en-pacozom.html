@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vende en Pacozom: colabora conmigo — Pacozom</title>
+  <meta name="description" content="¿Vendes coches, motos, ropa, videojuegos, muebles u otros productos? Colabora con Pacozom: tu propia sección en mi web, que promociono en redes, y textos que venden, con condiciones a tu medida.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/consulta-modal.css">
+  <link rel="stylesheet" href="css/contact-direct-modal.css">
+  <link rel="stylesheet" href="css/collab-modal.css">
+  <link rel="stylesheet" href="css/venta-productos-modal.css">
+  <link rel="stylesheet" href="css/select-styles.css">
+  <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- Estilos propios de esta página (prefijo vp- = vende en Pacozom; misma base que detectores-metales.html) -->
+  <style>
+    body{background:#172f3e;color:#fff;font-family:Arial, Helvetica, sans-serif;margin:0;padding:18px}
+    a{color:#e3d043}
+    :focus-visible{outline:3px solid #e3d043;outline-offset:3px}
+
+    /* Cabecera */
+    .vp-hero{padding:34px 0 10px;color:#fff}
+    .vp-hero__grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);gap:32px;align-items:center}
+    .vp-hero__brand{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+    .vp-hero__brand img{width:72px;height:72px;object-fit:contain;border-radius:10px}
+    .vp-badge{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(227,208,67,0.15);border:1px solid rgba(227,208,67,0.5);color:#e3d043;font-weight:700;font-size:14px}
+    .vp-hero h1{margin:10px 0 12px;font-size:clamp(32px,4.4vw,52px);line-height:1.1;color:#fff}
+    .vp-hero h1 span{color:#e3d043}
+    .vp-hero__lead{margin:0 0 18px;font-size:clamp(17px,1.6vw,20px);line-height:1.6;color:rgba(255,255,255,0.9)}
+    .vp-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+    .vp-actions .button{min-height:44px;white-space:normal;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+    .vp-chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 4px;padding:0;list-style:none}
+    .vp-chips a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;background:#0f2430;border:1px solid rgba(227,208,67,0.35);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+    .vp-chips a:hover{background:rgba(227,208,67,0.15)}
+
+    /* Mosaico de categorías de la cabecera */
+    .vp-mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:18px;border-radius:22px;background:radial-gradient(circle at 30% 20%,#1d3b4d,#0f2430 75%);border:1px solid rgba(227,208,67,0.4);box-shadow:0 20px 50px rgba(0,0,0,0.35)}
+    .vp-mosaic__item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;aspect-ratio:1/1;border-radius:16px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);font-weight:800;font-size:14px;text-align:center;padding:8px}
+    .vp-mosaic__item i{font-size:30px;color:#e3d043}
+    .vp-mosaic__item--you{background:#e3d043;color:#172f3e;border-color:#e3d043}
+    .vp-mosaic__item--you i{color:#172f3e}
+    .vp-mosaic-cap{margin-top:10px;text-align:center;font-size:14px;color:rgba(255,255,255,0.75)}
+
+    /* Secciones */
+    main.vp-main{padding:18px 36px 28px}
+    .vp-section{margin-top:18px;padding:22px;scroll-margin-top:90px}
+    .vp-section h2{margin:0 0 8px;color:#e3d043;font-size:clamp(24px,2.6vw,32px);line-height:1.2}
+    .vp-section > p,.vp-section li{color:#fff;font-size:16px;line-height:1.6}
+
+    /* Tarjetas */
+    .vp-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+    .vp-card{padding:18px;border-radius:14px;background:#0f2430;border:1px solid rgba(255,255,255,0.08)}
+    .vp-card h3{margin:0 0 6px;font-size:18px;color:#fff;display:flex;align-items:center;gap:10px}
+    .vp-card h3 i{color:#e3d043;width:22px;text-align:center}
+    .vp-card p{margin:0;color:rgba(255,255,255,0.9);line-height:1.6;font-size:15px}
+
+    /* Pasos */
+    .vp-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:14px 0 0;padding:0;list-style:none;counter-reset:paso}
+    .vp-steps li{position:relative;padding:58px 14px 16px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.08);counter-increment:paso;font-size:15px !important}
+    .vp-steps li::before{content:counter(paso);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:#e3d043;color:#172f3e;font-weight:900;display:flex;align-items:center;justify-content:center}
+    .vp-steps strong{display:block;color:#e3d043;margin-bottom:2px}
+
+    /* Categorías buscadas */
+    .vp-cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
+    .vp-cat{display:flex;flex-direction:column;align-items:center;gap:8px;padding:18px 10px;border-radius:14px;background:#0f2430;border:1px solid rgba(227,208,67,0.25);text-align:center;font-weight:800;font-size:15px}
+    .vp-cat i{font-size:28px;color:#e3d043}
+    .vp-cat span{font-weight:400;font-size:13px;color:rgba(255,255,255,0.75)}
+    .vp-cat--other{grid-column:1/-1;flex-direction:row;justify-content:center;flex-wrap:wrap;gap:6px 12px;border-style:dashed;border-color:rgba(227,208,67,0.6)}
+
+    /* Lo que ya tengo */
+    .vp-have{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0;padding:0;list-style:none}
+    .vp-have a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+    .vp-have a:hover{border-color:#e3d043;background:rgba(227,208,67,0.12)}
+
+    /* Modalidades */
+    .vp-plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+    .vp-plan{padding:20px;border-radius:16px;background:#0f2430;border:1px solid rgba(227,208,67,0.35)}
+    .vp-plan h3{margin:0 0 8px;color:#e3d043;font-size:20px}
+    .vp-plan p{margin:0 0 8px;line-height:1.6}
+    .vp-plan ul{margin:0;padding-left:20px}
+    .vp-plan li{font-size:15px !important;margin-bottom:4px}
+    .vp-plan__tag{display:inline-block;margin-bottom:10px;padding:3px 10px;border-radius:999px;background:rgba(227,208,67,0.15);color:#e3d043;font-weight:800;font-size:12px}
+    .vp-box{margin:16px 0 0;padding:14px 16px;border-radius:12px;background:rgba(227,208,67,0.08);border-left:4px solid #e3d043}
+    .vp-box p{margin:0;line-height:1.6}
+    .vp-box strong{color:#e3d043}
+    .vp-list{margin:8px 0 0;padding-left:20px}
+    .vp-list li{margin-bottom:6px}
+
+    /* Preguntas frecuentes */
+    .vp-faq details:not(.vp-fold){margin-top:10px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.08)}
+    .vp-faq details:not(.vp-fold) > summary{min-height:44px;padding:12px 16px;cursor:pointer;font-weight:700;color:#fff;list-style-position:inside}
+    .vp-faq details:not(.vp-fold)[open] > summary{color:#e3d043}
+    .vp-faq details:not(.vp-fold) > p{margin:0;padding:0 16px 14px;line-height:1.6}
+
+    /* Plegable y guía de atención al cliente */
+    .vp-fold > summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-radius:12px}
+    .vp-fold > summary::-webkit-details-marker{display:none}
+    .vp-fold > summary:focus-visible{outline:3px solid #e3d043;outline-offset:6px}
+    .vp-fold__text{flex:1 1 260px}
+    .vp-fold > summary h2{margin:0 0 4px}
+    .vp-fold__sub{display:block;color:rgba(255,255,255,0.8);font-size:15px}
+    .vp-fold__hint{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid #e3d043;background:#0f2430;color:#e3d043;font-weight:800;font-size:15px}
+    .vp-fold__hint::before{content:"＋ Ver"}
+    .vp-fold[open] > summary .vp-fold__hint::before{content:"－ Ocultar"}
+    .vp-fold > summary:hover .vp-fold__hint{background:rgba(227,208,67,0.15)}
+    .vp-fold[open] > summary{margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,0.1)}
+    .vp-fold > p{color:#fff;line-height:1.6;font-size:16px}
+    .vp-sub{margin:22px 0 6px;color:#e3d043;font-size:19px}
+    .vp-templates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:10px}
+    .vp-tpl{display:flex;flex-direction:column;padding:16px;border-radius:14px;background:#0f2430;border:1px solid rgba(227,208,67,0.25)}
+    .vp-tpl h4{margin:0 0 8px;color:#fff;font-size:16px}
+    .vp-tpl__text{flex:1;margin:0 0 12px;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,0.06);border-left:3px solid #e3d043;font-size:15px;line-height:1.55;font-style:italic}
+    .vp-copy{align-self:flex-start;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid #e3d043;background:transparent;color:#e3d043;font:inherit;font-weight:800;cursor:pointer}
+    .vp-copy:hover{background:rgba(227,208,67,0.15)}
+    .vp-copy.is-done{background:#e3d043;color:#172f3e}
+    .vp-list--no{list-style:none;padding-left:0}
+    .vp-list--no li{position:relative;padding-left:28px}
+    .vp-list--no li::before{content:"✖";position:absolute;left:4px;color:#ff6b6b;font-weight:900}
+    @media(max-width:1000px){ .vp-templates{grid-template-columns:repeat(2,minmax(0,1fr))} }
+    @media(max-width:720px){ .vp-templates{grid-template-columns:1fr} }
+    .vp-final{text-align:center}
+    .vp-final .vp-actions{justify-content:center;margin-top:14px}
+
+    @media(max-width:1000px){
+      .vp-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .vp-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .vp-cats{grid-template-columns:repeat(3,minmax(0,1fr))}
+    }
+    @media(max-width:860px){
+      .vp-hero__grid{grid-template-columns:1fr;gap:24px}
+      .vp-mosaic{max-width:420px;margin:0 auto}
+    }
+    @media(max-width:720px){
+      body{padding:12px}
+      main.vp-main{padding:12px 0 20px}
+      .vp-section{padding:16px}
+      .vp-cards,.vp-plans{grid-template-columns:1fr}
+      .vp-steps{grid-template-columns:1fr}
+      .vp-cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .vp-actions .button{width:100%}
+      .vp-mosaic__item{font-size:12px}
+      .vp-mosaic__item i{font-size:24px}
+    }
+  </style>
+</head>
+<body>
+<!-- Header (copiado de impresion-3d.html para mantener consistencia) -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <button class="menu-toggle-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <nav id="main-menu" class="main-menu" aria-hidden="true" role="navigation">
+      <button class="menu-close" aria-label="Cerrar menú">✕</button>
+      <ul class="menu-list">
+        <li><a href="paginahome.html">🏠 Home</a></li>
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🛒 Tienda Online<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu tienda online">
+            <li><a href="https://es.wallapop.com/user/francov-473397259">Primera Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Segunda Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franv-483168789">Electrónica y Componentes</a></li>
+            <li><a href="detectores-metales.html">🧲 Detectores de metales</a></li>
+            <li><a href="casas-prefabricadas.html">Casas Prefabricadas</a></li>
+            <li><a href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746">Terrenos</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">📚 Libros<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu libros">
+                <li><a href="https://www.vinted.es/member/3222495350" target="_blank" rel="noopener noreferrer">📖 Libros de segunda mano</a></li>
+                <li><a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02">📘 Mi libro - El Método Pacozom</a></li>
+              </ul>
+            </li>
+            <li><a href="nft/nft.html">Tienda NFT</a></li>
+            <li><a href="cuidado-piel.html">Cuidado de la piel</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">Salud & Bienestar<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu salud y bienestar">
+                <li><a href="suplemento-boost.html">Boost</a></li>
+                <li><a href="suplemento-fusion.html">Fusion</a></li>
+                <li><a href="suplemento-indigo.html">Indigo</a></li>
+              </ul>
+            </li>
+            <li><a href="zona-fitness.html">Zona Fitness</a></li>
+            <li><a href="vende-en-pacozom.html" aria-current="page">🏪 Vende en Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📚 Cursos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu cursos">
+            <li><a href="cursos/cursos.html">Curso Marketing digital</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Inversión Segura en Criptomonedas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Ventas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Branding, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Chat GPT, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Potcaster, próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Canva, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Venta online, woocommerce, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Creador de Páginas Web, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🎯 Servicios<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu servicios">
+            <li><a href="servicios2.html">Nuestros Servicios</a></li>
+            <li><a href="servicios2.html#presupuesto">Nuestros Presupuestos</a></li>
+            <li><a href="servicios-ayuda-vender.html">💰 Ayuda a Vender</a></li>
+                <li style="display: flex;"><a href="merchandising.html">🎁 Merchandising</a></li>
+                <li><a href="vuelos-dron.html">🚁 Vuelos con Dron</a></li>
+                <li><a href="impresion-3d.html">🖨️ Impresión 3D</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Marketing Digital, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">SEO, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Publicidad, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Gestión de Redes Sociales, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Email Marketing, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Branding, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📖 Blog<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu blog">
+            <li><a href="blog.html">Blog Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">ℹ️ Sobre Nosotros<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu sobre nosotros">
+            <li><a href="quienes-somos.html">¿Quiénes Somos?</a></li>
+            <li><a href="quienes-somos.html#qs-historia">Historia</a></li>
+            <li><a href="manual-corporativo.html">Manual Corporativo</a></li>
+            <li><button class="menu-collab-premium" data-open-collab-modal aria-label="Colaboraciones y sinergias con Paco" role="menuitem">🤝 Colaboraciones &amp; Sinergias</button></li>
+            <li><a href="vende-en-pacozom.html" aria-current="page">🏪 Vende en Pacozom</a></li>
+            <li><a href="donaciones.html">💛 Donaciones</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808" target="_blank" rel="noopener noreferrer">🛍️ Donación Comprando Afiliación</a></li>
+            <li><a href="gracias.html">🙏 Gracias a mis clientes</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📞 Contáctanos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu contáctanos">
+            <li><button class="menu-contact-premium" data-open-contact-modal aria-label="Contacto directo con Paco" role="menuitem">🚀 Contacto Directo</button></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhPK91KPSCJB4-ZLhxTHnD9JTOB9YDy7W8Dfpz0TqrMXrUQ/viewform">📬 Newsletter</a></li>
+            <li><a class="menu-soon" aria-disabled="true">📋 Formulario, Próximamente</a></li>
+            <li><a href="https://t.me/+73RwEETHmWkyNzI0">💬 Grupo Telegram</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="menu-overlay" aria-hidden="true"></div>
+  </div>
+</header>
+
+<!--
+  PÁGINA VENDE EN PACOZOM (colaboradores)
+  - Idea: vendedores que quieran dar visibilidad a sus productos en la web de Pacozom; Pacozom cobra una comisión o una cuota.
+  - [REVISAR] No se publican porcentajes ni precios: condiciones a medida, por escrito, con cada colaborador.
+  - [REVISAR] Antes de cobrar comisiones de forma habitual, el autor debe consultar con un gestor (alta como autónomo, facturas).
+  - Las secciones de colaboradores deben ir marcadas como "Colaboración" (publicidad identificable).
+  - El botón de contacto usa data-contact-service="vende-en-pacozom" (opciones en js/contact-direct-modal.js).
+-->
+<section class="vp-hero" aria-labelledby="vp-title">
+  <div class="container">
+    <div class="vp-hero__grid">
+      <div>
+        <div class="vp-hero__brand">
+          <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" width="72" height="72">
+          <span class="vp-badge">🤝 Vende en Pacozom</span>
+        </div>
+        <h1 id="vp-title">¿Tienes productos que vender? <span>Hagámoslos visibles juntos</span></h1>
+        <p class="vp-hero__lead">Mi tienda ya tiene electrónica, impresión 3D, detectores de metales y mucho más. Ahora busco vendedores de otras categorías para crecer juntos: tú pones el producto y yo te doy un sitio en mi web, que promociono en mis redes, y mi experiencia en marketing para que se vea.</p>
+        <div class="vp-actions">
+          <button class="button primary" data-open-contact-modal data-contact-service="vende-en-pacozom">Quiero colaborar</button>
+          <a class="button outline" href="#vp-como">Cómo funciona</a>
+        </div>
+        <ul class="vp-chips" aria-label="Ir a una sección">
+          <li><a href="#vp-ofrezco">🎁 Qué te ofrezco</a></li>
+          <li><a href="#vp-como">🧭 Cómo funciona</a></li>
+          <li><a href="#vp-busco">🔎 Qué busco</a></li>
+          <li><a href="#vp-condiciones">🤝 Condiciones</a></li>
+          <li><a href="#vp-trato">💬 Atención al cliente</a></li>
+          <li><a href="#vp-faq">❓ Preguntas</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="vp-mosaic" aria-hidden="true">
+          <div class="vp-mosaic__item"><i class="fa-solid fa-car"></i>Motor</div>
+          <div class="vp-mosaic__item"><i class="fa-solid fa-shirt"></i>Moda</div>
+          <div class="vp-mosaic__item"><i class="fa-solid fa-gamepad"></i>Videojuegos</div>
+          <div class="vp-mosaic__item"><i class="fa-solid fa-couch"></i>Hogar</div>
+          <div class="vp-mosaic__item vp-mosaic__item--you"><i class="fa-solid fa-store"></i>¿Tu tienda?</div>
+          <div class="vp-mosaic__item"><i class="fa-solid fa-dumbbell"></i>Deporte</div>
+          <div class="vp-mosaic__item"><i class="fa-solid fa-paw"></i>Mascotas</div>
+          <div class="vp-mosaic__item"><i class="fa-solid fa-seedling"></i>Jardín</div>
+          <div class="vp-mosaic__item"><i class="fa-solid fa-gem"></i>Joyería</div>
+        </div>
+        <p class="vp-mosaic-cap">Busco vendedores de estas categorías… y de otras que se te ocurran.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="container vp-main">
+
+  <!-- 1. QUÉ TE OFREZCO -->
+  <section id="vp-ofrezco" class="card vp-section" aria-labelledby="vp-ofrezco-title">
+    <h2 id="vp-ofrezco-title">🎁 Qué te ofrezco</h2>
+    <p>No necesitas saber de webs ni de marketing: de eso me encargo yo.</p>
+    <div class="vp-cards">
+      <article class="vp-card"><h3><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>Tu propia sección</h3><p>Tus productos con fotos, descripción y tu enlace, como mi página de <a href="detectores-metales.html">detectores de metales</a>.</p></article>
+      <article class="vp-card"><h3><i class="fa-solid fa-bullhorn" aria-hidden="true"></i>Más visitas a mi web</h3><p>Promociono mi web en mis redes sociales para que cada vez más gente la visite y vea tus productos.</p></article>
+      <article class="vp-card"><h3><i class="fa-solid fa-pen-nib" aria-hidden="true"></i>Textos que venden</h3><p>Llevo más de 3 años ayudando a emprendedores a vender más. Preparo descripciones claras que convencen.</p></article>
+      <article class="vp-card"><h3><i class="fa-solid fa-store" aria-hidden="true"></i>Sigues vendiendo en tu tienda</h3><p>El cliente compra donde tú ya vendes: tu web, Wallapop, Vinted, Amazon, Instagram… Tú gestionas cobros y envíos.</p></article>
+      <article class="vp-card"><h3><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>Sin complicaciones</h3><p>Me pasas fotos, textos y enlaces, y yo lo monto todo. No tienes que tocar nada técnico.</p></article>
+      <article class="vp-card"><h3><i class="fa-solid fa-handshake" aria-hidden="true"></i>Trato claro</h3><p>Todo acordado por escrito antes de empezar, para que los dos sepamos qué esperar.</p></article>
+    </div>
+  </section>
+
+  <!-- 2. CÓMO FUNCIONA -->
+  <section id="vp-como" class="card vp-section" aria-labelledby="vp-como-title">
+    <h2 id="vp-como-title">🧭 Cómo funciona</h2>
+    <p>De la primera conversación a tener tus productos en mi web, en cinco pasos:</p>
+    <ol class="vp-steps">
+      <li><strong>Me escribes</strong>Cuéntame qué vendes y dónde lo vendes ahora.</li>
+      <li><strong>Vemos si encaja</strong>Reviso tus productos y te digo cómo los presentaría.</li>
+      <li><strong>Lo acordamos</strong>Elegimos juntos la modalidad y la dejamos por escrito.</li>
+      <li><strong>Publico tu sección</strong>Con tus fotos, textos y enlaces, marcada como colaboración.</li>
+      <li><strong>Seguimiento</strong>Revisamos cómo va y ajustamos lo que haga falta.</li>
+    </ol>
+  </section>
+
+  <!-- 3. QUÉ BUSCO -->
+  <section id="vp-busco" class="card vp-section" aria-labelledby="vp-busco-title">
+    <h2 id="vp-busco-title">🔎 Categorías que busco</h2>
+    <p>Busco sobre todo vendedores de lo que todavía no tengo en mi tienda:</p>
+    <div class="vp-cats">
+      <div class="vp-cat"><i class="fa-solid fa-car" aria-hidden="true"></i>Motor<span>Coches, motos, recambios</span></div>
+      <div class="vp-cat"><i class="fa-solid fa-shirt" aria-hidden="true"></i>Moda<span>Ropa, calzado, complementos</span></div>
+      <div class="vp-cat"><i class="fa-solid fa-gamepad" aria-hidden="true"></i>Videojuegos<span>Consolas y juegos</span></div>
+      <div class="vp-cat"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>Accesorios de móvil<span>Carcasas, fundas, protectores, cargadores</span></div>
+      <div class="vp-cat"><i class="fa-solid fa-couch" aria-hidden="true"></i>Hogar<span>Muebles y decoración</span></div>
+      <div class="vp-cat"><i class="fa-solid fa-dumbbell" aria-hidden="true"></i>Deporte<span>Material y aire libre</span></div>
+      <div class="vp-cat"><i class="fa-solid fa-paw" aria-hidden="true"></i>Mascotas<span>Accesorios y cuidado</span></div>
+      <div class="vp-cat"><i class="fa-solid fa-seedling" aria-hidden="true"></i>Jardín<span>Jardín y bricolaje</span></div>
+      <div class="vp-cat"><i class="fa-solid fa-gem" aria-hidden="true"></i>Joyería<span>Joyas y relojes</span></div>
+      <div class="vp-cat"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i>Juguetes<span>Juguetes y juegos</span></div>
+      <div class="vp-cat"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>Cursos<span>De cualquier tema (los míos son de marketing)</span></div>
+      <div class="vp-cat"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>Alimentación<span>Productos locales y gourmet</span></div>
+      <div class="vp-cat vp-cat--other"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i>¿Otra?<span>Escríbeme igualmente</span></div>
+    </div>
+
+    <h3 style="margin:24px 0 4px;color:#fff;font-size:19px">🛒 Lo que ya tengo en mi tienda</h3>
+    <p style="margin:0;color:rgba(255,255,255,0.85)">Para que veas que es una tienda real y activa:</p>
+    <ul class="vp-have">
+      <li><a href="https://es.wallapop.com/user/franv-483168789" target="_blank" rel="noopener noreferrer">🔌 Electrónica y componentes</a></li>
+      <li><a href="detectores-metales.html">🧲 Detectores de metales</a></li>
+      <li><a href="impresion-3d.html">🖨️ Impresión 3D</a></li>
+      <li><a href="casas-prefabricadas.html">🏠 Casas prefabricadas</a></li>
+      <li><a href="https://www.vinted.es/member/3222495350" target="_blank" rel="noopener noreferrer">📚 Libros</a></li>
+      <li><a href="cuidado-piel.html">🧴 Cuidado de la piel</a></li>
+      <li><a href="nft/nft.html">🎨 Tienda NFT</a></li>
+    </ul>
+
+    <h3 style="margin:24px 0 4px;color:#fff;font-size:19px">✅ Lo que pido a cada colaborador</h3>
+    <ul class="vp-list">
+      <li>Productos legales y descritos tal como son, con fotos reales.</li>
+      <li>Buen trato al cliente: responder, cumplir plazos y respetar garantías y devoluciones. Te lo pongo fácil con mi <a href="#vp-trato">guía para atender a tus clientes</a>.</li>
+      <li>Ganas de crecer y de trabajar en equipo.</li>
+    </ul>
+  </section>
+
+  <!-- GUÍA DE ATENCIÓN AL CLIENTE (para colaboradores) -->
+  <section id="vp-trato" class="card vp-section" aria-labelledby="vp-trato-title">
+    <details class="vp-fold">
+      <summary><span class="vp-fold__text"><h2 id="vp-trato-title">💬 Guía para atender a tus clientes</h2><span class="vp-fold__sub">Cómo hablar a los compradores para que confíen, compren y vuelvan. Con mensajes listos para copiar.</span></span><span class="vp-fold__hint" aria-hidden="true"></span></summary>
+
+      <p>Si vendes a través de mi web, tus clientes también son un poco míos. Por eso pido a todos los colaboradores el mismo trato: cercano, educado y honesto.</p>
+
+      <h3 class="vp-sub">⭐ Las 6 reglas de oro</h3>
+      <div class="vp-cards">
+        <article class="vp-card"><h3><i class="fa-solid fa-bolt" aria-hidden="true"></i>Responde rápido</h3><p>Contesta el mismo día si puedes. Un cliente que espera demasiado se va a otra tienda.</p></article>
+        <article class="vp-card"><h3><i class="fa-solid fa-hand" aria-hidden="true"></i>Saluda y usa su nombre</h3><p>"¡Hola, Laura!" suena mucho mejor que un "sí" seco. Háblale de tú, con cercanía; si el cliente te trata de usted, respóndele igual.</p></article>
+        <article class="vp-card"><h3><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>Sé claro y honesto</h3><p>Di el estado real del producto, sus defectos si los tiene y el precio final con el envío. Sin letra pequeña.</p></article>
+        <article class="vp-card"><h3><i class="fa-solid fa-face-smile" aria-hidden="true"></i>Educación siempre</h3><p>También cuando regatean, se equivocan o se quejan. Responde con calma, aunque el otro no la tenga.</p></article>
+        <article class="vp-card"><h3><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>Sin presionar</h3><p>Nada de "es el último" o "solo hoy" si no es verdad. La confianza vende más que las prisas.</p></article>
+        <article class="vp-card"><h3><i class="fa-solid fa-heart" aria-hidden="true"></i>Cierra bien la venta</h3><p>Da las gracias, envía el seguimiento del paquete y ofrece tu ayuda después de la compra.</p></article>
+      </div>
+
+      <h3 class="vp-sub">📋 Mensajes listos para copiar</h3>
+      <p>Cambia lo que va entre corchetes [ ] por tus datos.</p>
+      <div class="vp-templates">
+        <article class="vp-tpl">
+          <h4>👋 Primer contacto</h4>
+          <p class="vp-tpl__text">¡Hola, [nombre]! Gracias por escribirme. Sí, el [producto] está disponible. ¿Quieres que te cuente algo más o te paso más fotos?</p>
+          <button type="button" class="vp-copy">Copiar</button>
+        </article>
+        <article class="vp-tpl">
+          <h4>💶 Precio y envío</h4>
+          <p class="vp-tpl__text">El precio es [X €] y el envío a tu zona cuesta [Y €]. Lo envío en [plazo] por [empresa de envío] y te paso el número de seguimiento para que lo tengas controlado.</p>
+          <button type="button" class="vp-copy">Copiar</button>
+        </article>
+        <article class="vp-tpl">
+          <h4>🤝 Cuando regatean</h4>
+          <p class="vp-tpl__text">Entiendo que busques el mejor precio, [nombre]. Lo más que puedo dejarlo es [X €], porque [motivo]. Si te encaja, te lo reservo.</p>
+          <button type="button" class="vp-copy">Copiar</button>
+        </article>
+        <article class="vp-tpl">
+          <h4>🛠️ Si hay un problema</h4>
+          <p class="vp-tpl__text">Siento mucho lo que ha pasado, [nombre]. Lo soluciono enseguida: ¿me mandas una foto para ver cómo ha llegado? Te propongo [cambio / devolución] y me encargo de todo.</p>
+          <button type="button" class="vp-copy">Copiar</button>
+        </article>
+        <article class="vp-tpl">
+          <h4>🙌 Despedida</h4>
+          <p class="vp-tpl__text">¡Gracias por tu compra, [nombre]! Cualquier duda, aquí me tienes. Si te ha gustado, me ayudaría mucho que dejaras tu valoración.</p>
+          <button type="button" class="vp-copy">Copiar</button>
+        </article>
+        <article class="vp-tpl">
+          <h4>⏳ Si tardas en responder</h4>
+          <p class="vp-tpl__text">¡Hola, [nombre]! Perdona la espera, he tenido un día complicado. Te respondo ahora mismo a lo que me preguntabas: [respuesta].</p>
+          <button type="button" class="vp-copy">Copiar</button>
+        </article>
+      </div>
+
+      <h3 class="vp-sub">🚫 Lo que nunca hay que hacer</h3>
+      <ul class="vp-list vp-list--no">
+        <li>Contestar con ironía, malas palabras o en MAYÚSCULAS (se lee como si gritaras).</li>
+        <li>Prometer plazos o características que no puedes cumplir.</li>
+        <li>Desaparecer después de cobrar o no responder a una queja.</li>
+        <li>Compartir los datos del cliente con otras personas.</li>
+        <li>Discutir en público, por ejemplo en las valoraciones: mejor hablarlo en privado.</li>
+      </ul>
+    </details>
+  </section>
+
+  <!-- 4. CONDICIONES -->
+  <section id="vp-condiciones" class="card vp-section" aria-labelledby="vp-cond-title" style="border:1px solid rgba(227,208,67,0.35)">
+    <details class="vp-fold">
+      <summary><span class="vp-fold__text"><h2 id="vp-cond-title">🤝 Condiciones a tu medida</h2><span class="vp-fold__sub">Dos formas de colaborar: comisión por venta o cuota fija. Siempre por escrito y sin sorpresas.</span></span><span class="vp-fold__hint" aria-hidden="true"></span></summary>
+    <p>Cada negocio es distinto, así que las condiciones las acordamos juntos. Hay dos formas de colaborar:</p>
+    <div class="vp-plans">
+      <article class="vp-plan">
+        <span class="vp-plan__tag">Pagas solo si vendes</span>
+        <h3>🏷️ Comisión por venta</h3>
+        <p>Te creo un <strong>código de descuento propio</strong> (por ejemplo, PACOZOM10). Cada venta que llegue con ese código cuenta como venta conseguida por mí, y me llevo el porcentaje que acordemos.</p>
+        <ul>
+          <li>Ideal si estás empezando.</li>
+          <li>Tu cliente se lleva además un descuento.</li>
+        </ul>
+      </article>
+      <article class="vp-plan">
+        <span class="vp-plan__tag">Precio cerrado</span>
+        <h3>📅 Cuota fija</h3>
+        <p>Una cantidad fija por tener tu sección en mi web durante el tiempo que acordemos, vendas lo que vendas.</p>
+        <ul>
+          <li>Ideal si vendes mucho o tienes márgenes ajustados.</li>
+          <li>Sin cuentas de ventas: sabes desde el principio lo que pagas.</li>
+        </ul>
+      </article>
+    </div>
+    <div class="vp-box">
+      <p><strong>Sin sorpresas:</strong> escribirme no te compromete a nada. Antes de empezar te explico las condiciones y las dejamos por escrito.</p>
+    </div>
+    </details>
+  </section>
+
+  <!-- 5. PREGUNTAS FRECUENTES -->
+  <section id="vp-faq" class="card vp-section vp-faq" aria-labelledby="vp-faq-title">
+    <details class="vp-fold">
+      <summary><span class="vp-fold__text"><h2 id="vp-faq-title">❓ Preguntas frecuentes</h2><span class="vp-fold__sub">Cuánto cuesta, quién cobra y envía, cómo se cuentan las ventas… Las 6 dudas más habituales.</span></span><span class="vp-fold__hint" aria-hidden="true"></span></summary>
+    <details>
+      <summary>¿Cuánto cuesta colaborar?</summary>
+      <p>Depende de tus productos y de la modalidad que elijas: comisión por venta o cuota fija. Escríbeme, me cuentas tu caso y te lo explico sin compromiso.</p>
+    </details>
+    <details>
+      <summary>¿Necesito tener una web propia?</summary>
+      <p>No. Vale cualquier sitio donde ya vendas: Wallapop, Vinted, Amazon, Etsy, Instagram, una tienda física… Lo importante es que el cliente pueda comprarte.</p>
+    </details>
+    <details>
+      <summary>¿Quién cobra y quién envía?</summary>
+      <p>Tú. El cliente te compra a ti directamente: tú cobras, envías y atiendes la garantía. Yo me encargo de dar visibilidad a tus productos.</p>
+    </details>
+    <details>
+      <summary>¿Cómo se sabe qué ventas llegan desde Pacozom?</summary>
+      <p>Con tu código de descuento propio: cada compra que lo use cuenta como venta llegada desde mi web. Si eliges la cuota fija, no hace falta contar ventas.</p>
+    </details>
+    <details>
+      <summary>¿Se indica que es una colaboración?</summary>
+      <p>Sí. Las secciones de colaboradores van marcadas como colaboración. Es lo correcto, lo exige la ley y da más confianza al cliente.</p>
+    </details>
+    <details>
+      <summary>¿Puedo dejar la colaboración cuando quiera?</summary>
+      <p>Sí, según lo que acordemos por escrito al empezar: el tiempo mínimo, si lo hay, y cómo avisar.</p>
+    </details>
+    </details>
+  </section>
+
+  <!-- 6. LLAMADA FINAL -->
+  <section class="card vp-section vp-final" aria-labelledby="vp-final-title">
+    <h2 id="vp-final-title">¿Hablamos?</h2>
+    <p>Cuéntame qué vendes y te digo cómo lo presentaría en mi web. Sin compromiso.</p>
+    <div class="vp-actions">
+      <button class="button primary" data-open-contact-modal data-contact-service="vende-en-pacozom">Quiero colaborar</button>
+      <a class="button outline" href="quienes-somos.html">Conóceme</a>
+    </div>
+  </section>
+</main>
+
+<!-- Footer (copiado de vuelos-dron.html para consistencia de redes) -->
+<footer class="footer">
+  <div class="container">
+    <div class="social-links footer-row" aria-label="Redes y página web de Pacozom">
+      <a class="social small-web web-left" href="paginahome.html" aria-label="Web Pacozom izquierda">
+        <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Pacozom" class="small-footer-logo" />
+      </a>
+      <div class="social-center">
+        <a class="social fb-center" href="https://www.facebook.com/profile.php?id=100093509592951" target="_blank" rel="noopener noreferrer" aria-label="Facebook Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 12C22 6.48 17.520 2 12 2S2 6.48 2 12c0 4.84 3.44 8.840 7.94 9.8v-6.93H7.9v-2.87h2.04V9.41c0-2.02 1.2-3.13 3.03-3.13.88 0 1.8.16 1.8.16v1.98h-1.01c-1 0-1.31.62-1.31 1.26v1.5h2.23l-.36 2.87h-1.87V21.8C18.56 20.84 22 16.84 22 12z" fill="#1877F2"/></svg>
+        </a>
+        <a class="social ig-center" href="https://www.instagram.com/pacozom/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919A118.66 118.66 0 0 1 12 2.163zm0 1.441c-3.143 0-3.505.012-4.73.068-2.790.128-3.975 1.31-4.103 4.103-.056 1.225-.068 1.586-.068 4.73s.012 3.505.068 4.73c.128 2.793 1.310 3.975 4.103 4.103 1.225.056 1.586.068 4.73.068 3.143 0 3.505-.012 4.73-.068 2.790-.128 3.975-1.310 4.103-4.103.056-1.225.068-1.586-.068-4.730s-.012-3.505-.068-4.73c-.128-2.793-1.310-3.975-4.103-4.103-1.225-.056-1.586-.068-4.73-.068zm0 2.882a4.51 4.51 0 1 0 0 9.02 4.51 4.51 0 0 0 0-9.02zm0 7.538a3.028 3.028 0 1 1 0-6.056 3.028 3.028 0 0 1 0 6.056zm4.908-7.167a1.08 1.08 0 1 0 0-2.16 1.08 1.08 0 0 0 0 2.16z" fill="#E1306C"/></svg>
+        </a>
+        <a class="social" href="https://www.youtube.com/channel/UCYglOKrAM95nyPqcSDPjG0Q" target="_blank" rel="noopener noreferrer" aria-label="YouTube Pacozom"><i class="fa-brands fa-youtube" style="font-size:24px;color:#FF0000"></i></a>
+        <a class="social" href="https://www.tiktok.com/@pacozom" target="_blank" rel="noopener noreferrer" aria-label="TikTok Pacozom"><i class="fa-brands fa-tiktok" style="font-size:24px;color:#000;background:#fff;padding:5px;border-radius:5px"></i></a>
+        <a class="social" href="https://es.pinterest.com/pacovalverdepealver/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest Pacozom"><i class="fa-brands fa-pinterest" style="font-size:24px;color:#E60023"></i></a>
+        <a class="social x-center" href="https://x.com/ValverdePaco" target="_blank" rel="noopener noreferrer" aria-label="X Pacozom"><img src="images/x.png" alt="X Pacozom" class="x-icon"/></a>
+        <a class="social li-center" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Pacozom"><i class="fa-brands fa-linkedin" style="font-size:24px;color:#0077b5"></i></a>
+        <a class="social tg-center" href="https://t.me/Pacozom" target="_blank" rel="noopener noreferrer" aria-label="Telegram Pacozom"><i class="fa-brands fa-telegram" style="font-size:24px;color:#26A5E4" aria-hidden="true"></i></a>
+      </div>
+      <a class="social small-web web-right" href="paginahome.html" aria-label="Web Pacozom derecha"><img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" class="small-footer-logo"/></a>
+    </div>
+    <p>© 2026 Pacozom — Vende en Pacozom. Autor: Paco Valverde</p>
+  </div>
+</footer>
+
+<!-- MODAL DE CONTACTO (js/contact-direct-modal.js lo rellena con las opciones de colaboración) -->
+<div id="contact-modal-backdrop" class="contact-modal-backdrop contact-modal-hidden" aria-hidden="true"></div>
+<div id="contact-modal-container" class="contact-modal-container contact-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+  <div class="contact-modal-box">
+    <button id="contact-modal-close" class="contact-modal-close" aria-label="Cerrar diálogo">×</button>
+
+    <div class="contact-modal-header">
+      <h2 id="contact-modal-title">🤝 Vende en Pacozom</h2>
+      <p>Cuéntame qué vendes y dónde lo vendes ahora. Te respondo sin compromiso.</p>
+    </div>
+
+    <div class="contact-form-section">
+      <div class="contact-service-field">
+        <label for="contact-service">¿Qué vendes? <span class="required">*</span></label>
+        <select id="contact-service" class="contact-service-select" aria-label="Selecciona qué vendes">
+          <option value="">-- Elige una opción --</option>
+          <option value="vp-motor">🚗 Motor: coches, motos, recambios</option>
+          <option value="vp-moda">👕 Moda y complementos</option>
+          <option value="vp-videojuegos">🎮 Videojuegos y consolas</option>
+          <option value="vp-movil">📱 Accesorios de móvil: carcasas, fundas…</option>
+          <option value="vp-hogar">🛋️ Hogar, muebles y decoración</option>
+          <option value="vp-deporte">🏋️ Deporte y aire libre</option>
+          <option value="vp-mascotas">🐾 Mascotas</option>
+          <option value="vp-jardin">🌱 Jardín y bricolaje</option>
+          <option value="vp-joyeria">💎 Joyería y relojes</option>
+          <option value="vp-juguetes">🧩 Juguetes</option>
+          <option value="vp-cursos">🎓 Cursos y formación</option>
+          <option value="vp-alimentacion">🧺 Alimentación</option>
+          <option value="otro">💡 Otra categoría (especificar en mensaje)</option>
+        </select>
+      </div>
+
+      <div class="contact-details-field">
+        <label for="contact-details">Cuéntame más (qué vendes, dónde lo vendes…) (opcional)</label>
+        <textarea id="contact-details" class="contact-details-textarea" placeholder="Ejemplo: Vendo ropa de segunda mano en Vinted y quiero más visibilidad..." maxlength="200" aria-label="Detalles adicionales"></textarea>
+        <span class="char-count"><span id="char-count">0</span>/200</span>
+      </div>
+    </div>
+
+    <div class="contact-options">
+      <button class="contact-option-btn" data-contact-method="whatsapp" aria-label="Contactar por WhatsApp">
+        <div class="contact-icon">💬</div>
+        <h3>💬 WhatsApp</h3>
+        <p>Chat rápido e inmediato</p>
+      </button>
+      <button class="contact-option-btn" data-contact-method="email" aria-label="Contactar por Email">
+        <div class="contact-icon">📧</div>
+        <h3>📧 Email</h3>
+        <p>Mensaje profesional con detalles</p>
+      </button>
+      <button class="contact-option-btn" data-contact-method="telegram" aria-label="Contactar por Telegram">
+        <div class="contact-icon">✈️</div>
+        <h3>✈️ Telegram</h3>
+        <p>Contacto privado y seguro</p>
+      </button>
+    </div>
+
+    <div id="contact-validation-msg" class="contact-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+    <div class="contact-modal-footer">
+      <p><strong>⏱️ Respuesta en 24h</strong></p>
+      <p>Estaré encantado de crecer contigo</p>
+    </div>
+  </div>
+</div>
+
+  <!-- ===== MODAL DE COLABORACIONES ===== -->
+  <div id="collab-modal-backdrop" class="collab-modal-backdrop collab-modal-hidden" aria-hidden="true"></div>
+  <div id="collab-modal-container" class="collab-modal-container collab-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="collab-modal-title">
+    <div class="collab-modal-box">
+      <!-- Botón cerrar -->
+      <button id="collab-modal-close" class="collab-modal-close" aria-label="Cerrar diálogo">×</button>
+
+      <!-- Header -->
+      <div class="collab-modal-header">
+        <h2 id="collab-modal-title">🤝 Colaboremos Juntos</h2>
+        <p>Cuéntame tu propuesta de colaboración y elige cómo quieres contactarme</p>
+      </div>
+
+      <!-- Formulario -->
+      <div class="collab-form-section">
+        <!-- Campo de tipo de colaboración -->
+        <div class="collab-type-field">
+          <label for="collab-type">Tipo de Colaboración <span class="required">*</span></label>
+          <select id="collab-type" class="collab-type-select" aria-label="Selecciona el tipo de colaboración">
+            <option value="">-- Elige una opción --</option>
+            <option value="podcast-entrevista">🎙️ Podcast/Entrevista</option>
+            <option value="affiliate-programa">💰 Programa Afiliado</option>
+            <option value="contenido-colaborativo">📝 Contenido Colaborativo</option>
+            <option value="alianza-estrategica">🏢 Alianza Estratégica</option>
+            <option value="evento-conferencia">🎤 Evento/Conferencia</option>
+            <option value="producto-conjunto">🛍️ Producto Conjunto</option>
+            <option value="otro-propuesta">✨ Otra Propuesta</option>
+          </select>
+        </div>
+
+        <!-- Campo de detalles -->
+        <div class="collab-details-field">
+          <label for="collab-details">Cuéntame más sobre tu propuesta (opcional)</label>
+          <textarea id="collab-details" class="collab-details-textarea" placeholder="Comparte los detalles de tu propuesta de colaboración..." maxlength="300" aria-label="Detalles de colaboración"></textarea>
+          <span class="char-count"><span id="collab-char-count">0</span>/300</span>
+        </div>
+      </div>
+
+      <!-- Opciones de contacto -->
+      <div class="collab-options two-col">
+        <!-- WhatsApp -->
+        <button class="collab-option-btn" data-collab-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="collab-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Mensaje rápido</p>
+        </button>
+
+        <!-- Email -->
+        <button class="collab-option-btn" data-collab-method="email" aria-label="Contactar por Email">
+          <div class="collab-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Propuesta formal</p>
+        </button>
+
+        <!-- Telegram -->
+        <button class="collab-option-btn" data-collab-method="telegram" aria-label="Contactar por Telegram">
+          <div class="collab-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Chat privado</p>
+        </button>
+      </div>
+
+      <!-- Mensaje de validación -->
+      <div id="collab-validation-msg" class="collab-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Footer con info -->
+      <div class="collab-modal-footer">
+        <p><strong>⚡ Me encanta colaborar</strong></p>
+        <p>Exploremos oportunidades juntos para crear algo genial</p>
+      </div>
+    </div>
+  </div>
+
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/consulta-modal.js"></script>
+<script src="js/contact-direct-modal.js"></script>
+<script src="js/collab-modal.js"></script>
+<script src="js/venta-productos-modal.js"></script>
+<script>
+  /* Guía de atención al cliente: botones "Copiar" y abrir el plegable al saltar a él desde un enlace */
+  (function () {
+    'use strict';
+    document.querySelectorAll('.vp-copy').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var text = btn.parentNode.querySelector('.vp-tpl__text').textContent.trim();
+        var done = function () {
+          btn.textContent = '✔ Copiado';
+          btn.classList.add('is-done');
+          setTimeout(function () { btn.textContent = 'Copiar'; btn.classList.remove('is-done'); }, 2000);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, function () { fallback(text); done(); });
+        } else { fallback(text); done(); }
+      });
+    });
+    function fallback(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+    function openFor(hash) {
+      if (!hash || hash.length < 2) return;
+      var el; try { el = document.querySelector(hash); } catch (e) { return; }
+      if (!el) return;
+      var fold = el.closest('details') || el.querySelector('details.vp-fold');
+      if (fold) fold.open = true;
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (a) openFor(a.getAttribute('href'));
+    });
+    window.addEventListener('hashchange', function () { openFor(location.hash); });
+    openFor(location.hash);
+  })();
+</script>
+</body>
+</html>

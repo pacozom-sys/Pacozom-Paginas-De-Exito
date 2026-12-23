@@ -1,0 +1,998 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zona Fitness: material para entrenar en casa — Healthy &amp; Happy</title>
+  <meta name="description" content="Zona Fitness de Healthy &amp; Happy Valverde: esterilla, bandas elásticas, mancuernas 2 en 1, anillas, rueda abdominal, hand grip, guantes y botella mezcladora para montar tu gym en casa. Precios desde 15 €, bajo pedido por WhatsApp.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/consulta-modal.css">
+  <link rel="stylesheet" href="css/contact-direct-modal.css">
+  <link rel="stylesheet" href="css/collab-modal.css">
+  <link rel="stylesheet" href="css/venta-productos-modal.css">
+  <link rel="stylesheet" href="css/select-styles.css">
+  <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- Estilos propios de esta página (prefijo cp-, misma base que cuidado-piel.html y las páginas de suplementos) -->
+  <style>
+    body{background:#172f3e;color:#fff;font-family:Arial, Helvetica, sans-serif;margin:0;padding:18px}
+    a{color:#e3d043}
+    :focus-visible{outline:3px solid #e3d043;outline-offset:3px}
+
+    /* Cabecera */
+    .cp-hero{padding:34px 0 10px;color:#fff}
+    .cp-hero__grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);gap:32px;align-items:center}
+    .cp-hero__brand{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+    .cp-hero__brand img{width:72px;height:72px;object-fit:contain;border-radius:10px}
+    .cp-badge{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(227,208,67,0.15);border:1px solid rgba(227,208,67,0.5);color:#e3d043;font-weight:700;font-size:14px}
+    .cp-badge--hh{background:rgba(255,107,107,0.14);border-color:rgba(255,107,107,0.55);color:#ff8a8a}
+    .cp-hero h1{margin:10px 0 12px;font-size:clamp(32px,4.4vw,52px);line-height:1.1;color:#fff}
+    .cp-hero h1 span{color:#e3d043}
+    .cp-hero__lead{margin:0 0 14px;font-size:clamp(17px,1.6vw,20px);line-height:1.6;color:rgba(255,255,255,0.9)}
+    .cp-hero__ship{margin:0 0 18px;font-size:15px;color:rgba(255,255,255,0.85)}
+    .cp-hero__ship strong{color:#e3d043}
+    .cp-pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+    .cp-pills li{padding:5px 12px;border-radius:999px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.14);font-size:14px;font-weight:700}
+    .cp-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+    .cp-actions .button{min-height:44px;white-space:normal;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+    .cp-chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 4px;padding:0;list-style:none}
+    .cp-chips a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;background:#0f2430;border:1px solid rgba(227,208,67,0.35);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+    .cp-chips a:hover{background:rgba(227,208,67,0.15)}
+    .cp-hero__photo{margin:0}
+    .cp-hero__photo img{display:block;width:100%;height:auto;border-radius:18px;background:#fff;border:1px solid rgba(227,208,67,0.35);box-shadow:0 20px 50px rgba(0,0,0,0.35);cursor:zoom-in}
+    .cp-hero__photo figcaption{margin-top:8px;font-size:14px;text-align:center;color:rgba(255,255,255,0.75)}
+
+    /* Secciones */
+    main.cp-main{padding:18px 36px 28px}
+    .cp-section{margin-top:18px;padding:22px;scroll-margin-top:90px}
+    .cp-section h2{margin:0 0 8px;color:#e3d043;font-size:clamp(24px,2.6vw,32px);line-height:1.2}
+    .cp-section > p,.cp-section li{color:#fff;font-size:16px;line-height:1.6}
+    .cp-sub{margin:22px 0 8px;color:#e3d043;font-size:19px}
+
+    /* Tarjetas de producto (una foto; al pulsarla se abre el visor) */
+    .cp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+    .cp-product{display:flex;flex-direction:column;border-radius:16px;background:#0f2430;border:1px solid rgba(227,208,67,0.28);overflow:hidden;scroll-margin-top:90px;transition:border-color .2s,box-shadow .2s}
+    .cp-product:hover{border-color:rgba(227,208,67,0.7);box-shadow:0 14px 34px rgba(0,0,0,0.35)}
+    .cp-product__media{position:relative;background:#fff;overflow:hidden}
+    .cp-product__media > img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;cursor:zoom-in;transition:transform .3s}
+    .cp-product:hover .cp-product__media > img{transform:scale(1.04)}
+    .cp-product__more-imgs{display:none}
+    .cp-product__price{position:absolute;left:8px;top:8px;margin:0;padding:5px 12px;border-radius:999px;background:#e3d043;color:#172f3e;font-size:15px;font-weight:900;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,0.25)}
+    .cp-product__order{position:absolute;left:8px;bottom:8px;margin:0;padding:4px 10px;border-radius:999px;background:rgba(15,36,48,0.9);color:#e3d043;font-size:12px;font-weight:800;pointer-events:none}
+    .cp-product__info{display:flex;flex-direction:column;flex:1;padding:14px}
+    .cp-product__tag{align-self:flex-start;padding:3px 10px;border-radius:999px;background:rgba(227,208,67,0.15);border:1px solid rgba(227,208,67,0.45);color:#e3d043;font-weight:800;font-size:12px}
+    .cp-product h3{margin:8px 0 2px;font-size:18px;line-height:1.25;color:#fff}
+    .cp-product__en{margin:0 0 8px;font-size:13px;color:rgba(255,255,255,0.6);font-style:italic}
+    .cp-product__info > p.cp-product__desc{margin:0 0 10px;font-size:14.5px;line-height:1.55;color:rgba(255,255,255,0.9)}
+    .cp-more{margin:auto 0 10px;border-radius:10px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08)}
+    .cp-more summary{min-height:44px;display:flex;align-items:center;padding:8px 12px;cursor:pointer;font-weight:800;color:#e3d043;font-size:14px;list-style:none}
+    .cp-more summary::-webkit-details-marker{display:none}
+    .cp-more summary::before{content:"＋";margin-right:8px;font-weight:900}
+    .cp-more[open] summary::before{content:"－"}
+    .cp-more > div{padding:0 12px 10px;font-size:14px;line-height:1.55}
+    .cp-more ul{margin:0 0 6px;padding-left:18px}
+    .cp-more li{font-size:14px !important;line-height:1.5 !important}
+    .cp-more p{margin:0 0 6px}
+    .cp-product .cp-actions{gap:8px}
+    .cp-product .cp-actions .button{flex:1 1 100%;font-size:13px;padding-left:10px;padding-right:10px}
+
+    /* Pasos de la rutina */
+    .cp-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0 0;padding:0;list-style:none;counter-reset:paso}
+    .cp-steps li{position:relative;padding:58px 14px 16px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.08);counter-increment:paso;font-size:15px !important}
+    .cp-steps li::before{content:counter(paso);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:#e3d043;color:#172f3e;font-weight:900;display:flex;align-items:center;justify-content:center}
+    .cp-steps strong{display:block;color:#e3d043;margin-bottom:2px}
+
+    /* Rutina: texto dentro del plegable */
+    .cp-fold > p{color:#fff;line-height:1.6;font-size:16px}
+
+    /* Ejercicios ilustrados (dibujos SVG propios: inicio → final) */
+    .fz-ex-intro{margin:0 0 6px;font-size:15px;color:rgba(255,255,255,0.85)}
+    .fz-key{padding:0 6px;border-radius:4px;background:rgba(227,208,67,0.2);color:#e3d043;font-weight:800}
+    .fz-key--band{background:rgba(255,107,107,0.18);color:#ff8a8a}
+    .fz-ex-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:12px 0 0;padding:0;list-style:none}
+    .fz-ex{display:flex;flex-direction:column;border-radius:14px;background:#0f2430;border:1px solid rgba(227,208,67,0.28);overflow:hidden}
+    .fz-ex--abs{border-color:rgba(255,107,107,0.4)}
+    .fz-ex__ill{margin:0;padding:12px 12px 6px;background:linear-gradient(180deg,#1d3a4c,#132a37);border-bottom:1px solid rgba(255,255,255,0.08)}
+    .fz-ex__ill svg{display:block;width:100%;height:auto;max-height:190px}
+    .fz-ex__ill .b{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+    .fz-ex__ill .h{fill:#fff}
+    .fz-ex__ill .band{stroke:#ff6b6b;stroke-width:4;stroke-linecap:round}
+    .fz-ex__ill .eq{fill:#e3d043}
+    .fz-ex__ill .wheel{fill:none;stroke:#e3d043;stroke-width:4}
+    .fz-ex__ill .g{stroke:rgba(255,255,255,0.25);stroke-width:2}
+    .fz-ex__ill .door{stroke:rgba(255,255,255,0.35);stroke-width:4}
+    .fz-ex__ill .sep{stroke:rgba(255,255,255,0.15);stroke-width:1.5;stroke-dasharray:4 4}
+    .fz-ex__ill .ar{fill:none;stroke:#e3d043;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .fz-ex__ill .t{fill:rgba(255,255,255,0.75);font:700 11px Arial, Helvetica, sans-serif}
+    .fz-ex__body{display:flex;flex-direction:column;padding:14px}
+    .fz-circuit__zone{align-self:flex-start;margin-bottom:6px;padding:2px 9px;border-radius:999px;background:rgba(227,208,67,0.15);color:#e3d043;font-size:12px;font-weight:800}
+    .fz-ex h4{margin:0 0 8px;color:#fff;font-size:17px;line-height:1.25}
+    .fz-ex__steps{margin:0 0 8px;padding-left:20px}
+    .fz-ex__steps li{font-size:14.5px !important;line-height:1.5 !important;margin-bottom:4px}
+    .fz-ex__steps li::marker{color:#e3d043;font-weight:800}
+    .fz-ex__tip{margin:6px 0 0;font-size:14px;line-height:1.5;color:rgba(255,255,255,0.88)}
+    @media(max-width:1100px){ .fz-ex-list{grid-template-columns:repeat(2,minmax(0,1fr))} }
+    @media(max-width:720px){ .fz-ex-list{grid-template-columns:1fr} }
+
+    /* Guías y kits */
+    .cp-guide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+    .cp-guide a{display:block;padding:14px 16px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.08);color:#fff;text-decoration:none;line-height:1.5}
+    .cp-guide a:hover{border-color:#e3d043}
+    .cp-guide strong{display:block;color:#e3d043;margin-bottom:2px}
+    .fz-kits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+    .fz-kit{display:flex;flex-direction:column;padding:16px;border-radius:14px;background:#0f2430;border:1px solid rgba(227,208,67,0.28)}
+    .fz-kit h3{margin:0 0 4px;color:#e3d043;font-size:18px}
+    .fz-kit p{margin:0 0 8px;font-size:14.5px;line-height:1.55;color:rgba(255,255,255,0.9)}
+    @media(min-width:961px){ .fz-kit > p{min-height:3.1em} }
+    .fz-kit__price{margin:0 0 10px;font-size:14px;color:rgba(255,255,255,0.8)}
+    .fz-kit__price span{display:inline-block;margin-right:4px;padding:3px 12px;border-radius:999px;background:#e3d043;color:#172f3e;font-weight:900;font-size:18px}
+    .fz-kit__price small{color:rgba(255,255,255,0.6);font-size:12.5px}
+    .fz-kit__thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 12px}
+    .fz-kit__thumbs a{display:block;border-radius:10px;overflow:hidden;background:#fff;border:1px solid rgba(227,208,67,0.3);transition:border-color .2s}
+    .fz-kit__thumbs a:hover{border-color:#e3d043}
+    .fz-kit__thumbs img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+    .fz-kit ul{margin:0 0 12px;padding:0;list-style:none}
+    .fz-kit li{position:relative;padding:3px 0 3px 24px;font-size:15px !important}
+    .fz-kit li::before{content:"✔";position:absolute;left:2px;color:#e3d043;font-weight:900}
+    .fz-kit li a{color:#fff;text-decoration-color:rgba(227,208,67,0.6);text-underline-offset:3px}
+    .fz-kit .button{margin-top:auto;min-height:44px;display:inline-flex;align-items:center;justify-content:center;text-align:center;white-space:normal}
+
+    /* Plegables */
+    .cp-fold > summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-radius:12px}
+    .cp-fold > summary::-webkit-details-marker{display:none}
+    .cp-fold > summary:focus-visible{outline:3px solid #e3d043;outline-offset:6px}
+    .cp-fold__text{flex:1 1 260px}
+    .cp-fold > summary h2{margin:0 0 4px}
+    .cp-fold__sub{display:block;color:rgba(255,255,255,0.8);font-size:15px}
+    .cp-fold__hint{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid #e3d043;background:#0f2430;color:#e3d043;font-weight:800;font-size:15px}
+    .cp-fold__hint::before{content:"＋ Ver"}
+    .cp-fold[open] > summary .cp-fold__hint::before{content:"－ Ocultar"}
+    .cp-fold > summary:hover .cp-fold__hint{background:rgba(227,208,67,0.15)}
+    .cp-fold[open] > summary{margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,0.1)}
+
+    /* Listas y avisos */
+    .cp-list{margin:8px 0 0;padding-left:0;list-style:none}
+    .cp-list li{position:relative;padding:4px 0 4px 26px}
+    .cp-list li::before{content:"✔";position:absolute;left:2px;color:#e3d043;font-weight:900}
+    .cp-faq details:not(.cp-fold){margin-top:10px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.08)}
+    .cp-faq details:not(.cp-fold) > summary{min-height:44px;padding:12px 16px;cursor:pointer;font-weight:700;color:#fff;list-style-position:inside}
+    .cp-faq details:not(.cp-fold)[open] > summary{color:#e3d043}
+    .cp-faq details:not(.cp-fold) > p{margin:0;padding:0 16px 14px;line-height:1.6}
+    .cp-note{margin-top:16px;padding:12px 16px;border-radius:12px;background:rgba(227,208,67,0.08);border-left:4px solid #e3d043;font-size:14px;line-height:1.6}
+    .cp-warn{margin-top:16px;padding:14px 16px;border-radius:12px;background:rgba(255,107,107,0.08);border:1px solid rgba(255,107,107,0.4)}
+    .cp-warn p{margin:0;line-height:1.6}
+    .cp-final{text-align:center}
+    .cp-final .cp-actions{justify-content:center;margin-top:14px}
+    .hh-link{color:#ff6b6b;font-weight:700;text-decoration-color:rgba(255,107,107,0.6);text-underline-offset:3px}
+    .hh-link:hover{color:#ff8a8a}
+
+    /* Visor ampliado (mismo patrón que vuelos-dron) */
+    .lightbox-modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px}
+    .lightbox-modal[aria-hidden="true"]{display:none}
+    .lightbox-modal__inner{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+    .lightbox-modal__image{max-width:90%;max-height:85%;object-fit:contain;cursor:zoom-in}
+    .lightbox-modal__close{position:absolute;top:20px;right:20px;background:none;border:none;font-size:32px;color:#fff;cursor:pointer;z-index:10000;min-width:44px;min-height:44px}
+    .lightbox-modal__nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.2);border:none;color:#fff;font-size:24px;cursor:pointer;padding:12px 16px;border-radius:4px;min-width:44px;min-height:44px}
+    .lightbox-modal__prev{left:16px}
+    .lightbox-modal__next{right:16px}
+    .lightbox-modal__counter{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,0.6);color:#fff;padding:8px 12px;border-radius:4px;font-size:14px}
+    .lightbox-modal__zoom{position:absolute;top:20px;left:20px;z-index:10000;min-height:44px;padding:8px 14px;border:1px solid #e3d043;border-radius:10px;background:rgba(23,47,62,0.9);color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+    .lightbox-modal.is-zoomed .lightbox-modal__inner{display:block;overflow:auto;-webkit-overflow-scrolling:touch}
+    .lightbox-modal.is-zoomed .lightbox-modal__image{max-width:none;max-height:none;width:auto;height:auto;margin:0 auto;display:block;cursor:zoom-out}
+    .lightbox-modal.is-zoomed .lightbox-modal__close,.lightbox-modal.is-zoomed .lightbox-modal__zoom,.lightbox-modal.is-zoomed .lightbox-modal__nav,.lightbox-modal.is-zoomed .lightbox-modal__counter{position:fixed}
+
+    @media(max-width:1100px){ .cp-steps{grid-template-columns:repeat(2,minmax(0,1fr))} }
+    @media(max-width:960px){ .cp-grid{grid-template-columns:repeat(2,minmax(0,1fr))} .cp-guide{grid-template-columns:1fr 1fr} .fz-kits{grid-template-columns:1fr} }
+    @media(max-width:860px){ .cp-hero__grid{grid-template-columns:1fr;gap:22px} .cp-hero__photo{max-width:440px;margin:0 auto} }
+    @media(max-width:720px){
+      body{padding:12px}
+      main.cp-main{padding:12px 0 20px}
+      .cp-section{padding:16px}
+      .cp-actions .button{width:100%}
+      .cp-steps,.cp-guide{grid-template-columns:1fr}
+      .lightbox-modal__nav{font-size:18px;padding:8px 12px}
+    }
+    @media(max-width:520px){ .cp-grid{grid-template-columns:1fr} }
+    @media (prefers-reduced-motion: reduce){ .cp-product,.cp-product__media > img{transition:none} .cp-product:hover .cp-product__media > img{transform:none} }
+  </style></head>
+<body>
+<!-- Header (copiado de suplemento-boost.html para mantener consistencia) -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <button class="menu-toggle-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <nav id="main-menu" class="main-menu" aria-hidden="true" role="navigation">
+      <button class="menu-close" aria-label="Cerrar menú">✕</button>
+      <ul class="menu-list">
+        <li><a href="paginahome.html">🏠 Home</a></li>
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🛒 Tienda Online<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu tienda online">
+            <li><a href="https://es.wallapop.com/user/francov-473397259">Primera Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Segunda Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franv-483168789">Electrónica y Componentes</a></li>
+            <li><a href="detectores-metales.html">🧲 Detectores de metales</a></li>
+            <li><a href="casas-prefabricadas.html">Casas Prefabricadas</a></li>
+            <li><a href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746">Terrenos</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">📚 Libros<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu libros">
+                <li><a href="https://www.vinted.es/member/3222495350" target="_blank" rel="noopener noreferrer">📖 Libros de segunda mano</a></li>
+                <li><a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02">📘 Mi libro - El Método Pacozom</a></li>
+              </ul>
+            </li>
+            <li><a href="nft/nft.html">Tienda NFT</a></li>
+            <li><a href="cuidado-piel.html">Cuidado de la piel</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">Salud & Bienestar<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu salud y bienestar">
+                <li><a href="suplemento-boost.html">Boost</a></li>
+                <li><a href="suplemento-fusion.html">Fusion</a></li>
+                <li><a href="suplemento-indigo.html">Indigo</a></li>
+              </ul>
+            </li>
+            <li><a href="zona-fitness.html" aria-current="page">Zona Fitness</a></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📚 Cursos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu cursos">
+            <li><a href="cursos/cursos.html">Curso Marketing digital</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Inversión Segura en Criptomonedas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Ventas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Branding, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Chat GPT, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Potcaster, próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Canva, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Venta online, woocommerce, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Creador de Páginas Web, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🎯 Servicios<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu servicios">
+            <li><a href="servicios2.html">Nuestros Servicios</a></li>
+            <li><a href="servicios2.html#presupuesto">Nuestros Presupuestos</a></li>
+            <li><a href="servicios-ayuda-vender.html">💰 Ayuda a Vender</a></li>
+                <li style="display: flex;"><a href="merchandising.html">🎁 Merchandising</a></li>
+                <li><a href="vuelos-dron.html">🚁 Vuelos con Dron</a></li>
+                <li><a href="impresion-3d.html">🖨️ Impresión 3D</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Marketing Digital, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">SEO, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Publicidad, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Gestión de Redes Sociales, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Email Marketing, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Branding, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📖 Blog<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu blog">
+            <li><a href="blog.html">Blog Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">ℹ️ Sobre Nosotros<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu sobre nosotros">
+            <li><a href="quienes-somos.html">¿Quiénes Somos?</a></li>
+            <li><a href="quienes-somos.html#qs-historia">Historia</a></li>
+            <li><a href="manual-corporativo.html">Manual Corporativo</a></li>
+            <li><button class="menu-collab-premium" data-open-collab-modal aria-label="Colaboraciones y sinergias con Paco" role="menuitem">🤝 Colaboraciones &amp; Sinergias</button></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
+            <li><a href="donaciones.html">💛 Donaciones</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808" target="_blank" rel="noopener noreferrer">🛍️ Donación Comprando Afiliación</a></li>
+            <li><a href="gracias.html">🙏 Gracias a mis clientes</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📞 Contáctanos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu contáctanos">
+            <li><button class="menu-contact-premium" data-open-contact-modal aria-label="Contacto directo con Paco" role="menuitem">🚀 Contacto Directo</button></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhPK91KPSCJB4-ZLhxTHnD9JTOB9YDy7W8Dfpz0TqrMXrUQ/viewform">📬 Newsletter</a></li>
+            <li><a class="menu-soon" aria-disabled="true">📋 Formulario, Próximamente</a></li>
+            <li><a href="https://t.me/+73RwEETHmWkyNzI0">💬 Grupo Telegram</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="menu-overlay" aria-hidden="true"></div>
+  </div>
+</header>
+
+<!--
+  PÁGINA ZONA FITNESS — marca Healthy & Happy Valverde
+  - Sustituye a https://healthyandhappyvalverde.wordpress.com/home/ ("Gym en Casa") en el menú de Pacozom.
+  - Fotos alojadas en healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/ (las mismas de la página antigua).
+  - Los 9 anuncios de Wallapop de la página antigua ya no existen (dan error 404, comprobado el 6-12-2026),
+    así que no se enlazan. Precios dados por el autor el 6-12-2026; todo es bajo pedido por WhatsApp.
+  - Precio de los packs = suma de los 3 artículos (sin descuento). [REVISAR] si quieres hacer descuento por pack.
+  - [REVISAR] Que sigas teniendo estos 9 productos (o que puedas conseguirlos) y si son nuevos o de segunda mano.
+  - [REVISAR] Peso de las mancuernas 2 en 1 y tallas de los guantes (no aparecen en las fotos).
+  - Corregido de la página antigua: el botón de la rueda abdominal preguntaba por "Foam Rollers" (rodillo de espuma),
+    que es otro producto distinto.
+  - Datos técnicos sacados solo de lo que se ve en las fotos (medidas de la botella, libras de las bandas, 2 m de las anillas...).
+-->
+<section class="cp-hero" aria-labelledby="cp-title">
+  <div class="container">
+    <div class="cp-hero__grid">
+      <div>
+        <div class="cp-hero__brand">
+          <img src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-125623.png?w=200" alt="Healthy &amp; Happy Valverde" width="72" height="72" style="background:#fff;object-fit:cover">
+          <span class="cp-badge cp-badge--hh">❤️ Healthy &amp; Happy · Zona Fitness</span>
+        </div>
+        <h1 id="cp-title">Gym en casa: <span>entrena sin salir de casa</span></h1>
+        <p class="cp-hero__lead">¿Quién dijo que necesitas un gimnasio lleno de máquinas para ponerte en forma? Con unas bandas, unas mancuernas y una esterilla puedes trabajar fuerza, movilidad y abdomen en el salón de tu casa.</p>
+        <ul class="cp-pills" aria-label="Características">
+          <li>🏠 Para entrenar en casa</li>
+          <li>💪 Fuerza</li>
+          <li>🧘 Yoga y estiramientos</li>
+          <li>🎒 Ocupa poco espacio</li>
+          <li>🔰 Para empezar desde cero</li>
+        </ul>
+        <p class="cp-hero__ship">📦 <strong>Bajo pedido, desde 15 €:</strong> escríbeme por WhatsApp con lo que quieras y lo pido para ti.</p>
+        <div class="cp-actions">
+          <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20he%20visto%20la%20Zona%20Fitness%20de%20tu%20web%20y%20me%20interesa%20pedir%20material." target="_blank" rel="noopener noreferrer">Pide por WhatsApp</a>
+          <a class="button outline" href="#fz-material">Ver el material</a>
+        </div>
+        <ul class="cp-chips" aria-label="Ir a una sección">
+          <li><a href="#fz-material">🏋️ Material</a></li>
+          <li><a href="#fz-kits">🎒 Packs para empezar</a></li>
+          <li><a href="#fz-rutina">📅 Tu primera rutina</a></li>
+          <li><a href="#fz-nutricion">🥤 Nutrición</a></li>
+          <li><a href="#fz-faq">❓ Preguntas</a></li>
+        </ul>
+      </div>
+      <figure class="cp-hero__photo">
+        <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-todo" tabindex="0" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_42a7c9a0-1.jpg?w=700" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_42a7c9a0-1.jpg" width="700" height="722" fetchpriority="high" decoding="async" alt="Hombre entrenando con bandas elásticas junto al set de 11 piezas con tubos de colores, asas y tobilleras">
+        <figcaption>📷 Pulsa para ver todo el material (9 fotos).</figcaption>
+        <div class="cp-product__more-imgs">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-todo" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_83fa7222-1.jpg?w=200" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_83fa7222-1.jpg" loading="lazy" alt="Esterilla de yoga enrollable azul y mujer estirando sobre una esterilla">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-todo" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_06183574-1.jpg?w=200" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_06183574-1.jpg" loading="lazy" alt="Hand grip ajustable para fortalecer la mano">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-todo" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_b837e350-1.jpg?w=200" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_b837e350-1.jpg" loading="lazy" alt="Rueda abdominal ancha con agarres">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-todo" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_39f76815-1.jpg?w=200" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_39f76815-1.jpg" loading="lazy" alt="Anillas de gimnasia con correas de 2 metros">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-todo" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_41bdc751-1.jpg?w=200" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_41bdc751-1.jpg" loading="lazy" alt="Cinco minibandas elásticas de colores de distinta resistencia">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-todo" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/captura-de-pantalla-2024-11-30-171730.png?w=200" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/captura-de-pantalla-2024-11-30-171730.png" loading="lazy" alt="Mancuernas 2 en 1 que se unen para formar una barra">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-todo" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-16.55.12_7602ec0a.jpg?w=200" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-16.55.12_7602ec0a.jpg" loading="lazy" alt="Guantes de entrenamiento de medio dedo en varios colores">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-todo" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.12_ee1c0051.jpg?w=200" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.12_ee1c0051.jpg" loading="lazy" alt="Botella mezcladora negra de 21,5 cm de alto">
+        </div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<main class="container cp-main">
+
+  <!-- 1. MATERIAL -->
+  <section id="fz-material" class="card cp-section" aria-labelledby="fz-mat-title">
+    <h2 id="fz-mat-title">🏋️ El material</h2>
+    <p>Nueve básicos para montar tu gym en casa. Pulsa la foto para verla en grande y abre "Ideas para usarlo" para ver ejercicios con cada uno.</p>
+    <div class="cp-grid">
+
+      <article id="fz-esterilla" class="cp-product" aria-labelledby="fz-esterilla-title">
+        <div class="cp-product__media">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-esterilla" tabindex="0" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_83fa7222-1.jpg?w=500" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_83fa7222-1.jpg" width="500" height="498" loading="lazy" decoding="async" alt="Esterilla de yoga enrollable azul y mujer estirando sobre una esterilla">
+          <p class="cp-product__price">25 €</p>
+          <p class="cp-product__order">📦 Bajo pedido</p>
+        </div>
+        <div class="cp-product__info">
+          <span class="cp-product__tag">🧘 Yoga y estiramientos</span>
+          <h3 id="fz-esterilla-title">Esterilla de yoga</h3>
+          <p class="cp-product__en">Yoga mat</p>
+          <p class="cp-product__desc">Esterilla ligera que se enrolla y se guarda en cualquier rincón. La base de todo: para yoga, estiramientos, abdominales y cualquier ejercicio en el suelo.</p>
+          <details class="cp-more">
+            <summary>Ideas para usarla</summary>
+            <div><ul><li>Estiramientos al terminar de entrenar.</li><li>Yoga o pilates en casa.</li><li>Abdominales, planchas y puente de glúteo sin hacerte daño en la espalda.</li></ul></div>
+          </details>
+          <div class="cp-actions">
+            <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesa%20la%20esterilla%20de%20yoga%20%2825%20%E2%82%AC%29%20de%20la%20Zona%20Fitness.%20%C2%BFQu%C3%A9%20colores%20hay%3F%20%C2%BFMe%20la%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="fz-bandas-mini" class="cp-product" aria-labelledby="fz-bandas-mini-title">
+        <div class="cp-product__media">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-bandas-mini" tabindex="0" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_41bdc751-1.jpg?w=500" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_41bdc751-1.jpg" width="500" height="503" loading="lazy" decoding="async" alt="Cinco minibandas elásticas de colores, de extrasuave a extrafuerte, y mujer haciendo ejercicio de pierna con una">
+          <p class="cp-product__price">22 €</p>
+          <p class="cp-product__order">📦 Bajo pedido</p>
+        </div>
+        <div class="cp-product__info">
+          <span class="cp-product__tag">🍑 Piernas y glúteos</span>
+          <h3 id="fz-bandas-mini-title">Minibandas elásticas (5 niveles)</h3>
+          <p class="cp-product__en">Resistance loop bands</p>
+          <p class="cp-product__desc">Cinco bandas cerradas de colores, cada una con una resistencia: de la verde (extrasuave) a la negra (extrafuerte). Empiezas con la suave y vas subiendo.</p>
+          <details class="cp-more">
+            <summary>Ideas para usarlas</summary>
+            <div><ul><li>Sentadillas con la banda encima de las rodillas.</li><li>Patada lateral de pierna tumbado en la esterilla.</li><li>Paseo lateral (pasos de lado) para glúteos.</li></ul></div>
+          </details>
+          <div class="cp-actions">
+            <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesan%20las%20minibandas%20el%C3%A1sticas%20de%205%20niveles%20%2822%20%E2%82%AC%29%20de%20la%20Zona%20Fitness.%20%C2%BFMe%20las%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="fz-bandas-set" class="cp-product" aria-labelledby="fz-bandas-set-title">
+        <div class="cp-product__media">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-bandas-set" tabindex="0" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_42a7c9a0-1.jpg?w=500" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_42a7c9a0-1.jpg" width="500" height="516" loading="lazy" decoding="async" alt="Set de 11 piezas: cinco tubos elásticos de 10 a 30 libras, asas, tobilleras y anclaje para puerta">
+          <p class="cp-product__price">29 €</p>
+          <p class="cp-product__order">📦 Bajo pedido</p>
+        </div>
+        <div class="cp-product__info">
+          <span class="cp-product__tag">💪 Fuerza · Todo el cuerpo</span>
+          <h3 id="fz-bandas-set-title">Set de bandas con tubos (11 piezas)</h3>
+          <p class="cp-product__en">Resistance band set</p>
+          <p class="cp-product__desc">Cinco tubos elásticos de 10 a 30 libras (de 4,5 a 13,5 kg, más o menos), con asas, tobilleras y anclaje para puerta. Puedes juntar varios tubos para que pese más. Es como tener un gimnasio en una bolsa.</p>
+          <details class="cp-more">
+            <summary>Ideas para usarlo</summary>
+            <div><ul><li>Remo con el anclaje en la puerta, para la espalda.</li><li>Press de pecho y curl de bíceps con las asas.</li><li>Patada de glúteo con las tobilleras.</li></ul></div>
+          </details>
+          <div class="cp-actions">
+            <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesa%20el%20set%20de%20bandas%20con%20tubos%20de%2011%20piezas%20%2829%20%E2%82%AC%29%20de%20la%20Zona%20Fitness.%20%C2%BFMe%20lo%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="fz-mancuernas" class="cp-product" aria-labelledby="fz-mancuernas-title">
+        <div class="cp-product__media">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-mancuernas" tabindex="0" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/captura-de-pantalla-2024-11-30-171730.png?w=500" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/captura-de-pantalla-2024-11-30-171730.png" width="500" height="493" loading="lazy" decoding="async" alt="Mancuernas 2 en 1 con discos negros: dos mancuernas que se unen para formar una barra">
+          <p class="cp-product__price">49 €</p>
+          <p class="cp-product__order">📦 Bajo pedido</p>
+        </div>
+        <div class="cp-product__info">
+          <span class="cp-product__tag">💪 Fuerza</span>
+          <h3 id="fz-mancuernas-title">Mancuernas 2 en 1</h3>
+          <p class="cp-product__en">Adjustable dumbbells &amp; barbell</p>
+          <p class="cp-product__desc">Dos mancuernas de discos que se unen con un tubo para formar una barra. Quitas o pones discos según el peso que necesites. Dos aparatos en uno.</p>
+          <details class="cp-more">
+            <summary>Ideas para usarlas</summary>
+            <div><ul><li>Como mancuernas: curl de bíceps, press de hombros y remo.</li><li>Como barra: sentadilla y peso muerto.</li><li>Empieza con pocos discos y sube poco a poco.</li></ul></div>
+          </details>
+          <div class="cp-actions">
+            <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesan%20las%20mancuernas%202%20en%201%20%2849%20%E2%82%AC%29%20de%20la%20Zona%20Fitness.%20%C2%BFQu%C3%A9%20peso%20tienen%3F%20%C2%BFMe%20las%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="fz-anillas" class="cp-product" aria-labelledby="fz-anillas-title">
+        <div class="cp-product__media">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-anillas" tabindex="0" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_39f76815-1.jpg?w=500" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_39f76815-1.jpg" width="500" height="531" loading="lazy" decoding="async" alt="Dos anillas de gimnasia triangulares con correas de 2 metros y dos cintas amarillas para el agarre">
+          <p class="cp-product__price">26 €</p>
+          <p class="cp-product__order">📦 Bajo pedido</p>
+        </div>
+        <div class="cp-product__info">
+          <span class="cp-product__tag">🤸 Entrenamiento en suspensión</span>
+          <h3 id="fz-anillas-title">Anillas de gimnasia con correas</h3>
+          <p class="cp-product__en">Suspension training straps (2 m)</p>
+          <p class="cp-product__desc">Anillas con correas regulables de 2 metros y dos cintas para mejorar el agarre. Las cuelgas de una barra o de un soporte firme y entrenas con tu propio peso.</p>
+          <details class="cp-more">
+            <summary>Ideas para usarlas</summary>
+            <div><ul><li>Remo inclinado: cuanto más tumbado, más difícil.</li><li>Flexiones con las manos en las anillas.</li><li>Cuélgalas solo de un sitio que aguante tu peso de sobra.</li></ul></div>
+          </details>
+          <div class="cp-actions">
+            <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesan%20las%20anillas%20de%20gimnasia%20con%20correas%20%2826%20%E2%82%AC%29%20de%20la%20Zona%20Fitness.%20%C2%BFMe%20las%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="fz-rueda" class="cp-product" aria-labelledby="fz-rueda-title">
+        <div class="cp-product__media">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-rueda" tabindex="0" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_b837e350-1.jpg?w=500" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_b837e350-1.jpg" width="500" height="503" loading="lazy" decoding="async" alt="Rueda abdominal ancha con dos agarres">
+          <p class="cp-product__price">19 €</p>
+          <p class="cp-product__order">📦 Bajo pedido</p>
+        </div>
+        <div class="cp-product__info">
+          <span class="cp-product__tag">🔥 Abdomen</span>
+          <h3 id="fz-rueda-title">Rueda abdominal</h3>
+          <p class="cp-product__en">Ab wheel</p>
+          <p class="cp-product__desc">Rueda ancha con dos agarres para trabajar el abdomen y la zona media. Al ser ancha, es más estable que las ruedas finas.</p>
+          <details class="cp-more">
+            <summary>Ideas para usarla</summary>
+            <div><ul><li>Empieza de rodillas, sobre la esterilla.</li><li>Haz recorridos cortos al principio y alárgalos poco a poco.</li><li>Si notas molestias en la zona lumbar, para.</li></ul></div>
+          </details>
+          <div class="cp-actions">
+            <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesa%20la%20rueda%20abdominal%20%2819%20%E2%82%AC%29%20de%20la%20Zona%20Fitness.%20%C2%BFMe%20la%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="fz-grip" class="cp-product" aria-labelledby="fz-grip-title">
+        <div class="cp-product__media">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-grip" tabindex="0" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_06183574-1.jpg?w=500" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_06183574-1.jpg" width="500" height="500" loading="lazy" decoding="async" alt="Hand grip negro con muelle, rueda para regular la resistencia y contador de repeticiones en el mango">
+          <p class="cp-product__price">22 €</p>
+          <p class="cp-product__order">📦 Bajo pedido</p>
+        </div>
+        <div class="cp-product__info">
+          <span class="cp-product__tag">✊ Mano y antebrazo</span>
+          <h3 id="fz-grip-title">Hand grip ajustable</h3>
+          <p class="cp-product__en">Adjustable grip hand trainer</p>
+          <p class="cp-product__desc">Fortalecedor de mano y antebrazo. Giras la rueda para ponerlo más duro o más suave, y lleva un <strong>contador</strong> en el mango que va sumando las veces que lo aprietas. Cabe en un bolsillo: puedes usarlo viendo la tele.</p>
+          <details class="cp-more">
+            <summary>Ideas para usarlo</summary>
+            <div><ul><li>Series de apretar y soltar despacio con cada mano. Mira el contador y apunta cuántas haces.</li><li>Reto: intenta superar tu número de la semana anterior.</li><li>Muy útil si escalas, juegas al pádel o haces dominadas.</li><li>Empieza con la resistencia baja.</li></ul></div>
+          </details>
+          <div class="cp-actions">
+            <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesa%20el%20hand%20grip%20ajustable%20con%20contador%20%2822%20%E2%82%AC%29%20de%20la%20Zona%20Fitness.%20%C2%BFMe%20lo%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="fz-guantes" class="cp-product" aria-labelledby="fz-guantes-title">
+        <div class="cp-product__media">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-guantes" tabindex="0" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-16.55.12_7602ec0a.jpg?w=500" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-16.55.12_7602ec0a.jpg" width="500" height="456" loading="lazy" decoding="async" alt="Guantes de entrenamiento de medio dedo, rojos y grises, y la gama de colores disponibles">
+          <p class="cp-product__price">18 €</p>
+          <p class="cp-product__order">📦 Bajo pedido</p>
+        </div>
+        <div class="cp-product__info">
+          <span class="cp-product__tag">🧤 Accesorios</span>
+          <h3 id="fz-guantes-title">Guantes de entrenamiento</h3>
+          <p class="cp-product__en">Fitness gloves</p>
+          <p class="cp-product__desc">Guantes de medio dedo con la palma acolchada, en varios colores. Protegen las manos al coger mancuernas, barras o anillas.</p>
+          <details class="cp-more">
+            <summary>Ideas para usarlos</summary>
+            <div><ul><li>Con las mancuernas y las anillas, para agarrar mejor.</li><li>También para ir en bici o patinete.</li><li>Pregúntame por tallas y colores.</li></ul></div>
+          </details>
+          <div class="cp-actions">
+            <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesan%20los%20guantes%20de%20entrenamiento%20%2818%20%E2%82%AC%29%20de%20la%20Zona%20Fitness.%20%C2%BFQu%C3%A9%20tallas%20y%20colores%20hay%3F%20%C2%BFMe%20los%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="fz-shaker" class="cp-product" aria-labelledby="fz-shaker-title">
+        <div class="cp-product__media">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fz-shaker" tabindex="0" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.12_ee1c0051.jpg?w=500" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.12_ee1c0051.jpg" width="500" height="542" loading="lazy" decoding="async" alt="Botella mezcladora negra de 9,5 cm de ancho y 21,5 cm de alto">
+          <p class="cp-product__price">15 €</p>
+          <p class="cp-product__order">📦 Bajo pedido</p>
+        </div>
+        <div class="cp-product__info">
+          <span class="cp-product__tag">🥤 Accesorios</span>
+          <h3 id="fz-shaker-title">Botella mezcladora (shaker)</h3>
+          <p class="cp-product__en">Shaker bottle</p>
+          <p class="cp-product__desc">Botella con muelle mezclador y tapa con cierre. Mide 9,5 cm de ancho y 21,5 cm de alto. Para tus batidos sin grumos y para llevar agua al entrenar.</p>
+          <details class="cp-more">
+            <summary>Ideas para usarla</summary>
+            <div><ul><li>Prepara tu batido de proteína en segundos.</li><li>Perfecta para el batido <a href="suplemento-fusion.html">Fusion</a>.</li><li>Lávala con agua tibia después de cada uso.</li></ul></div>
+          </details>
+          <div class="cp-actions">
+            <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesa%20la%20botella%20mezcladora%20%2815%20%E2%82%AC%29%20de%20la%20Zona%20Fitness.%20%C2%BFMe%20la%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 2. PACKS PARA EMPEZAR -->
+  <section id="fz-kits" class="card cp-section" aria-labelledby="fz-kits-title">
+    <h2 id="fz-kits-title">🎒 ¿No sabes por dónde empezar? Tres packs</h2>
+    <p>Combinaciones que tienen sentido juntas, con todo lo que necesitas para empezar. Pídelo entero en un solo mensaje.</p>
+    <div class="fz-kits">
+      <div class="fz-kit">
+        <h3>🔰 Pack Empiezo</h3>
+        <div class="fz-kit__price"><span>66 €</span> los 3 artículos <small>(25 + 22 + 19 €)</small></div>
+        <p>Para moverte en casa desde el primer día, ocupando muy poco.</p>
+        <div class="fz-kit__thumbs"><a href="#fz-esterilla"><img src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_83fa7222-1.jpg?w=200" width="96" height="96" loading="lazy" decoding="async" alt="Esterilla de yoga"></a><a href="#fz-bandas-mini"><img src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_41bdc751-1.jpg?w=200" width="96" height="96" loading="lazy" decoding="async" alt="Minibandas elásticas"></a><a href="#fz-rueda"><img src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_b837e350-1.jpg?w=200" width="96" height="96" loading="lazy" decoding="async" alt="Rueda abdominal"></a></div>
+        <ul>
+          <li><a href="#fz-esterilla">Esterilla de yoga</a></li>
+          <li><a href="#fz-bandas-mini">Minibandas elásticas</a></li>
+          <li><a href="#fz-rueda">Rueda abdominal</a></li>
+        </ul>
+        <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesa%20el%20Pack%20Empiezo%20de%20la%20Zona%20Fitness%20%28esterilla%2C%20minibandas%20y%20rueda%20abdominal%2C%2066%20%E2%82%AC%29.%20%C2%BFMe%20lo%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer">Pedir este pack</a>
+      </div>
+      <div class="fz-kit">
+        <h3>💪 Pack Fuerza</h3>
+        <div class="fz-kit__price"><span>89 €</span> los 3 artículos <small>(49 + 18 + 22 €)</small></div>
+        <p>Para ganar fuerza con peso de verdad.</p>
+        <div class="fz-kit__thumbs"><a href="#fz-mancuernas"><img src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/captura-de-pantalla-2024-11-30-171730.png?w=200" width="96" height="96" loading="lazy" decoding="async" alt="Mancuernas 2 en 1"></a><a href="#fz-guantes"><img src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-16.55.12_7602ec0a.jpg?w=200" width="96" height="96" loading="lazy" decoding="async" alt="Guantes de entrenamiento"></a><a href="#fz-grip"><img src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_06183574-1.jpg?w=200" width="96" height="96" loading="lazy" decoding="async" alt="Hand grip ajustable"></a></div>
+        <ul>
+          <li><a href="#fz-mancuernas">Mancuernas 2 en 1</a></li>
+          <li><a href="#fz-guantes">Guantes de entrenamiento</a></li>
+          <li><a href="#fz-grip">Hand grip ajustable</a></li>
+        </ul>
+        <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesa%20el%20Pack%20Fuerza%20de%20la%20Zona%20Fitness%20%28mancuernas%202%20en%201%2C%20guantes%20y%20hand%20grip%2C%2089%20%E2%82%AC%29.%20%C2%BFMe%20lo%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer">Pedir este pack</a>
+      </div>
+      <div class="fz-kit">
+        <h3>🏠 Pack Gym en casa</h3>
+        <div class="fz-kit__price"><span>70 €</span> los 3 artículos <small>(29 + 26 + 15 €)</small></div>
+        <p>Todo el cuerpo con tu propio peso y bandas. Cabe en una mochila.</p>
+        <div class="fz-kit__thumbs"><a href="#fz-bandas-set"><img src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_42a7c9a0-1.jpg?w=200" width="96" height="96" loading="lazy" decoding="async" alt="Set de bandas con tubos"></a><a href="#fz-anillas"><img src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.11_39f76815-1.jpg?w=200" width="96" height="96" loading="lazy" decoding="async" alt="Anillas con correas"></a><a href="#fz-shaker"><img src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/11/imagen-de-whatsapp-2024-11-30-a-las-15.55.12_ee1c0051.jpg?w=200" width="96" height="96" loading="lazy" decoding="async" alt="Botella mezcladora"></a></div>
+        <ul>
+          <li><a href="#fz-bandas-set">Set de bandas con tubos</a></li>
+          <li><a href="#fz-anillas">Anillas con correas</a></li>
+          <li><a href="#fz-shaker">Botella mezcladora</a></li>
+        </ul>
+        <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesa%20el%20Pack%20Gym%20en%20casa%20de%20la%20Zona%20Fitness%20%28set%20de%20bandas%2C%20anillas%20y%20botella%20mezcladora%2C%2070%20%E2%82%AC%29.%20%C2%BFMe%20lo%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer">Pedir este pack</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. PRIMERA RUTINA -->
+  <section id="fz-rutina" class="card cp-section" aria-labelledby="fz-rut-title">
+   <details class="cp-fold">
+    <summary><span class="cp-fold__text"><h2 id="fz-rut-title">📅 Tu primera rutina en casa: circuito de cuerpo entero</h2><span class="cp-fold__sub">Unos 35 minutos: calentamiento, circuito de 5 ejercicios, abdomen y estiramientos. Con dibujos y pasos para que sepas hacer cada ejercicio.</span></span><span class="cp-fold__hint" aria-hidden="true"></span></summary>
+    <p>Un ejemplo sencillo para empezar 2 o 3 días a la semana, dejando un día de descanso entre medias. Lo importante es la constancia, no machacarte el primer día.</p>
+    <ol class="cp-steps">
+      <li><strong>Calienta · 10 min</strong>Mueve cuello, hombros, cadera, rodillas y tobillos. Luego, marcha en el sitio, sentadillas suaves sin peso y zancadas cortas para subir pulsaciones poco a poco.</li>
+      <li><strong>Circuito · 15 min</strong>Los 5 ejercicios de abajo seguidos: 40 segundos cada uno y 20 de descanso. Al terminar, descansa 1 minuto y repite. 3 vueltas.</li>
+      <li><strong>Abdomen · 5 min</strong>Rueda abdominal de rodillas, con recorrido corto: 3 series de 8.</li>
+      <li><strong>Estira · 5 min</strong>En la esterilla: piernas, espalda, pecho y hombros, unos 20 o 30 segundos cada uno, sin rebotes.</li>
+    </ol>
+
+    <h3 class="cp-sub">🔁 Cómo se hace cada ejercicio</h3>
+    <p class="fz-ex-intro">Cada dibujo muestra la posición de <strong>inicio</strong> y la <strong>final</strong>. En <span class="fz-key fz-key--band">rojo</span>, la banda; en <span class="fz-key">amarillo</span>, las mancuernas y la rueda.</p>
+    <ol class="fz-ex-list">
+
+      <li class="fz-ex">
+        <figure class="fz-ex__ill">
+          <svg viewBox="0 0 220 130" role="img" aria-label="Dibujo: de pie con la banda encima de las rodillas y, al final, en sentadilla con la cadera atrás y los brazos al frente">
+            <line class="g" x1="8" y1="112" x2="212" y2="112"/>
+            <circle class="h" cx="60" cy="20" r="8"/><polyline class="b" points="58,29 56,66"/><polyline class="b" points="57,37 58,62"/><polyline class="b" points="56,66 57,89 56,111 66,111"/><line class="band" x1="51" y1="82" x2="62" y2="82"/>
+            <path class="ar" d="M92 62 H122 M115 55 L123 62 L115 69"/>
+            <circle class="h" cx="166" cy="38" r="8"/><polyline class="b" points="148,80 161,48"/><polyline class="b" points="160,53 192,58"/><polyline class="b" points="148,80 174,84 170,111 181,111"/><line class="band" x1="167" y1="77" x2="169" y2="90"/>
+            <text class="t" x="58" y="126" text-anchor="middle">Inicio</text><text class="t" x="166" y="126" text-anchor="middle">Final</text>
+          </svg>
+        </figure>
+        <div class="fz-ex__body">
+          <span class="fz-circuit__zone">1 · Piernas</span>
+          <h4>Sentadilla con minibanda</h4>
+          <ol class="fz-ex__steps">
+            <li>Ponte la banda justo encima de las rodillas y separa los pies al ancho de las caderas.</li>
+            <li>Baja echando el culo hacia atrás, como si fueras a sentarte en una silla, con el pecho alto y los brazos al frente.</li>
+            <li>Empuja las rodillas un poco hacia fuera contra la banda y sube apretando los glúteos.</li>
+          </ol>
+          <p class="fz-ex__tip">❌ <strong>Evita</strong> que las rodillas se junten hacia dentro o levantar los talones.</p>
+          <p class="fz-ex__tip">🔰 <strong>Más fácil:</strong> baja solo hasta media altura, o siéntate y levántate de una silla.</p>
+        </div>
+      </li>
+
+      <li class="fz-ex">
+        <figure class="fz-ex__ill">
+          <svg viewBox="0 0 220 130" role="img" aria-label="Dibujo: de pie frente a una puerta con la banda enganchada; al inicio los brazos estirados y al final los codos hacia atrás">
+            <line class="g" x1="8" y1="112" x2="212" y2="112"/>
+            <line class="door" x1="100" y1="18" x2="100" y2="112"/><circle class="eq" cx="100" cy="58" r="3.5"/>
+            <circle class="h" cx="32" cy="22" r="8"/><polyline class="b" points="30,31 30,70"/><polyline class="b" points="30,70 22,111"/><polyline class="b" points="30,70 38,111"/><polyline class="b" points="31,40 62,52"/><line class="band" x1="62" y1="52" x2="100" y2="58"/>
+            <line class="door" x1="210" y1="18" x2="210" y2="112"/><circle class="eq" cx="210" cy="58" r="3.5"/>
+            <circle class="h" cx="148" cy="22" r="8"/><polyline class="b" points="146,31 146,70"/><polyline class="b" points="146,70 138,111"/><polyline class="b" points="146,70 154,111"/><polyline class="b" points="147,40 133,54 152,55"/><line class="band" x1="152" y1="55" x2="210" y2="58"/>
+            <line class="sep" x1="114" y1="20" x2="114" y2="106"/>
+            <text class="t" x="55" y="126" text-anchor="middle">Inicio</text><text class="t" x="170" y="126" text-anchor="middle">Final</text>
+          </svg>
+        </figure>
+        <div class="fz-ex__body">
+          <span class="fz-circuit__zone">2 · Espalda</span>
+          <h4>Remo con bandas</h4>
+          <ol class="fz-ex__steps">
+            <li>Engancha el anclaje en una puerta cerrada, a la altura del pecho, y coge las asas con los brazos estirados.</li>
+            <li>Da un paso atrás hasta que la banda quede tensa, con las rodillas un poco flexionadas.</li>
+            <li>Tira de las asas hacia la cintura llevando los codos atrás y juntando las escápulas. Vuelve despacio.</li>
+          </ol>
+          <p class="fz-ex__tip">❌ <strong>Evita</strong> encoger los hombros hacia las orejas o tirar a tirones.</p>
+          <p class="fz-ex__tip">⚠️ <strong>Seguridad con la puerta:</strong> que se abra hacia el otro lado, para que no se abra al tirar. Ciérrala con llave o avisa en casa de que estás entrenando, para que <strong>nadie la abra</strong> mientras tiras.</p>
+          <p class="fz-ex__tip">🪢 <strong>¿Sin puerta?</strong> Átala a algo firme que no se mueva: un poste, una columna, una espaldera o una barandilla bien anclada. Nunca a radiadores, tuberías ni muebles que puedan volcar.</p>
+          <p class="fz-ex__tip">🧘 <strong>¿Sin sitio donde atarla?</strong> Siéntate en la esterilla con las piernas estiradas, pasa la banda por la planta de los pies y tira igual hacia la cintura.</p>
+          <p class="fz-ex__tip">🤸 <strong>Con anillas:</strong> agárralas, inclínate hacia atrás con el cuerpo recto y tira hasta llevar el pecho a las manos. Cuanto más de pie, más fácil.</p>
+        </div>
+      </li>
+
+      <li class="fz-ex">
+        <figure class="fz-ex__ill">
+          <svg viewBox="0 0 220 130" role="img" aria-label="Dibujo de frente: con la banda encima de las rodillas, se pasa de los pies juntos a dar un paso largo hacia un lado">
+            <line class="g" x1="8" y1="112" x2="212" y2="112"/>
+            <circle class="h" cx="55" cy="20" r="8"/><polyline class="b" points="55,29 55,66"/><polyline class="b" points="55,37 43,50 47,64"/><polyline class="b" points="55,37 67,50 63,64"/><polyline class="b" points="55,66 48,88 47,111 41,111"/><polyline class="b" points="55,66 62,88 63,111 69,111"/><line class="band" x1="49" y1="84" x2="61" y2="84"/>
+            <path class="ar" d="M92 62 H122 M115 55 L123 62 L115 69"/>
+            <circle class="h" cx="165" cy="24" r="8"/><polyline class="b" points="165,33 165,70"/><polyline class="b" points="165,41 153,54 157,68"/><polyline class="b" points="165,41 177,54 173,68"/><polyline class="b" points="165,70 150,90 146,111 140,111"/><polyline class="b" points="165,70 180,90 184,111 190,111"/><line class="band" x1="152" y1="86" x2="178" y2="86"/>
+            <text class="t" x="55" y="126" text-anchor="middle">Inicio</text><text class="t" x="165" y="126" text-anchor="middle">Paso de lado</text>
+          </svg>
+        </figure>
+        <div class="fz-ex__body">
+          <span class="fz-circuit__zone">3 · Glúteos</span>
+          <h4>Paseo lateral con minibanda</h4>
+          <ol class="fz-ex__steps">
+            <li>Banda encima de las rodillas (o en los tobillos, si ya tienes nivel) y pies al ancho de las caderas.</li>
+            <li>Flexiona un poco las rodillas, como en media sentadilla, con la espalda recta y las manos en la cintura.</li>
+            <li>Da pasos cortos de lado: 10 hacia un lado y 10 de vuelta, sin que la banda pierda tensión.</li>
+          </ol>
+          <p class="fz-ex__tip">❌ <strong>Evita</strong> arrastrar los pies o balancear el cuerpo.</p>
+          <p class="fz-ex__tip">🔰 <strong>Más fácil:</strong> usa la banda más suave, la verde.</p>
+        </div>
+      </li>
+
+      <li class="fz-ex">
+        <figure class="fz-ex__ill">
+          <svg viewBox="0 0 220 130" role="img" aria-label="Dibujo de frente: mancuernas a la altura de los hombros y, al final, con los brazos estirados por encima de la cabeza">
+            <line class="g" x1="8" y1="112" x2="212" y2="112"/>
+            <circle class="h" cx="55" cy="32" r="8"/><polyline class="b" points="55,41 55,78"/><polyline class="b" points="55,78 47,111"/><polyline class="b" points="55,78 63,111"/><polyline class="b" points="55,47 38,60 38,40"/><polyline class="b" points="55,47 72,60 72,40"/><rect class="eq" x="30" y="35" width="16" height="7" rx="2"/><rect class="eq" x="64" y="35" width="16" height="7" rx="2"/>
+            <path class="ar" d="M92 62 H122 M115 55 L123 62 L115 69"/>
+            <circle class="h" cx="165" cy="32" r="8"/><polyline class="b" points="165,41 165,78"/><polyline class="b" points="165,78 157,111"/><polyline class="b" points="165,78 173,111"/><polyline class="b" points="165,47 152,28 150,10"/><polyline class="b" points="165,47 178,28 180,10"/><rect class="eq" x="142" y="5" width="16" height="7" rx="2"/><rect class="eq" x="172" y="5" width="16" height="7" rx="2"/>
+            <text class="t" x="55" y="126" text-anchor="middle">Inicio</text><text class="t" x="165" y="126" text-anchor="middle">Final</text>
+          </svg>
+        </figure>
+        <div class="fz-ex__body">
+          <span class="fz-circuit__zone">4 · Hombros y brazos</span>
+          <h4>Press de hombros con mancuernas</h4>
+          <ol class="fz-ex__steps">
+            <li>De pie con los pies al ancho de las caderas, o sentado en una silla con la espalda apoyada.</li>
+            <li>Sube las mancuernas a la altura de los hombros, con los codos por debajo de las manos.</li>
+            <li>Empuja hacia arriba hasta casi estirar los brazos y baja despacio hasta los hombros.</li>
+          </ol>
+          <p class="fz-ex__tip">❌ <strong>Evita</strong> arquear la zona lumbar: aprieta el abdomen.</p>
+          <p class="fz-ex__tip">🔰 <strong>Más fácil:</strong> quita discos a las mancuernas, o hazlo con el set de bandas pisando el tubo.</p>
+        </div>
+      </li>
+
+      <li class="fz-ex">
+        <figure class="fz-ex__ill">
+          <svg viewBox="0 0 240 130" role="img" aria-label="Dibujo de lado: flexión con las rodillas apoyadas; al inicio los brazos estirados y al final el pecho cerca del suelo">
+            <line class="g" x1="6" y1="112" x2="234" y2="112"/>
+            <polyline class="b" points="14,98 30,110 90,78"/><circle class="h" cx="99" cy="72" r="8"/><polyline class="b" points="90,80 90,111"/>
+            <path class="ar" d="M108 62 H128 M121 55 L129 62 L121 69"/>
+            <polyline class="b" points="138,98 154,110 210,99"/><circle class="h" cx="220" cy="95" r="8"/><polyline class="b" points="208,99 194,94 208,111"/>
+            <text class="t" x="55" y="126" text-anchor="middle">Inicio</text><text class="t" x="182" y="126" text-anchor="middle">Final</text>
+          </svg>
+        </figure>
+        <div class="fz-ex__body">
+          <span class="fz-circuit__zone">5 · Pecho y brazos</span>
+          <h4>Flexiones con rodillas apoyadas</h4>
+          <ol class="fz-ex__steps">
+            <li>Manos en el suelo, un poco más abiertas que los hombros, y rodillas sobre la esterilla.</li>
+            <li>Pon el cuerpo recto de las rodillas a la cabeza, con el abdomen apretado.</li>
+            <li>Baja el pecho hacia el suelo con los codos un poco hacia atrás, y empuja para subir.</li>
+          </ol>
+          <p class="fz-ex__tip">❌ <strong>Evita</strong> que la cadera se hunda o se quede levantada.</p>
+          <p class="fz-ex__tip">🔰 <strong>Más fácil:</strong> con las manos en una pared o en la mesa. <strong>Más difícil:</strong> con las piernas estiradas o con las manos en las anillas.</p>
+        </div>
+      </li>
+
+      <li class="fz-ex fz-ex--abs">
+        <figure class="fz-ex__ill">
+          <svg viewBox="0 0 240 130" role="img" aria-label="Dibujo de lado: de rodillas con la rueda debajo de los hombros y, al final, rodando hacia delante con el cuerpo estirado">
+            <line class="g" x1="6" y1="112" x2="234" y2="112"/>
+            <polyline class="b" points="12,104 30,110 36,80 64,60"/><circle class="h" cx="72" cy="53" r="8"/><polyline class="b" points="64,62 70,98"/><circle class="wheel" cx="70" cy="103" r="8"/>
+            <path class="ar" d="M98 62 H122 M115 55 L123 62 L115 69"/>
+            <polyline class="b" points="132,104 150,110 172,96 204,86"/><circle class="h" cx="213" cy="81" r="8"/><polyline class="b" points="204,88 224,98"/><circle class="wheel" cx="226" cy="103" r="8"/>
+            <text class="t" x="50" y="126" text-anchor="middle">Inicio</text><text class="t" x="180" y="126" text-anchor="middle">Final</text>
+          </svg>
+        </figure>
+        <div class="fz-ex__body">
+          <span class="fz-circuit__zone">Paso 3 · Abdomen</span>
+          <h4>Rueda abdominal de rodillas</h4>
+          <ol class="fz-ex__steps">
+            <li>De rodillas en la esterilla, coge la rueda con las dos manos, debajo de los hombros.</li>
+            <li>Aprieta el abdomen y rueda hacia delante despacio, solo hasta donde puedas sin que se hunda la espalda.</li>
+            <li>Vuelve tirando con el abdomen, no con los brazos.</li>
+          </ol>
+          <p class="fz-ex__tip">❌ <strong>Evita</strong> arquear la zona lumbar. Si notas molestias ahí, para.</p>
+          <p class="fz-ex__tip">🔰 <strong>Más fácil:</strong> recorridos muy cortos, o rueda hacia una pared que te sirva de tope.</p>
+        </div>
+      </li>
+
+    </ol>
+    <p class="cp-note">💡 <strong>¿Te sobra o te falta?</strong> Si estás empezando, haz 2 vueltas. Si se te queda corto, sube a 4 vueltas o usa una banda más dura. Cuando puedas, haz el circuito con temporizador en el móvil.</p>
+    <div class="cp-warn" role="note">
+      <p><strong>⚠️ Escucha a tu cuerpo:</strong> empieza con poco peso y bandas suaves, y para si algo te duele. Si tienes alguna lesión, una enfermedad o hace tiempo que no haces ejercicio, consulta antes con tu médico.</p>
+    </div>
+    <p class="cp-note">💡 ¿Quieres que te acompañe con tus hábitos de ejercicio y alimentación? En <a class="hh-link" href="https://xxhealthyandhappyxx-cpu.github.io/-Healthy-And-happy-valverde/intro.html" target="_blank" rel="noopener noreferrer">Healthy &amp; Happy Valverde</a> te ayudo.</p>
+   </details>
+  </section>
+
+  <!-- 4. NUTRICIÓN (enlaza a las páginas de suplementos) -->
+  <section id="fz-nutricion" class="card cp-section" aria-labelledby="fz-nut-title">
+    <h2 id="fz-nut-title">🥤 Acompaña tu entrenamiento</h2>
+    <p>Entrenar es la mitad; la otra mitad es comer bien y descansar. Estos productos de B:HIP también te los puedo conseguir:</p>
+    <div class="cp-guide">
+      <a href="suplemento-fusion.html"><strong>🥤 Fusion · 55 €</strong>Batido nutritivo con proteína, en sobres. Sabores chocolate, vainilla y fresa.</a>
+      <a href="suplemento-indigo.html"><strong>⚡ Indigo · 65 €</strong>Bebida energética natural y sin azúcar añadido: vitaminas B y cafeína de guaraná y té verde.</a>
+      <a href="suplemento-boost.html"><strong>💊 Boost · 48 €</strong>Comprimidos con vitaminas B6 y B12, cromo y extractos vegetales. Sin azúcares añadidos.</a>
+    </div>
+  </section>
+
+  <!-- 6. PREGUNTAS FRECUENTES -->
+  <section id="fz-faq" class="card cp-section cp-faq" aria-labelledby="fz-faq-title">
+    <details class="cp-fold">
+      <summary><span class="cp-fold__text"><h2 id="fz-faq-title">❓ Preguntas frecuentes</h2><span class="cp-fold__sub">Cómo comprarlo, qué banda elegir, si necesitas experiencia y si te ayudo con la rutina.</span></span><span class="cp-fold__hint" aria-hidden="true"></span></summary>
+      <details><summary>¿Cómo lo compro?</summary><p>Pulsa el botón de WhatsApp del producto o del pack que te interese: el mensaje ya va escrito. Puedes pedir varios productos a la vez. Te confirmo el pedido y cómo te lo hago llegar.</p></details>
+      <details><summary>¿Qué significa "bajo pedido"?</summary><p>Que no lo tengo en stock en casa: cuando me escribes, lo pido para ti. Antes de confirmar el pedido te digo cuánto tardará en llegarte, para que no haya sorpresas.</p></details>
+      <details><summary>¿Qué bandas elijo: las minibandas o el set con tubos?</summary><p>Las <a href="#fz-bandas-mini">minibandas</a> son para piernas y glúteos, y para calentar. El <a href="#fz-bandas-set">set con tubos</a> sirve para todo el cuerpo: con las asas y el anclaje de puerta puedes hacer casi los mismos ejercicios que en un gimnasio. Si dudas, empieza por las minibandas.</p></details>
+      <details><summary>¿Necesito experiencia para usarlo?</summary><p>No. Todo este material sirve para empezar desde cero: las bandas y las mancuernas se adaptan a tu nivel. Empieza suave y ve subiendo poco a poco.</p></details>
+      <details><summary>¿Cuánto espacio necesito?</summary><p>Con el hueco de una esterilla te basta. Todo se guarda en un cajón o debajo de la cama.</p></details>
+      <details><summary>¿Me ayudas con una rutina?</summary><p>Sí. Tienes un ejemplo en <a href="#fz-rutina">tu primera rutina</a>, y si quieres algo más personal, escríbeme o visita <a class="hh-link" href="https://xxhealthyandhappyxx-cpu.github.io/-Healthy-And-happy-valverde/intro.html" target="_blank" rel="noopener noreferrer">Healthy &amp; Happy Valverde</a>.</p></details>
+    </details>
+  </section>
+
+  <!-- 7. LLAMADA FINAL -->
+  <section class="card cp-section cp-final" aria-labelledby="fz-final-title">
+    <h2 id="fz-final-title">¿Montamos tu gym en casa?</h2>
+    <p>Cuéntame qué quieres entrenar y te digo qué material te encaja. Sin compromiso.</p>
+    <div class="cp-actions">
+      <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20quiero%20montar%20un%20gym%20en%20casa.%20%C2%BFMe%20ayudas%20a%20elegir%20el%20material%3F" target="_blank" rel="noopener noreferrer">Escríbeme por WhatsApp</a>
+      <a class="button outline" href="#fz-material">Ver el material</a>
+    </div>
+  </section>
+</main>
+
+<!-- Footer (copiado de suplemento-boost.html para consistencia de redes) -->
+<footer class="footer">
+  <div class="container">
+    <div class="social-links footer-row" aria-label="Redes y página web de Pacozom">
+      <a class="social small-web web-left" href="paginahome.html" aria-label="Web Pacozom izquierda">
+        <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Pacozom" class="small-footer-logo" />
+      </a>
+      <div class="social-center">
+        <a class="social fb-center" href="https://www.facebook.com/profile.php?id=100093509592951" target="_blank" rel="noopener noreferrer" aria-label="Facebook Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 12C22 6.48 17.52 2 12 2S2 6.48 2 12c0 4.84 3.44 8.84 7.94 9.8v-6.93H7.9v-2.87h2.04V9.41c0-2.02 1.2-3.13 3.03-3.13.88 0 1.8.16 1.8.16v1.98h-1.01c-1 0-1.31.62-1.31 1.26v1.5h2.23l-.36 2.87h-1.87V21.8C18.56 20.84 22 16.84 22 12z" fill="#1877F2"/></svg>
+        </a>
+        <a class="social ig-center" href="https://www.instagram.com/pacozom/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919A118.66 118.66 0 0 1 12 2.163zm0 1.441c-3.143 0-3.505.012-4.73.068-2.79.128-3.975 1.31-4.103 4.103-.056 1.225-.068 1.586-.068 4.73s.012 3.505.068 4.73c.128 2.793 1.31 3.975 4.103 4.103 1.225.056 1.586.068 4.73.068 3.143 0 3.505-.012 4.73-.068 2.79-.128 3.975-1.31 4.103-4.103.056-1.225.068-1.586.068-4.73s-.012-3.505-.068-4.73c-.128-2.793-1.31-3.975-4.103-4.103-1.225-.056-1.586-.068-4.73-.068zm0 2.882a4.51 4.51 0 1 0 0 9.02 4.51 4.51 0 0 0 0-9.02zm0 7.538a3.028 3.028 0 1 1 0-6.056 3.028 3.028 0 0 1 0 6.056zm4.908-7.167a1.08 1.08 0 1 0 0-2.16 1.08 1.08 0 0 0 0 2.16z" fill="#E1306C"/></svg>
+        </a>
+        <a class="social" href="https://www.youtube.com/channel/UCYglOKrAM95nyPqcSDPjG0Q" target="_blank" rel="noopener noreferrer" aria-label="YouTube Pacozom"><i class="fa-brands fa-youtube" style="font-size:24px;color:#FF0000"></i></a>
+        <a class="social" href="https://www.tiktok.com/@pacozom" target="_blank" rel="noopener noreferrer" aria-label="TikTok Pacozom"><i class="fa-brands fa-tiktok" style="font-size:24px;color:#000;background:#fff;padding:5px;border-radius:5px"></i></a>
+        <a class="social" href="https://es.pinterest.com/pacovalverdepealver/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest Pacozom"><i class="fa-brands fa-pinterest" style="font-size:24px;color:#E60023"></i></a>
+        <a class="social x-center" href="https://x.com/ValverdePaco" target="_blank" rel="noopener noreferrer" aria-label="X Pacozom"><img src="images/x.png" alt="X Pacozom" class="x-icon"/></a>
+        <a class="social li-center" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Pacozom"><i class="fa-brands fa-linkedin" style="font-size:24px;color:#0077b5"></i></a>
+        <a class="social tg-center" href="https://t.me/Pacozom" target="_blank" rel="noopener noreferrer" aria-label="Telegram Pacozom"><i class="fa-brands fa-telegram" style="font-size:24px;color:#26A5E4" aria-hidden="true"></i></a>
+      </div>
+      <a class="social small-web web-right" href="paginahome.html" aria-label="Web Pacozom derecha"><img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" class="small-footer-logo"/></a>
+    </div>
+    <p>© 2026 Pacozom · Healthy &amp; Happy Valverde — Zona Fitness. Autor: Paco Valverde</p>
+  </div>
+</footer>
+
+<!-- MODAL DE CONTACTO (genérico de Pacozom; js/contact-direct-modal.js) -->
+<div id="contact-modal-backdrop" class="contact-modal-backdrop contact-modal-hidden" aria-hidden="true"></div>
+<div id="contact-modal-container" class="contact-modal-container contact-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+  <div class="contact-modal-box">
+    <button id="contact-modal-close" class="contact-modal-close" aria-label="Cerrar diálogo">×</button>
+    <div class="contact-modal-header">
+      <h2 id="contact-modal-title">¿Cómo puedo ayudarte?</h2>
+      <p>Cuéntame primero en qué puedo ayudarte, luego elige tu método de contacto preferido</p>
+    </div>
+    <div class="contact-form-section">
+      <div class="contact-service-field">
+        <label for="contact-service">¿En qué puedo ayudarte? <span class="required">*</span></label>
+        <select id="contact-service" class="contact-service-select" aria-label="Selecciona el tipo de servicio">
+          <option value="">-- Elige una opción --</option>
+          <option value="tienda-online">🛒 Tienda Online</option>
+          <option value="marketing-digital">📱 Marketing Digital</option>
+          <option value="mentoria">🎓 Mentoría y Consultoría</option>
+          <option value="cursos">📚 Cursos y Formación</option>
+          <option value="branding">🎨 Branding y Diseño</option>
+          <option value="seo">🔍 SEO y Posicionamiento</option>
+          <option value="redes-sociales">📲 Redes Sociales</option>
+          <option value="otro">💡 Otro (especificar en mensaje)</option>
+        </select>
+      </div>
+      <div class="contact-details-field">
+        <label for="contact-details">Cuéntame más (opcional)</label>
+        <textarea id="contact-details" class="contact-details-textarea" placeholder="Ejemplo: Quiero conseguir más clientes en Instagram..." maxlength="200" aria-label="Detalles adicionales"></textarea>
+        <span class="char-count"><span id="char-count">0</span>/200</span>
+      </div>
+    </div>
+    <div class="contact-options">
+      <button class="contact-option-btn" data-contact-method="whatsapp" aria-label="Contactar por WhatsApp">
+        <div class="contact-icon">💬</div>
+        <h3>💬 WhatsApp</h3>
+        <p>Chat rápido e inmediato</p>
+      </button>
+      <button class="contact-option-btn" data-contact-method="email" aria-label="Contactar por Email">
+        <div class="contact-icon">📧</div>
+        <h3>📧 Email</h3>
+        <p>Mensaje profesional con detalles</p>
+      </button>
+      <button class="contact-option-btn" data-contact-method="telegram" aria-label="Contactar por Telegram">
+        <div class="contact-icon">✈️</div>
+        <h3>✈️ Telegram</h3>
+        <p>Contacto privado y seguro</p>
+      </button>
+    </div>
+    <div id="contact-validation-msg" class="contact-validation-msg" aria-live="polite" aria-atomic="true"></div>
+    <div class="contact-modal-footer">
+      <p><strong>⏱️ Respuesta en 24h</strong></p>
+      <p>Estaré encantado de ayudarte</p>
+    </div>
+  </div>
+</div>
+
+<!-- VISOR AMPLIADO DE FOTOS (mismo script que vuelos-dron e impresion-3d) -->
+<div id="vuelos-dron-lightbox-modal" class="lightbox-modal" aria-hidden="true">
+  <div class="lightbox-modal__inner" role="dialog" aria-label="Visor de fotos del material de fitness">
+    <button id="vuelos-dron-lightbox-close" class="lightbox-modal__close" aria-label="Cerrar galería">✕</button>
+    <button id="vuelos-dron-lightbox-zoom" class="lightbox-modal__zoom" type="button" aria-pressed="false">➕ Acercar</button>
+    <button id="vuelos-dron-lightbox-prev" class="lightbox-modal__nav lightbox-modal__prev" aria-label="Imagen anterior">❮</button>
+    <img id="vuelos-dron-lightbox-image" src="" alt="" class="lightbox-modal__image">
+    <button id="vuelos-dron-lightbox-next" class="lightbox-modal__nav lightbox-modal__next" aria-label="Siguiente imagen">❯</button>
+    <div class="lightbox-modal__counter">
+      <span id="vuelos-dron-lightbox-current">1</span> / <span id="vuelos-dron-lightbox-total">1</span>
+    </div>
+  </div>
+</div>
+
+  <!-- ===== MODAL DE COLABORACIONES ===== -->
+  <div id="collab-modal-backdrop" class="collab-modal-backdrop collab-modal-hidden" aria-hidden="true"></div>
+  <div id="collab-modal-container" class="collab-modal-container collab-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="collab-modal-title">
+    <div class="collab-modal-box">
+      <button id="collab-modal-close" class="collab-modal-close" aria-label="Cerrar diálogo">×</button>
+      <div class="collab-modal-header">
+        <h2 id="collab-modal-title">🤝 Colaboremos Juntos</h2>
+        <p>Cuéntame tu propuesta de colaboración y elige cómo quieres contactarme</p>
+      </div>
+      <div class="collab-form-section">
+        <div class="collab-type-field">
+          <label for="collab-type">Tipo de Colaboración <span class="required">*</span></label>
+          <select id="collab-type" class="collab-type-select" aria-label="Selecciona el tipo de colaboración">
+            <option value="">-- Elige una opción --</option>
+            <option value="podcast-entrevista">🎙️ Podcast/Entrevista</option>
+            <option value="affiliate-programa">💰 Programa Afiliado</option>
+            <option value="contenido-colaborativo">📝 Contenido Colaborativo</option>
+            <option value="alianza-estrategica">🏢 Alianza Estratégica</option>
+            <option value="evento-conferencia">🎤 Evento/Conferencia</option>
+            <option value="producto-conjunto">🛍️ Producto Conjunto</option>
+            <option value="otro-propuesta">✨ Otra Propuesta</option>
+          </select>
+        </div>
+        <div class="collab-details-field">
+          <label for="collab-details">Cuéntame más sobre tu propuesta (opcional)</label>
+          <textarea id="collab-details" class="collab-details-textarea" placeholder="Comparte los detalles de tu propuesta de colaboración..." maxlength="300" aria-label="Detalles de colaboración"></textarea>
+          <span class="char-count"><span id="collab-char-count">0</span>/300</span>
+        </div>
+      </div>
+      <div class="collab-options two-col">
+        <button class="collab-option-btn" data-collab-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="collab-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Mensaje rápido</p>
+        </button>
+        <button class="collab-option-btn" data-collab-method="email" aria-label="Contactar por Email">
+          <div class="collab-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Propuesta formal</p>
+        </button>
+        <button class="collab-option-btn" data-collab-method="telegram" aria-label="Contactar por Telegram">
+          <div class="collab-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Chat privado</p>
+        </button>
+      </div>
+      <div id="collab-validation-msg" class="collab-validation-msg" aria-live="polite" aria-atomic="true"></div>
+      <div class="collab-modal-footer">
+        <p><strong>⚡ Me encanta colaborar</strong></p>
+        <p>Exploremos oportunidades juntos para crear algo genial</p>
+      </div>
+    </div>
+  </div>
+
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/consulta-modal.js"></script>
+<script src="js/contact-direct-modal.js"></script>
+<script src="js/collab-modal.js"></script>
+<script src="js/venta-productos-modal.js"></script>
+<script src="js/vuelos-dron-lightbox.js"></script>
+<script>
+  /* Abrir plegables al saltar a una sección desde un enlace interno */
+  (function () {
+    'use strict';
+    function openFor(hash) {
+      if (!hash || hash.length < 2) return;
+      var el; try { el = document.querySelector(hash); } catch (e) { return; }
+      if (!el) return;
+      var fold = el.closest('details') || el.querySelector('details.cp-fold');
+      if (fold) fold.open = true;
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (a) openFor(a.getAttribute('href'));
+    });
+    window.addEventListener('hashchange', function () { openFor(location.hash); });
+    openFor(location.hash);
+  })();
+</script>
+</body>
+</html>

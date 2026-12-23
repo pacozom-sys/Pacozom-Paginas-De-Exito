@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pacozom — Tiendas y Estrategias que Venden</title>
-  <meta name="description" content="Pacozom: Consultoría digital, tiendas online, cursos prácticos y NFTs para emprendedores. Vende más con estrategias que funcionan.">
+  <meta name="description" content="Pacozom: mi tienda de segunda mano, electrónica y libros, ayuda para vender lo tuyo desde 200 €, mi libro El Método Pacozom y un blog gratis para vender y emprender.">
   <meta name="theme-color" content="#172f3e">
   <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
   <style>
@@ -116,7 +116,7 @@
       0% {
         text-shadow: 3px 0 #ff006e, -3px 0 #00d9ff, 0 0 30px rgba(227, 208, 67, 0.5);
       }
-      50% {
+      50% {gr
         text-shadow: -3px 0 #ff006e, 3px 0 #00d9ff, 0 0 30px rgba(227, 208, 67, 0.5);
       }
       100% {
@@ -649,31 +649,37 @@
     <h1>🚀 PACOZOM</h1>
     <p class="tagline">Tiendas y Estrategias que Venden</p>
     <p class="tagline-subtitle">
-      Consultoría digital, cursos prácticos y NFTs para emprendedores que quieren resultados reales.
+      Vendo, te ayudo a vender y comparto gratis lo que aprendo para que tú también vendas más.
     </p>
 
     <div class="features">
       <div class="feature-item">
-        <div class="feature-icon">🛒</div>
-        <strong>Tiendas Online</strong>
-        <p class="feature-text">Funcionales y que convierten</p>
+        <a href="gracias.html#tienda" class="feature-link">
+          <div class="feature-icon">🛒</div>
+          <strong>Todo lo que vendo</strong>
+          <p class="feature-text">Segunda mano, electrónica, libros y más</p>
+        </a>
       </div>
       <div class="feature-item book-card">
-        <a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02" target="_blank" rel="noopener noreferrer" class="feature-link" aria-label="Mi nuevo libro: El Método Pacozom">
+        <a href="paginahome.html#book-launch" class="feature-link" aria-label="Mi nuevo libro: El Método Pacozom">
           <div class="feature-icon">📘</div>
           <strong>Mi nuevo libro</strong>
           <p class="feature-text">El Método Pacozom | Preorden disponible</p>
         </a>
       </div>
       <div class="feature-item">
-        <div class="feature-icon">📚</div>
-        <strong>Cursos Intensivos</strong>
-        <p class="feature-text">Formación práctica y resultados rápidos</p>
+        <a href="servicios-ayuda-vender.html" class="feature-link">
+          <div class="feature-icon">🤝</div>
+          <strong>Te ayudo a vender</strong>
+          <p class="feature-text">Lo que quieras vender, desde 200&nbsp;€</p>
+        </a>
       </div>
       <div class="feature-item">
-        <div class="feature-icon">💎</div>
-        <strong>NFT Gallery</strong>
-        <p class="feature-text">Colecciones únicas y exclusivas</p>
+        <a href="blog.html" class="feature-link">
+          <div class="feature-icon">📖</div>
+          <strong>Blog gratis</strong>
+          <p class="feature-text">Ideas para vender y emprender</p>
+        </a>
       </div>
     </div>
 
@@ -696,14 +702,22 @@
   </div>
 
   <script>
-    // Redirección automática después de 5 segundos
-    setTimeout(() => { 
-      window.location.href = 'paginahome.html'; 
-    }, 5000);
-    
-    // Redirección al hacer clic en cualquier lugar
-    document.addEventListener('click', (e) => { 
-      window.location.href = 'paginahome.html'; 
+    // Redirección automática después de 4,5 segundos
+    // (mientras el visitante tiene el ratón o el foco en las tarjetas, se espera a que elija)
+    const goHome = () => { window.location.href = 'paginahome.html'; };
+    let autoGo = setTimeout(goHome, 4500);
+    const features = document.querySelector('.features');
+    const pause = () => { clearTimeout(autoGo); };
+    const resume = () => { clearTimeout(autoGo); autoGo = setTimeout(goHome, 2500); };
+    features.addEventListener('pointerenter', pause);
+    features.addEventListener('pointerleave', resume);
+    features.addEventListener('focusin', pause);
+    features.addEventListener('focusout', resume);
+
+    // Redirección al hacer clic en cualquier lugar (menos en las tarjetas, que llevan a su sección)
+    document.addEventListener('click', (e) => {
+      if (e.target.closest('.feature-link')) return;
+      window.location.href = 'paginahome.html';
     });
     
     // Redirección al hacer clic en el botón de saltar

@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gracias por tu compra — Pacozom</title>
+  <meta name="description" content="Gracias a todas las personas que me han comprado: cada pedido me ayuda a mantener la web, crear contenido de marketing gratuito y seguir aprendiendo. Mira cómo salen vuestros paquetes.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/consulta-modal.css">
+  <link rel="stylesheet" href="css/contact-direct-modal.css">
+  <link rel="stylesheet" href="css/collab-modal.css">
+  <link rel="stylesheet" href="css/venta-productos-modal.css">
+  <link rel="stylesheet" href="css/select-styles.css">
+  <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- Estilos propios de esta página (prefijo gr-) -->
+  <style>
+    body{background:#172f3e;color:#fff;font-family:Arial, Helvetica, sans-serif;margin:0;padding:18px}
+    a{color:#e3d043}
+    :focus-visible{outline:3px solid #e3d043;outline-offset:3px}
+    .gr-main{padding-bottom:30px}
+    .gr-section{margin:44px 0}
+    .gr-section > h2{margin:0 0 8px;font-size:clamp(26px,3vw,36px);color:#e3d043;text-align:center}
+    .gr-section__lead{max-width:760px;margin:0 auto 22px;text-align:center;font-size:17px;line-height:1.7;color:rgba(255,255,255,0.9)}
+
+    /* Cabecera */
+    .gr-hero{padding:30px 0 6px}
+    .gr-hero__grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);gap:34px;align-items:center}
+    .gr-badge{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(227,208,67,0.15);border:1px solid rgba(227,208,67,0.5);color:#e3d043;font-weight:700;font-size:14px}
+    .gr-hero h1{margin:14px 0 14px;font-size:clamp(32px,4.4vw,54px);line-height:1.1;color:#fff}
+    .gr-hero h1 span{color:#e3d043}
+    .gr-hero__lead{margin:0 0 14px;font-size:clamp(17px,1.6vw,20px);line-height:1.7;color:rgba(255,255,255,0.92)}
+    .gr-hero__sign{margin:0 0 20px;font-size:17px;font-style:italic;color:#e3d043}
+    .gr-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+    .gr-actions .button{min-height:44px;white-space:normal;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+    .gr-hero__photo{margin:0;position:relative}
+    .gr-hero__photo img{display:block;width:100%;max-height:560px;object-fit:cover;border-radius:22px;border:2px solid rgba(227,208,67,0.55);box-shadow:0 22px 50px rgba(0,0,0,0.35);cursor:zoom-in}
+    .gr-hero__stamp{position:absolute;left:-14px;bottom:22px;padding:12px 16px;border-radius:16px;background:#e3d043;color:#172f3e;font-weight:800;font-size:15px;line-height:1.3;box-shadow:0 10px 26px rgba(0,0,0,0.35);transform:rotate(-3deg)}
+    .gr-hero__stamp strong{display:block;font-size:26px}
+
+    /* Lo que hacen posible tus compras */
+    .gr-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
+    .gr-card{padding:22px 18px;border-radius:18px;background:linear-gradient(160deg,rgba(227,208,67,0.10),rgba(15,36,48,0.9) 55%);border:1px solid rgba(227,208,67,0.35);text-align:center}
+    .gr-card__icon{display:block;font-size:38px;margin-bottom:8px}
+    .gr-card h3{margin:0 0 8px;font-size:18px;color:#fff}
+    .gr-card p{margin:0;font-size:15px;line-height:1.6;color:rgba(255,255,255,0.88)}
+
+    /* Carrusel */
+    .gr-carousel{position:relative;max-width:1100px;margin:0 auto}
+    .gr-track{display:flex;gap:14px;margin:0;padding:6px 2px 14px;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:#e3d043 transparent}
+    .gr-slide{flex:0 0 calc((100% - 28px)/3);scroll-snap-align:start;margin:0}
+    .gr-slide img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;border:1px solid rgba(255,255,255,0.14);background:#0f2430;cursor:zoom-in;transition:transform .25s ease,border-color .25s ease}
+    .gr-slide img:hover{transform:translateY(-3px);border-color:#e3d043}
+    .gr-nav{position:absolute;top:calc(50% - 30px);z-index:2;width:48px;height:48px;border-radius:50%;border:2px solid #e3d043;background:rgba(15,36,48,0.92);color:#e3d043;font-size:22px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center}
+    .gr-nav:hover{background:#e3d043;color:#172f3e}
+    .gr-nav--prev{left:-10px}
+    .gr-nav--next{right:-10px}
+    .gr-carousel__bar{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:6px;flex-wrap:wrap}
+    .gr-count{font-weight:700;color:rgba(255,255,255,0.9);font-variant-numeric:tabular-nums}
+    .gr-pause{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid rgba(227,208,67,0.55);background:rgba(227,208,67,0.08);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+    .gr-pause:hover{border-color:#e3d043}
+    .gr-carousel__note{margin:10px 0 0;text-align:center;font-size:15px;color:rgba(255,255,255,0.8)}
+
+    /* Galería completa (desplegable) */
+    .gr-all{max-width:1100px;margin:26px auto 0;border-radius:16px;background:#0f2430;border:1px solid rgba(227,208,67,0.35)}
+    .gr-all > summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:14px 18px;font-weight:800;font-size:17px}
+    .gr-all > summary::-webkit-details-marker{display:none}
+    .gr-all > summary::after{content:"＋";display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:34px;height:34px;border-radius:50%;border:1px solid #e3d043;color:#e3d043}
+    .gr-all[open] > summary::after{content:"－";background:#e3d043;color:#172f3e}
+    .gr-all > summary:hover{background:rgba(227,208,67,0.06)}
+    .gr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:0;padding:4px 18px 20px;list-style:none}
+    .gr-grid img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;border:1px solid rgba(255,255,255,0.12);cursor:zoom-in;transition:border-color .2s ease}
+    .gr-grid img:hover{border-color:#e3d043}
+
+    /* Cómo preparo cada pedido */
+    .gr-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none;counter-reset:paso}
+    .gr-steps li{position:relative;padding:26px 18px 18px;border-radius:16px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.12);counter-increment:paso}
+    .gr-steps li::before{content:counter(paso);position:absolute;top:-16px;left:18px;width:34px;height:34px;border-radius:50%;background:#e3d043;color:#172f3e;font-weight:900;display:flex;align-items:center;justify-content:center}
+    .gr-steps h3{margin:0 0 6px;font-size:17px;color:#e3d043}
+    .gr-steps p{margin:0;font-size:15px;line-height:1.6;color:rgba(255,255,255,0.88)}
+
+    /* Detalle sorpresa */
+    .gr-gift{display:flex;gap:18px;align-items:flex-start;max-width:900px;margin:30px auto 0;padding:22px 24px;border-radius:20px;background:linear-gradient(135deg,rgba(227,208,67,0.18),rgba(15,36,48,0.92) 60%);border:2px dashed rgba(227,208,67,0.7)}
+    .gr-gift__icon{flex-shrink:0;font-size:46px;line-height:1}
+    .gr-gift h3{margin:2px 0 8px;font-size:21px;color:#e3d043}
+    .gr-gift p{margin:0 0 10px;font-size:16px;line-height:1.7;color:#fff}
+    .gr-gift .gr-gift__extra{margin:0;font-size:15px;color:rgba(255,255,255,0.88)}
+    .gr-gift__photos{list-style:none;margin:4px 0 14px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .gr-gift__photos img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;border:2px solid rgba(227,208,67,0.55);cursor:zoom-in;box-shadow:0 8px 18px rgba(0,0,0,0.35)}
+    .gr-gift__photos img:focus-visible{outline:3px solid #e3d043;outline-offset:3px}
+    /* Vídeo de limpieza (se carga solo al pulsar) */
+    .gr-video{max-width:820px;margin:10px auto 0;padding:0}
+    .gr-video__after{margin:30px 0 16px;text-align:center;font-size:19px;font-weight:700;color:#e3d043}
+    .gr-video figcaption{text-align:center;margin-bottom:14px}
+    .gr-video h3{margin:0 0 6px;font-size:21px;color:#e3d043}
+    .gr-video figcaption p{margin:0;font-size:16px;line-height:1.6;color:rgba(255,255,255,0.88)}
+    .gr-video__frame{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:2px solid rgba(227,208,67,0.55);box-shadow:0 14px 34px rgba(0,0,0,0.4);background:#0b1a23}
+    .gr-video__frame iframe,.gr-video__play{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .gr-video__play{display:block}
+    .gr-video__play img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85;transition:opacity .2s}
+    .gr-video__btn{position:absolute;top:50%;left:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:#ffffff;color:#172f3e;font-size:30px;display:flex;align-items:center;justify-content:center;padding-left:6px;box-sizing:border-box;box-shadow:0 0 0 8px rgba(255,255,255,0.3),0 6px 20px rgba(0,0,0,0.55);transition:transform .2s}
+    .gr-video__play:hover img,.gr-video__play:focus-visible img{opacity:1}
+    .gr-video__play:hover .gr-video__btn,.gr-video__play:focus-visible .gr-video__btn{transform:scale(1.08)}
+    .gr-video__play:focus-visible{outline:3px solid #e3d043;outline-offset:-3px}
+    @media (max-width:560px){ .gr-video__btn{width:54px;height:54px;margin:-27px 0 0 -27px;font-size:22px;padding-left:4px;box-shadow:0 0 0 5px rgba(255,255,255,0.3),0 4px 14px rgba(0,0,0,0.55)} }
+    @media (prefers-reduced-motion:reduce){ .gr-video__btn,.gr-video__play img{transition:none} }
+    @media (max-width:560px){ .gr-gift{flex-direction:column;gap:8px;padding:18px 16px} }
+
+    /* Reseña en Google */
+    .gr-review{max-width:760px;margin:36px auto 0;padding:24px 22px;border-radius:20px;text-align:center;background:linear-gradient(135deg,rgba(227,208,67,0.20),rgba(15,36,48,0.92) 65%);border:2px solid #e3d043;box-shadow:0 16px 36px rgba(0,0,0,0.3)}
+    .gr-review__stars{margin:0 0 6px;font-size:26px;letter-spacing:4px}
+    .gr-review h3{margin:0 0 8px;font-size:clamp(20px,2.2vw,24px);color:#fff}
+    .gr-review p{margin:0 0 16px;font-size:16px;line-height:1.7;color:rgba(255,255,255,0.9)}
+    .gr-review .button{min-height:48px;display:inline-flex;align-items:center;justify-content:center;white-space:normal;text-align:center}
+    .gr-review{display:flex;align-items:center;gap:28px;max-width:860px}
+    .gr-review__text{flex:1 1 auto}
+    .gr-review__cases{display:grid;gap:8px;margin:0 0 14px;padding:0;list-style:none;text-align:left}
+    .gr-review__cases li{padding:10px 14px;border-radius:12px;background:rgba(0,0,0,0.22);border:1px solid rgba(227,208,67,0.3);font-size:15px;line-height:1.55;color:#fff}
+    .gr-review__cases strong{color:#e3d043}
+    .gr-review__qr{flex:0 0 auto;margin:0;width:190px;text-align:center}
+    .gr-review__qr img{display:block;width:170px;height:170px;margin:0 auto;padding:12px;background:#fff;border-radius:14px;object-fit:fill;image-rendering:pixelated;box-shadow:0 8px 22px rgba(0,0,0,0.35)}
+    .gr-review__qr figcaption{margin-top:10px;font-size:13px;line-height:1.4;color:rgba(255,255,255,0.85)}
+    @media (max-width:760px){ .gr-review{display:block} .gr-review__qr{display:none} }
+
+    /* Escaparate: todo lo que vendo */
+    #tienda,#fotos-paquetes{scroll-margin-top:16px}
+    .gr-shop__grow{display:table;margin:-6px auto 22px;padding:8px 16px;border-radius:999px;background:rgba(227,208,67,0.12);border:1px solid rgba(227,208,67,0.45);color:#e3d043;font-size:15px;font-weight:700;line-height:1.5;text-align:center}
+    @media (max-width:560px){ .gr-shop__grow{border-radius:14px;font-size:14px} }
+    .gr-shop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0;padding:0;list-style:none}
+    .gr-shop li{display:flex}
+    .gr-shop__card{flex:1;display:flex;flex-direction:column;gap:6px;padding:20px 16px 16px;border-radius:16px;background:#0f2430;border:1px solid rgba(227,208,67,0.28);color:#fff;text-decoration:none;text-align:center;transition:transform .2s,border-color .2s,box-shadow .2s}
+    a.gr-shop__card:hover,a.gr-shop__card:focus-visible{transform:translateY(-3px);border-color:#e3d043;box-shadow:0 12px 26px rgba(0,0,0,0.35)}
+    a.gr-shop__card:focus-visible{outline:3px solid #e3d043;outline-offset:2px}
+    .gr-shop__card--star{background:linear-gradient(135deg,rgba(227,208,67,0.22),#0f2430 70%);border-color:rgba(227,208,67,0.7)}
+    .gr-shop__icon{font-size:34px;line-height:1.1}
+    .gr-shop__name{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:17px;line-height:1.3;color:#fff}
+    .gr-shop__desc{font-size:14px;line-height:1.55;color:rgba(255,255,255,0.85)}
+    .gr-shop__where{margin-top:auto;padding-top:8px;font-size:13px;font-weight:700;color:#e3d043}
+    .gr-shop__links{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding-top:6px}
+    .gr-shop__links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(227,208,67,0.6);color:#e3d043;font-size:14px;font-weight:700;text-decoration:none}
+    .gr-shop__links a:hover,.gr-shop__links a:focus-visible{background:#e3d043;color:#172f3e}
+    .gr-shop__ask{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px 20px;max-width:860px;margin:22px auto 0;padding:16px 20px;border-radius:16px;background:rgba(255,255,255,0.04);border:1px dashed rgba(227,208,67,0.55);text-align:center}
+    .gr-shop__ask p{margin:0;font-size:16px;line-height:1.6;color:#fff}
+    .gr-shop__ask strong{color:#e3d043}
+    .gr-shop__ask .button{min-height:44px;display:inline-flex;align-items:center}
+    @media (max-width:1000px){ .gr-shop{grid-template-columns:repeat(3,minmax(0,1fr))} }
+    @media (max-width:760px){ .gr-shop{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px} .gr-shop__card{padding:16px 12px 14px} .gr-shop__desc{font-size:13px} .gr-shop li.gr-shop__wide{grid-column:1 / -1} }
+    @media (max-width:380px){ .gr-shop{grid-template-columns:1fr} }
+    @media (prefers-reduced-motion:reduce){ .gr-shop__card{transition:none} a.gr-shop__card:hover{transform:none} }
+
+    /* Carta y llamada final */
+    .gr-letter{max-width:820px;margin:0 auto;padding:30px 30px 26px;border-radius:22px;background:linear-gradient(135deg,rgba(227,208,67,0.12),rgba(15,36,48,0.92) 45%);border:1px solid rgba(227,208,67,0.55);box-shadow:0 18px 40px rgba(0,0,0,0.28)}
+    .gr-letter h2{margin:0 0 14px;color:#e3d043;font-size:clamp(24px,2.6vw,32px)}
+    .gr-letter p{font-size:17px;line-height:1.75;color:#fff;margin:0 0 14px}
+    .gr-letter__sign{font-style:italic;color:#e3d043 !important;font-weight:700}
+    .gr-next{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
+    .gr-next li{display:flex;flex-direction:column;gap:8px;padding:22px 18px;border-radius:16px;background:#0f2430;border:1px solid rgba(227,208,67,0.3);text-align:center}
+    .gr-next__icon{font-size:34px}
+    .gr-next h3{margin:0;font-size:18px;color:#fff}
+    .gr-next p{margin:0 0 6px;font-size:15px;line-height:1.6;color:rgba(255,255,255,0.88)}
+    .gr-next .button{margin-top:auto;min-height:44px;display:inline-flex;align-items:center;justify-content:center;white-space:normal;text-align:center}
+
+    .gr-hero__photo img{object-position:50% 38%}
+
+    /* Visor ampliado de fotos (mismo patrón que vuelos-dron y zona-fitness) */
+    .lightbox-modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box}
+    .lightbox-modal[aria-hidden="true"]{display:none}
+    .lightbox-modal__inner{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+    .lightbox-modal__image{max-width:90%;max-height:85%;object-fit:contain;cursor:zoom-in}
+    .lightbox-modal__close{position:absolute;top:20px;right:20px;background:none;border:none;font-size:32px;color:#fff;cursor:pointer;z-index:10000;min-width:44px;min-height:44px}
+    .lightbox-modal__nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.2);border:none;color:#fff;font-size:24px;cursor:pointer;padding:12px 16px;border-radius:4px;min-width:44px;min-height:44px}
+    .lightbox-modal__prev{left:16px}
+    .lightbox-modal__next{right:16px}
+    .lightbox-modal__counter{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,0.6);color:#fff;padding:8px 12px;border-radius:4px;font-size:14px}
+    .lightbox-modal__zoom{position:absolute;top:20px;left:20px;z-index:10000;min-height:44px;padding:8px 14px;border:1px solid #e3d043;border-radius:10px;background:rgba(23,47,62,0.9);color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+    .lightbox-modal.is-zoomed .lightbox-modal__inner{display:block;overflow:auto;-webkit-overflow-scrolling:touch}
+    .lightbox-modal.is-zoomed .lightbox-modal__image{max-width:none;max-height:none;width:auto;height:auto;margin:0 auto;display:block;cursor:zoom-out}
+    .lightbox-modal.is-zoomed .lightbox-modal__close,.lightbox-modal.is-zoomed .lightbox-modal__zoom,.lightbox-modal.is-zoomed .lightbox-modal__nav,.lightbox-modal.is-zoomed .lightbox-modal__counter{position:fixed}
+    @media (max-width:960px){
+      .gr-hero__grid{grid-template-columns:1fr}
+      .gr-hero__photo{max-width:520px;margin:0 auto}
+      .gr-cards,.gr-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .gr-next{grid-template-columns:1fr}
+      .gr-slide{flex-basis:calc((100% - 14px)/2)}
+    }
+    @media (max-width:560px){
+      body{padding:12px}
+      .gr-hero__stamp{left:8px;bottom:12px}
+      .gr-cards,.gr-steps{grid-template-columns:1fr}
+      .gr-steps{gap:24px}
+      .gr-slide{flex-basis:82%}
+      .gr-nav{display:none}
+      .gr-letter{padding:22px 18px}
+      .gr-grid{grid-template-columns:repeat(3,minmax(0,1fr));padding:4px 12px 16px;gap:6px}
+    }
+    @media (prefers-reduced-motion: reduce){
+      .gr-track{scroll-behavior:auto}
+      .gr-slide img,.gr-grid img{transition:none}
+      .gr-slide img:hover{transform:none}
+    }
+  </style></head>
+<body>
+<!-- Header (copiado de suplemento-boost.html para mantener consistencia) -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <button class="menu-toggle-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <nav id="main-menu" class="main-menu" aria-hidden="true" role="navigation">
+      <button class="menu-close" aria-label="Cerrar menú">✕</button>
+      <ul class="menu-list">
+        <li><a href="paginahome.html">🏠 Home</a></li>
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🛒 Tienda Online<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu tienda online">
+            <li><a href="https://es.wallapop.com/user/francov-473397259">Primera Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Segunda Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franv-483168789">Electrónica y Componentes</a></li>
+            <li><a href="detectores-metales.html">🧲 Detectores de metales</a></li>
+            <li><a href="casas-prefabricadas.html">Casas Prefabricadas</a></li>
+            <li><a href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746">Terrenos</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">📚 Libros<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu libros">
+                <li><a href="https://www.vinted.es/member/3222495350" target="_blank" rel="noopener noreferrer">📖 Libros de segunda mano</a></li>
+                <li><a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02">📘 Mi libro - El Método Pacozom</a></li>
+              </ul>
+            </li>
+            <li><a href="nft/nft.html">Tienda NFT</a></li>
+            <li><a href="cuidado-piel.html">Cuidado de la piel</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">Salud & Bienestar<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu salud y bienestar">
+                <li><a href="suplemento-boost.html">Boost</a></li>
+                <li><a href="suplemento-fusion.html">Fusion</a></li>
+                <li><a href="suplemento-indigo.html">Indigo</a></li>
+              </ul>
+            </li>
+            <li><a href="zona-fitness.html">Zona Fitness</a></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📚 Cursos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu cursos">
+            <li><a href="cursos/cursos.html">Curso Marketing digital</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Inversión Segura en Criptomonedas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Ventas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Branding, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Chat GPT, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Potcaster, próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Canva, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Venta online, woocommerce, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Creador de Páginas Web, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🎯 Servicios<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu servicios">
+            <li><a href="servicios2.html">Nuestros Servicios</a></li>
+            <li><a href="servicios2.html#presupuesto">Nuestros Presupuestos</a></li>
+            <li><a href="servicios-ayuda-vender.html">💰 Ayuda a Vender</a></li>
+                <li style="display: flex;"><a href="merchandising.html">🎁 Merchandising</a></li>
+                <li><a href="vuelos-dron.html">🚁 Vuelos con Dron</a></li>
+                <li><a href="impresion-3d.html">🖨️ Impresión 3D</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Marketing Digital, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">SEO, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Publicidad, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Gestión de Redes Sociales, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Email Marketing, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Branding, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📖 Blog<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu blog">
+            <li><a href="blog.html">Blog Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">ℹ️ Sobre Nosotros<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu sobre nosotros">
+            <li><a href="quienes-somos.html">¿Quiénes Somos?</a></li>
+            <li><a href="quienes-somos.html#qs-historia">Historia</a></li>
+            <li><a href="manual-corporativo.html">Manual Corporativo</a></li>
+            <li><button class="menu-collab-premium" data-open-collab-modal aria-label="Colaboraciones y sinergias con Paco" role="menuitem">🤝 Colaboraciones &amp; Sinergias</button></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
+            <li><a href="donaciones.html">💛 Donaciones</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808" target="_blank" rel="noopener noreferrer">🛍️ Donación Comprando Afiliación</a></li>
+            <li><a href="gracias.html" aria-current="page">🙏 Gracias a mis clientes</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📞 Contáctanos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu contáctanos">
+            <li><button class="menu-contact-premium" data-open-contact-modal aria-label="Contacto directo con Paco" role="menuitem">🚀 Contacto Directo</button></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhPK91KPSCJB4-ZLhxTHnD9JTOB9YDy7W8Dfpz0TqrMXrUQ/viewform">📬 Newsletter</a></li>
+            <li><a class="menu-soon" aria-disabled="true">📋 Formulario, Próximamente</a></li>
+            <li><a href="https://t.me/+73RwEETHmWkyNzI0">💬 Grupo Telegram</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="menu-overlay" aria-hidden="true"></div>
+  </div>
+</header>
+
+<!--
+  PÁGINA DE AGRADECIMIENTO A LOS CLIENTES
+  - Fotos de paquetes preparados por el autor, subidas a pacozomcom.wordpress.com/wp-content/uploads/2026/12/ (diciembre 2026).
+  - Revisadas una a una: solo se ven los paquetes con la pegatina de Pacozom. No aparecen nombres ni direcciones de compradores.
+  - Algunas fotos son el mismo paquete desde otro ángulo, por eso la página habla de "fotos" y no de "pedidos".
+  - Para añadir fotos nuevas: copia una línea <li> del carrusel o de la galería y cambia el número de la foto.
+-->
+<section class="gr-hero" aria-labelledby="gr-title">
+  <div class="container">
+    <div class="gr-hero__grid">
+      <div>
+        <span class="gr-badge">💛 Gracias de corazón</span>
+        <h1 id="gr-title">Cada compra cuenta: <span>gracias por hacer crecer este proyecto</span></h1>
+        <p class="gr-hero__lead">Detrás de cada paquete hay una persona que decidió confiar en mí. Gracias a vuestras compras puedo mantener esta web, seguir creando contenido de marketing gratuito y aprender cada día para enseñaros más y mejor.</p>
+        <p class="gr-hero__sign">— Paco Valverde, Pacozom</p>
+        <div class="gr-actions">
+          <a class="button primary" href="#fotos-paquetes">📦 Ver vuestros paquetes</a>
+          <a class="button outline" href="#tienda">🛒 Ver todo lo que vendo</a>
+        </div>
+      </div>
+      <figure class="gr-hero__photo">
+        <img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-portada" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-11.51.44.jpeg?w=800&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-11.51.44.jpeg?w=1600" width="800" height="600" fetchpriority="high" decoding="async" alt="Paquete plano envuelto en plástico negro y film sobre una tela azul, con la pegatina de Pacozom y su código QR y una etiqueta roja de «Frágil, manipular con cuidado»">
+        <p class="gr-hero__stamp" aria-hidden="true"><strong>¡Gracias!</strong>por confiar</p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<main class="container gr-main">
+
+  <section class="gr-section" aria-labelledby="gr-why">
+    <h2 id="gr-why">🙌 Lo que hacen posible tus compras</h2>
+    <p class="gr-section__lead">Puede parecer solo un paquete, pero cada compra me ayuda a seguir adelante con todo esto:</p>
+    <ul class="gr-cards">
+      <li class="gr-card">
+        <span class="gr-card__icon" aria-hidden="true">🖥️</span>
+        <h3>Mantener la web</h3>
+        <p>Las páginas, el alojamiento de las fotos y las herramientas que uso cada día para que todo funcione.</p>
+      </li>
+      <li class="gr-card">
+        <span class="gr-card__icon" aria-hidden="true">📚</span>
+        <h3>Más contenido gratis</h3>
+        <p>Nuevos posts en el blog, prompts, tips de marketing e ideas de negocio para que aprendas sin pagar.</p>
+      </li>
+      <li class="gr-card">
+        <span class="gr-card__icon" aria-hidden="true">🎓</span>
+        <h3>Seguir aprendiendo</h3>
+        <p>Formarme en marketing, ventas e inteligencia artificial para enseñarte lo que de verdad funciona.</p>
+      </li>
+      <li class="gr-card">
+        <span class="gr-card__icon" aria-hidden="true">📦</span>
+        <h3>Envíos cada vez mejores</h3>
+        <p>Mejor embalaje y más cuidado en cada pedido, para que lo tuyo llegue como tiene que llegar.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="gr-section" id="paquetes" aria-labelledby="gr-pkg">
+    <h2 id="gr-pkg">📦 Así salen vuestros pedidos</h2>
+    <p class="gr-section__lead">Cada paquete sale bien protegido y con mi pegatina de agradecimiento. Primero lo reviso y lo limpio, luego lo empaqueto y, antes de enviarlo, le hago una foto. Aquí lo ves todo.</p>
+
+    <figure class="gr-video">
+      <figcaption>
+        <h3>🧽 Antes de empaquetar: así limpio la electrónica</h3>
+        <p>No me quedo en la carcasa: lo abro, lo reviso y lo dejo limpio por dentro. Aquí te enseño cómo lo hago con un portátil.</p>
+      </figcaption>
+      <div class="gr-video__frame">
+        <a class="gr-video__play" href="https://www.youtube.com/watch?v=BpyvdyxTxQk" target="_blank" rel="noopener noreferrer" data-yt="BpyvdyxTxQk" aria-label="Reproducir el vídeo: cómo limpio la electrónica antes de venderla (YouTube)">
+          <img src="https://i.ytimg.com/vi/BpyvdyxTxQk/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+          <span class="gr-video__btn" aria-hidden="true">▶</span>
+        </a>
+      </div>
+    </figure>
+    <p class="gr-video__after" id="fotos-paquetes">📸 Y así salen después:</p>
+
+    <div class="gr-carousel" aria-roledescription="carrusel" aria-label="Fotos de paquetes enviados">
+      <button type="button" class="gr-nav gr-nav--prev" aria-label="Fotos anteriores">❮</button>
+      <ul class="gr-track" tabindex="0" aria-label="Desliza para ver más fotos">
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-09.54.06.jpeg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-09.54.06.jpeg?w=1600" width="520" height="693" loading="eager" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom y la cinta de «Muy frágil» (foto 1 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-09.54.02.jpeg?w=520&amp;quality=80" style="object-fit:contain" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-09.54.02.jpeg?w=1600" width="520" height="693" loading="eager" decoding="async" alt="Paquete plano envuelto en plástico negro y film, con la cinta de «Muy frágil», listo para enviar (foto 2 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-11.51.43.jpeg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-11.51.43.jpeg?w=1600" width="520" height="693" loading="eager" decoding="async" alt="Paquete envuelto en plástico negro con la pegatina de Pacozom y una etiqueta roja de «Frágil» (foto 3 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-11.51.44.jpeg?w=520&amp;quality=80" style="object-fit:contain" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-11.51.44.jpeg?w=1600" width="520" height="693" loading="eager" decoding="async" alt="Paquete plano envuelto en plástico negro con la pegatina de Pacozom y una etiqueta roja de «Frágil» (foto 4 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-19.22.51.jpeg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-19.22.51.jpeg?w=1600" width="520" height="693" loading="eager" decoding="async" alt="Paquete grande envuelto en plástico negro y film, con la pegatina de Pacozom y la etiqueta de «Frágil» (foto 5 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-19.22.50.jpeg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-19.22.50.jpeg?w=1600" width="520" height="693" loading="eager" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom y la etiqueta de «Frágil», listo para enviar (foto 6 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548806064.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548806064.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en bolsa negra con la pegatina de Pacozom (foto 7 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548806006.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548806006.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete grande envuelto en film verde, listo para enviar (foto 8 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548805993.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548805993.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Bolsa de papel kraft cerrada con la pegatina de Pacozom (foto 9 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857520.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857520.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Bolsa de papel kraft cerrada con la pegatina de Pacozom (foto 10 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857377.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857377.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Bolsa de papel kraft cerrada con la pegatina de Pacozom (foto 11 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857361.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857361.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Bolsa de papel kraft cerrada con la pegatina de Pacozom (foto 12 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857324.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857324.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 13 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857289.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857289.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Caja de cartón cerrada y protegida con film (foto 14 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857261.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857261.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 15 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857162.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857162.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 16 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857128.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857128.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 17 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857057.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857057.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 18 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857052.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857052.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 19 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857019.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857019.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 20 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857010.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857010.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 21 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857005.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857005.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 22 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856854.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856854.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 23 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856798.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856798.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 24 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856790.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856790.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 25 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856756.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856756.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 26 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856729.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856729.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 27 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856567.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856567.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 28 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856555.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856555.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 29 de 30)"></li>
+        <li class="gr-slide"><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-carrusel" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856507.jpg?w=520&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856507.jpg?w=1600" width="520" height="693" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 30 de 30)"></li>
+      </ul>
+      <button type="button" class="gr-nav gr-nav--next" aria-label="Fotos siguientes">❯</button>
+      <div class="gr-carousel__bar">
+        <span class="gr-count" aria-live="polite"><span class="gr-count__now">1</span> / <span class="gr-count__total">30</span></span>
+        <button type="button" class="gr-pause" aria-pressed="false">⏸ Pausar</button>
+      </div>
+      <p class="gr-carousel__note">👆 Desliza o usa las flechas. Pulsa una foto para verla en grande.</p>
+    </div>
+
+    <details class="gr-all">
+      <summary>🖼️ Ver todas las fotos (96)</summary>
+      <ul class="gr-grid">
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-09.54.06.jpeg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-09.54.06.jpeg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom y la cinta de «Muy frágil» (foto 1 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-09.54.02.jpeg?w=300&amp;quality=75" style="object-fit:contain" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-09.54.02.jpeg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete plano envuelto en plástico negro y film, con la cinta de «Muy frágil», listo para enviar (foto 2 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-11.51.43.jpeg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-11.51.43.jpeg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro con la pegatina de Pacozom y una etiqueta roja de «Frágil» (foto 3 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-11.51.44.jpeg?w=300&amp;quality=75" style="object-fit:contain" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-11.51.44.jpeg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete plano envuelto en plástico negro con la pegatina de Pacozom y una etiqueta roja de «Frágil» (foto 4 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-19.22.51.jpeg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-19.22.51.jpeg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete grande envuelto en plástico negro y film, con la pegatina de Pacozom y la etiqueta de «Frágil» (foto 5 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-19.22.50.jpeg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-19.22.50.jpeg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom y la etiqueta de «Frágil», listo para enviar (foto 6 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548806064.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548806064.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en bolsa negra con la pegatina de Pacozom (foto 7 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548806039.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548806039.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en bolsa negra con la pegatina de Pacozom (foto 8 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548806032.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548806032.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en bolsa negra con la pegatina de Pacozom (foto 9 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548806006.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548806006.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete grande envuelto en film verde, listo para enviar (foto 10 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548805993.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548805993.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Bolsa de papel kraft cerrada con la pegatina de Pacozom (foto 11 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857540.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857540.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Bolsa de papel kraft cerrada con la pegatina de Pacozom (foto 12 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857530.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857530.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Bolsa de papel kraft cerrada con la pegatina de Pacozom (foto 13 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857520.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857520.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Bolsa de papel kraft cerrada con la pegatina de Pacozom (foto 14 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857512.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857512.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Bolsa de papel kraft cerrada con la pegatina de Pacozom (foto 15 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857487.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857487.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en bolsa negra con la pegatina de Pacozom (foto 16 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857470.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857470.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en bolsa negra con la pegatina de Pacozom (foto 17 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857421.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857421.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en bolsa negra con la pegatina de Pacozom (foto 18 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857412.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857412.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en bolsa negra con la pegatina de Pacozom (foto 19 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857377.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857377.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Bolsa de papel kraft cerrada con la pegatina de Pacozom (foto 20 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857369.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857369.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Bolsa de papel kraft cerrada con la pegatina de Pacozom (foto 21 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857361.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857361.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Bolsa de papel kraft cerrada con la pegatina de Pacozom (foto 22 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857352.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857352.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Caja de cartón cerrada y protegida con film (foto 23 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857324.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857324.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 24 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857316.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857316.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete de forma alargada protegido con cartón y cinta (foto 25 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857309.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857309.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete de forma alargada protegido con cartón y cinta (foto 26 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857289.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857289.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Caja de cartón cerrada y protegida con film (foto 27 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857280.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857280.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Caja de cartón cerrada y protegida con film (foto 28 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857261.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857261.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 29 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857242.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857242.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 30 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857230.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857230.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 31 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857223.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857223.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 32 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857162.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857162.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 33 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857154.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857154.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 34 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857146.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857146.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 35 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857139.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857139.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 36 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857128.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857128.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 37 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857124.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857124.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 38 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857120.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857120.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 39 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857115.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857115.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 40 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857101.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857101.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Bolsa de papel kraft cerrada con la pegatina de Pacozom (foto 41 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857076.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857076.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en bolsa negra con la pegatina de Pacozom (foto 42 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857062.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857062.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 43 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857057.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857057.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 44 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857052.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857052.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 45 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857047.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857047.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 46 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857024.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857024.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 47 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857019.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857019.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico azul con la pegatina de Pacozom (foto 48 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857010.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857010.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 49 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857005.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549857005.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 50 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856994.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856994.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 51 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856980.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856980.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 52 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856974.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856974.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 53 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856969.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856969.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 54 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856963.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856963.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 55 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856954.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856954.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 56 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856945.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856945.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 57 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856926.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856926.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 58 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856921.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856921.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 59 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856899.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856899.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 60 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856894.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856894.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 61 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856867.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856867.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 62 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856854.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856854.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 63 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856849.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856849.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 64 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856843.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856843.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 65 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856834.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856834.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 66 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856827.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856827.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 67 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856813.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856813.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 68 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856806.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856806.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 69 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856798.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856798.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 70 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856790.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856790.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 71 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856781.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856781.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 72 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856773.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856773.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 73 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856756.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856756.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 74 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856747.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856747.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 75 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856729.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856729.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 76 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856721.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856721.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 77 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856703.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856703.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 78 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856684.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856684.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 79 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856666.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856666.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 80 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856657.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856657.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 81 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856615.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856615.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 82 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856605.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856605.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 83 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856589.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856589.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 84 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856581.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856581.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 85 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856567.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856567.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 86 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856560.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856560.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 87 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856555.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856555.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 88 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856549.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856549.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 89 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856535.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856535.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 90 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856528.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856528.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete protegido con film transparente, listo para enviar (foto 91 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856520.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856520.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 92 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856507.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856507.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 93 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856497.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856497.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 94 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856492.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796549856492.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 95 de 96)"></li>
+        <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-todas" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548806145.jpg?w=300&amp;quality=75" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/1796548806145.jpg?w=1600" width="300" height="300" loading="lazy" decoding="async" alt="Paquete envuelto en plástico negro y film, con la pegatina de Pacozom (foto 96 de 96)"></li>
+      </ul>
+    </details>
+  </section>
+
+  <section class="gr-section" aria-labelledby="gr-how">
+    <h2 id="gr-how">🎁 Cómo preparo cada pedido</h2>
+    <p class="gr-section__lead">Lo mismo que enseño en el blog lo aplico en cada envío:</p>
+    <ol class="gr-steps">
+      <li>
+        <h3>Lo preparo con cuidado</h3>
+        <p>Cada producto se prepara a mano, como me gustaría recibirlo a mí.</p>
+      </li>
+      <li>
+        <h3>Lo protejo bien</h3>
+        <p>Bolsa, caja o film, y varias capas si hace falta, para que aguante el viaje.</p>
+      </li>
+      <li>
+        <h3>Le pongo mi sello</h3>
+        <p>La pegatina de Pacozom con un "¡Gracias por confiar!", porque es lo que siento.</p>
+      </li>
+      <li>
+        <h3>Hago una foto y lo envío</h3>
+        <p>Así queda constancia de cómo salió y, si surge cualquier problema, lo podemos resolver.</p>
+      </li>
+    </ol>
+
+    <div class="gr-gift">
+      <span class="gr-gift__icon" aria-hidden="true">🎁</span>
+      <div>
+        <h3>Y siempre, un detalle sorpresa</h3>
+        <p>En cada pedido meto un pequeño regalo de mi parte para darte las gracias: un palito de miel, un tapón antipolvo para el móvil, algún accesorio útil… No te digo cuál, ¡que entonces no es sorpresa! 😉 A veces toca un regalo más especial y otras uno más sencillo, pero siempre lo preparo con cariño.</p>
+        <ul class="gr-gift__photos" aria-label="Algunos de los regalos sorpresa que preparo">
+          <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-regalos" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-09.34.07qwfqwf.jpeg?w=400&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-09.34.07qwfqwf.jpeg?w=1600" width="400" height="533" loading="lazy" decoding="async" alt="Bolsitas de regalo con la tarjeta de Pacozom, listas para meter en los pedidos"></li>
+          <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-regalos" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-09.34.05.jpeg?w=400&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-09.34.05.jpeg?w=1600" width="400" height="533" loading="lazy" decoding="async" alt="Regalos sorpresa preparados para mis compradores: bolsitas con la tarjeta de Pacozom y pequeños detalles"></li>
+          <li><img class="vuelos-dron-lightbox-trigger" data-lb-group="gr-regalos" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-09.34.08qwff.jpeg?w=400&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-09.34.08qwff.jpeg?w=1600" width="400" height="533" loading="lazy" decoding="async" alt="Mesa llena de regalos sorpresa para los compradores, cada uno con la tarjeta de Pacozom"></li>
+        </ul>
+        <p class="gr-gift__extra">🌸 Y a veces, un toque de perfume para que al abrir el paquete huela bien. ¿Te molestan los olores o tienes alergia? Avísame al comprar y no lo perfumo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="gr-section" aria-labelledby="gr-letter">
+    <div class="gr-letter">
+      <h2 id="gr-letter">💌 Una carta para ti</h2>
+      <p>Cuando empecé, vendía cosas mías que ya no usaba en casa y otras de mi familia. Luego, amigos y conocidos empezaron a pedirme que les ayudara a vender lo suyo. Con cada venta aprendía algo nuevo: cómo hacer buenas fotos, cómo escribir un anuncio, cómo embalar bien… hasta llegar a ser usuario top en Wallapop.</p>
+      <p>Hoy, gracias a vosotros, he preparado todos estos paquetes, y cada uno me recuerda por qué sigo con esto.</p>
+      <p>Cada compra, cada mensaje y cada buena valoración me dan la energía para seguir escribiendo en el blog, compartir lo que aprendo y ayudar a otras personas a vender lo suyo.</p>
+      <p>Así que, de verdad: <strong>gracias</strong>. Por confiar, por tener paciencia con los envíos y por formar parte de esto. Por eso cada paquete lleva un detalle de mi parte: es mi forma de devolverte un poco de lo que tú me das.</p>
+      <p class="gr-letter__sign">Paco Valverde · Pacozom</p>
+    </div>
+  </section>
+
+  <section class="gr-section" id="tienda" aria-labelledby="gr-shop">
+    <h2 id="gr-shop">🛒 Todo lo que vendo</h2>
+    <p class="gr-section__lead">No solo vendo en Wallapop. Aquí tienes todas mis tiendas en un solo sitio: elige lo que te interese y echa un vistazo.</p>
+    <p class="gr-shop__grow"><span aria-hidden="true">🌱</span> La tienda va creciendo poco a poco: iré añadiendo productos y secciones nuevas, así que vuelve de vez en cuando.</p>
+    <ul class="gr-shop">
+      <li><a class="gr-shop__card" href="https://es.wallapop.com/user/franciscov-445021808" target="_blank" rel="noopener noreferrer">
+        <span class="gr-shop__icon" aria-hidden="true">♻️</span>
+        <span class="gr-shop__name">Segunda mano</span>
+        <span class="gr-shop__desc">Lo que tengo a la venta ahora, a buen precio.</span>
+        <span class="gr-shop__where">Wallapop ↗</span>
+      </a></li>
+      <li><a class="gr-shop__card" href="https://es.wallapop.com/user/francov-473397259" target="_blank" rel="noopener noreferrer">
+        <span class="gr-shop__icon" aria-hidden="true">🆕</span>
+        <span class="gr-shop__name">Primera mano</span>
+        <span class="gr-shop__desc">Productos nuevos, sin estrenar.</span>
+        <span class="gr-shop__where">Wallapop ↗</span>
+      </a></li>
+      <li><a class="gr-shop__card" href="https://es.wallapop.com/user/franv-483168789" target="_blank" rel="noopener noreferrer">
+        <span class="gr-shop__icon" aria-hidden="true">🔌</span>
+        <span class="gr-shop__name">Electrónica y componentes</span>
+        <span class="gr-shop__desc">Aparatos, piezas y accesorios de electrónica.</span>
+        <span class="gr-shop__where">Wallapop ↗</span>
+      </a></li>
+      <li><a class="gr-shop__card" href="https://www.vinted.es/member/3222495350" target="_blank" rel="noopener noreferrer">
+        <span class="gr-shop__icon" aria-hidden="true">📖</span>
+        <span class="gr-shop__name">Libros de segunda mano</span>
+        <span class="gr-shop__desc">Mi cuenta de Vinted solo para libros. Iré subiendo más.</span>
+        <span class="gr-shop__where">Vinted ↗</span>
+      </a></li>
+      <li class="gr-shop__wide"><a class="gr-shop__card gr-shop__card--star" href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02" target="_blank" rel="noopener noreferrer">
+        <span class="gr-shop__icon" aria-hidden="true">📘</span>
+        <span class="gr-shop__name">Mi libro: El Método Pacozom</span>
+        <span class="gr-shop__desc">Lo que he aprendido vendiendo, contado paso a paso.</span>
+        <span class="gr-shop__where">Pago seguro con Stripe ↗</span>
+      </a></li>
+      <li><a class="gr-shop__card" href="detectores-metales.html">
+        <span class="gr-shop__icon" aria-hidden="true">🧲</span>
+        <span class="gr-shop__name">Detectores de metales</span>
+        <span class="gr-shop__desc">Disponibles y bajo pedido, con guía para elegir el tuyo.</span>
+        <span class="gr-shop__where">En esta web →</span>
+      </a></li>
+      <li><a class="gr-shop__card" href="zona-fitness.html">
+        <span class="gr-shop__icon" aria-hidden="true">🏋️</span>
+        <span class="gr-shop__name">Zona Fitness</span>
+        <span class="gr-shop__desc">Material para montar tu gym en casa.</span>
+        <span class="gr-shop__where">En esta web →</span>
+      </a></li>
+      <li><a class="gr-shop__card" href="casas-prefabricadas.html">
+        <span class="gr-shop__icon" aria-hidden="true">🏠</span>
+        <span class="gr-shop__name">Casas prefabricadas</span>
+        <span class="gr-shop__desc">Casas plegables y tipo cápsula, con vídeos y presupuesto.</span>
+        <span class="gr-shop__where">En esta web →</span>
+      </a></li>
+      <li><a class="gr-shop__card" href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746" target="_blank" rel="noopener noreferrer">
+        <span class="gr-shop__icon" aria-hidden="true">🏭</span>
+        <span class="gr-shop__name">Terrenos</span>
+        <span class="gr-shop__desc">Solar con nave industrial en Churra (Murcia).</span>
+        <span class="gr-shop__where">Wallapop ↗</span>
+      </a></li>
+      <li class="gr-shop__wide"><div class="gr-shop__card gr-shop__card--multi">
+        <span class="gr-shop__icon" aria-hidden="true">🌿</span>
+        <span class="gr-shop__name">Salud y bienestar</span>
+        <span class="gr-shop__desc">Complementos y batidos sin azúcares añadidos.</span>
+        <span class="gr-shop__links"><a href="suplemento-boost.html">Boost</a><a href="suplemento-fusion.html">Fusion</a><a href="suplemento-indigo.html">Indigo</a></span>
+      </div></li>
+      <li><a class="gr-shop__card" href="cuidado-piel.html">
+        <span class="gr-shop__icon" aria-hidden="true">🌹</span>
+        <span class="gr-shop__name">Cuidado de la piel</span>
+        <span class="gr-shop__desc">Cosmética con rosa mosqueta orgánica para tu rutina diaria.</span>
+        <span class="gr-shop__where">En esta web →</span>
+      </a></li>
+      <li><a class="gr-shop__card" href="nft/nft.html">
+        <span class="gr-shop__icon" aria-hidden="true">🖼️</span>
+        <span class="gr-shop__name">Tienda NFT</span>
+        <span class="gr-shop__desc">Mi colección de NFT con servicios incluidos.</span>
+        <span class="gr-shop__where">En esta web →</span>
+      </a></li>
+    </ul>
+    <div class="gr-shop__ask">
+      <p><strong>🔎 ¿Buscas algo que no ves?</strong> Pregúntame y te digo si lo tengo.</p>
+      <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20he%20visto%20tu%20web%20y%20busco%20algo%20en%20concreto%3A%20" target="_blank" rel="noopener noreferrer">💬 Preguntar por WhatsApp</a>
+    </div>
+  </section>
+
+  <section class="gr-section" aria-labelledby="gr-more">
+    <h2 id="gr-more">🚀 ¿Seguimos?</h2>
+    <p class="gr-section__lead">Si ya me has comprado, me encantaría saber qué tal te ha llegado. Y si todavía no, aquí tienes por dónde empezar:</p>
+    <ul class="gr-next">
+      <li>
+        <span class="gr-next__icon" aria-hidden="true">💬</span>
+        <h3>Cuéntame qué tal</h3>
+        <p>¿Te llegó bien? ¿Te gustó? Tu opinión me ayuda a mejorar cada envío.</p>
+        <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20he%20visto%20tu%20p%C3%A1gina%20de%20agradecimiento%20y%20quer%C3%ADa%20contarte%20qu%C3%A9%20tal%20me%20lleg%C3%B3%20mi%20pedido." target="_blank" rel="noopener noreferrer">Escribirme por WhatsApp</a>
+      </li>
+      <li>
+        <span class="gr-next__icon" aria-hidden="true">📚</span>
+        <h3>Aprende gratis</h3>
+        <p>Prompts, tips de marketing e ideas de negocio en el blog, pagados en parte con tus compras.</p>
+        <a class="button primary" href="blog.html">Ir al blog</a>
+      </li>
+      <li>
+        <span class="gr-next__icon" aria-hidden="true">🤝</span>
+        <h3>¿Tienes algo que vender?</h3>
+        <p>Si tienes algo de 200 € o más, o varias cosas que los sumen en un lote, te ayudo a venderlo.</p>
+        <a class="button primary" href="servicios-ayuda-vender.html">Te ayudo a vender</a>
+      </li>
+    </ul>
+    <div class="gr-review">
+      <div class="gr-review__text">
+        <p class="gr-review__stars" aria-hidden="true">⭐⭐⭐⭐⭐</p>
+        <h3>¿Te he ayudado? Cuéntalo en Google</h3>
+        <ul class="gr-review__cases">
+          <li><span aria-hidden="true">📦</span> <strong>¿Me has comprado?</strong> Cuéntame qué tal te llegó el pedido.</li>
+          <li><span aria-hidden="true">📚</span> <strong>¿Has aprendido algo?</strong> Un post del blog, un prompt, un consejo de marketing… dime si te sirvió.</li>
+        </ul>
+        <p>Solo te lleva un minuto y es la mejor forma de ayudarme: tu opinión sincera hace que otras personas se animen a confiar en mí y me ayuda a seguir creando contenido gratis.</p>
+        <a class="button primary" href="https://g.page/r/CZ5X5ANreR8xECE/review" target="_blank" rel="noopener noreferrer">⭐ Escribir mi reseña en Google</a>
+      </div>
+      <figure class="gr-review__qr">
+        <img src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/12/captura-de-pantalla-2026-12-07-200549.png" width="167" height="175" loading="lazy" decoding="async" alt="Código QR para dejar una reseña de Pacozom en Google">
+        <figcaption>📱 ¿Estás en el ordenador? Escanéalo con tu móvil</figcaption>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer (copiado de suplemento-boost.html para consistencia de redes) -->
+<footer class="footer">
+  <div class="container">
+    <div class="social-links footer-row" aria-label="Redes y página web de Pacozom">
+      <a class="social small-web web-left" href="paginahome.html" aria-label="Web Pacozom izquierda">
+        <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Pacozom" class="small-footer-logo" />
+      </a>
+      <div class="social-center">
+        <a class="social fb-center" href="https://www.facebook.com/profile.php?id=100093509592951" target="_blank" rel="noopener noreferrer" aria-label="Facebook Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 12C22 6.48 17.52 2 12 2S2 6.48 2 12c0 4.84 3.44 8.84 7.94 9.8v-6.93H7.9v-2.87h2.04V9.41c0-2.02 1.2-3.13 3.03-3.13.88 0 1.8.16 1.8.16v1.98h-1.01c-1 0-1.31.62-1.31 1.26v1.5h2.23l-.36 2.87h-1.87V21.8C18.56 20.84 22 16.84 22 12z" fill="#1877F2"/></svg>
+        </a>
+        <a class="social ig-center" href="https://www.instagram.com/pacozom/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919A118.66 118.66 0 0 1 12 2.163zm0 1.441c-3.143 0-3.505.012-4.73.068-2.79.128-3.975 1.31-4.103 4.103-.056 1.225-.068 1.586-.068 4.73s.012 3.505.068 4.73c.128 2.793 1.31 3.975 4.103 4.103 1.225.056 1.586.068 4.73.068 3.143 0 3.505-.012 4.73-.068 2.79-.128 3.975-1.31 4.103-4.103.056-1.225.068-1.586.068-4.73s-.012-3.505-.068-4.73c-.128-2.793-1.31-3.975-4.103-4.103-1.225-.056-1.586-.068-4.73-.068zm0 2.882a4.51 4.51 0 1 0 0 9.02 4.51 4.51 0 0 0 0-9.02zm0 7.538a3.028 3.028 0 1 1 0-6.056 3.028 3.028 0 0 1 0 6.056zm4.908-7.167a1.08 1.08 0 1 0 0-2.16 1.08 1.08 0 0 0 0 2.16z" fill="#E1306C"/></svg>
+        </a>
+        <a class="social" href="https://www.youtube.com/channel/UCYglOKrAM95nyPqcSDPjG0Q" target="_blank" rel="noopener noreferrer" aria-label="YouTube Pacozom"><i class="fa-brands fa-youtube" style="font-size:24px;color:#FF0000"></i></a>
+        <a class="social" href="https://www.tiktok.com/@pacozom" target="_blank" rel="noopener noreferrer" aria-label="TikTok Pacozom"><i class="fa-brands fa-tiktok" style="font-size:24px;color:#000;background:#fff;padding:5px;border-radius:5px"></i></a>
+        <a class="social" href="https://es.pinterest.com/pacovalverdepealver/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest Pacozom"><i class="fa-brands fa-pinterest" style="font-size:24px;color:#E60023"></i></a>
+        <a class="social x-center" href="https://x.com/ValverdePaco" target="_blank" rel="noopener noreferrer" aria-label="X Pacozom"><img src="images/x.png" alt="X Pacozom" class="x-icon"/></a>
+        <a class="social li-center" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Pacozom"><i class="fa-brands fa-linkedin" style="font-size:24px;color:#0077b5"></i></a>
+        <a class="social tg-center" href="https://t.me/Pacozom" target="_blank" rel="noopener noreferrer" aria-label="Telegram Pacozom"><i class="fa-brands fa-telegram" style="font-size:24px;color:#26A5E4" aria-hidden="true"></i></a>
+      </div>
+      <a class="social small-web web-right" href="paginahome.html" aria-label="Web Pacozom derecha"><img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" class="small-footer-logo"/></a>
+    </div>
+    <p>© 2026 Pacozom — Gracias por tu compra. Autor: Paco Valverde</p>
+  </div>
+</footer>
+
+<!-- MODAL DE CONTACTO (genérico de Pacozom; js/contact-direct-modal.js) -->
+<div id="contact-modal-backdrop" class="contact-modal-backdrop contact-modal-hidden" aria-hidden="true"></div>
+<div id="contact-modal-container" class="contact-modal-container contact-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+  <div class="contact-modal-box">
+    <button id="contact-modal-close" class="contact-modal-close" aria-label="Cerrar diálogo">×</button>
+    <div class="contact-modal-header">
+      <h2 id="contact-modal-title">¿Cómo puedo ayudarte?</h2>
+      <p>Cuéntame primero en qué puedo ayudarte, luego elige tu método de contacto preferido</p>
+    </div>
+    <div class="contact-form-section">
+      <div class="contact-service-field">
+        <label for="contact-service">¿En qué puedo ayudarte? <span class="required">*</span></label>
+        <select id="contact-service" class="contact-service-select" aria-label="Selecciona el tipo de servicio">
+          <option value="">-- Elige una opción --</option>
+          <option value="tienda-online">🛒 Tienda Online</option>
+          <option value="marketing-digital">📱 Marketing Digital</option>
+          <option value="mentoria">🎓 Mentoría y Consultoría</option>
+          <option value="cursos">📚 Cursos y Formación</option>
+          <option value="branding">🎨 Branding y Diseño</option>
+          <option value="seo">🔍 SEO y Posicionamiento</option>
+          <option value="redes-sociales">📲 Redes Sociales</option>
+          <option value="otro">💡 Otro (especificar en mensaje)</option>
+        </select>
+      </div>
+      <div class="contact-details-field">
+        <label for="contact-details">Cuéntame más (opcional)</label>
+        <textarea id="contact-details" class="contact-details-textarea" placeholder="Ejemplo: Quiero conseguir más clientes en Instagram..." maxlength="200" aria-label="Detalles adicionales"></textarea>
+        <span class="char-count"><span id="char-count">0</span>/200</span>
+      </div>
+    </div>
+    <div class="contact-options">
+      <button class="contact-option-btn" data-contact-method="whatsapp" aria-label="Contactar por WhatsApp">
+        <div class="contact-icon">💬</div>
+        <h3>💬 WhatsApp</h3>
+        <p>Chat rápido e inmediato</p>
+      </button>
+      <button class="contact-option-btn" data-contact-method="email" aria-label="Contactar por Email">
+        <div class="contact-icon">📧</div>
+        <h3>📧 Email</h3>
+        <p>Mensaje profesional con detalles</p>
+      </button>
+      <button class="contact-option-btn" data-contact-method="telegram" aria-label="Contactar por Telegram">
+        <div class="contact-icon">✈️</div>
+        <h3>✈️ Telegram</h3>
+        <p>Contacto privado y seguro</p>
+      </button>
+    </div>
+    <div id="contact-validation-msg" class="contact-validation-msg" aria-live="polite" aria-atomic="true"></div>
+    <div class="contact-modal-footer">
+      <p><strong>⏱️ Respuesta en 24h</strong></p>
+      <p>Estaré encantado de ayudarte</p>
+    </div>
+  </div>
+</div>
+
+<!-- VISOR AMPLIADO DE FOTOS (mismo script que vuelos-dron e impresion-3d) -->
+<div id="vuelos-dron-lightbox-modal" class="lightbox-modal" aria-hidden="true">
+  <div class="lightbox-modal__inner" role="dialog" aria-label="Visor de fotos de los paquetes enviados">
+    <button id="vuelos-dron-lightbox-close" class="lightbox-modal__close" aria-label="Cerrar galería">✕</button>
+    <button id="vuelos-dron-lightbox-zoom" class="lightbox-modal__zoom" type="button" aria-pressed="false">➕ Acercar</button>
+    <button id="vuelos-dron-lightbox-prev" class="lightbox-modal__nav lightbox-modal__prev" aria-label="Imagen anterior">❮</button>
+    <img id="vuelos-dron-lightbox-image" src="" alt="" class="lightbox-modal__image">
+    <button id="vuelos-dron-lightbox-next" class="lightbox-modal__nav lightbox-modal__next" aria-label="Siguiente imagen">❯</button>
+    <div class="lightbox-modal__counter">
+      <span id="vuelos-dron-lightbox-current">1</span> / <span id="vuelos-dron-lightbox-total">1</span>
+    </div>
+  </div>
+</div>
+
+  <!-- ===== MODAL DE COLABORACIONES ===== -->
+  <div id="collab-modal-backdrop" class="collab-modal-backdrop collab-modal-hidden" aria-hidden="true"></div>
+  <div id="collab-modal-container" class="collab-modal-container collab-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="collab-modal-title">
+    <div class="collab-modal-box">
+      <button id="collab-modal-close" class="collab-modal-close" aria-label="Cerrar diálogo">×</button>
+      <div class="collab-modal-header">
+        <h2 id="collab-modal-title">🤝 Colaboremos Juntos</h2>
+        <p>Cuéntame tu propuesta de colaboración y elige cómo quieres contactarme</p>
+      </div>
+      <div class="collab-form-section">
+        <div class="collab-type-field">
+          <label for="collab-type">Tipo de Colaboración <span class="required">*</span></label>
+          <select id="collab-type" class="collab-type-select" aria-label="Selecciona el tipo de colaboración">
+            <option value="">-- Elige una opción --</option>
+            <option value="podcast-entrevista">🎙️ Podcast/Entrevista</option>
+            <option value="affiliate-programa">💰 Programa Afiliado</option>
+            <option value="contenido-colaborativo">📝 Contenido Colaborativo</option>
+            <option value="alianza-estrategica">🏢 Alianza Estratégica</option>
+            <option value="evento-conferencia">🎤 Evento/Conferencia</option>
+            <option value="producto-conjunto">🛍️ Producto Conjunto</option>
+            <option value="otro-propuesta">✨ Otra Propuesta</option>
+          </select>
+        </div>
+        <div class="collab-details-field">
+          <label for="collab-details">Cuéntame más sobre tu propuesta (opcional)</label>
+          <textarea id="collab-details" class="collab-details-textarea" placeholder="Comparte los detalles de tu propuesta de colaboración..." maxlength="300" aria-label="Detalles de colaboración"></textarea>
+          <span class="char-count"><span id="collab-char-count">0</span>/300</span>
+        </div>
+      </div>
+      <div class="collab-options two-col">
+        <button class="collab-option-btn" data-collab-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="collab-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Mensaje rápido</p>
+        </button>
+        <button class="collab-option-btn" data-collab-method="email" aria-label="Contactar por Email">
+          <div class="collab-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Propuesta formal</p>
+        </button>
+        <button class="collab-option-btn" data-collab-method="telegram" aria-label="Contactar por Telegram">
+          <div class="collab-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Chat privado</p>
+        </button>
+      </div>
+      <div id="collab-validation-msg" class="collab-validation-msg" aria-live="polite" aria-atomic="true"></div>
+      <div class="collab-modal-footer">
+        <p><strong>⚡ Me encanta colaborar</strong></p>
+        <p>Exploremos oportunidades juntos para crear algo genial</p>
+      </div>
+    </div>
+  </div>
+
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/consulta-modal.js"></script>
+<script src="js/contact-direct-modal.js"></script>
+<script src="js/collab-modal.js"></script>
+<script src="js/venta-productos-modal.js"></script>
+<script src="js/vuelos-dron-lightbox.js"></script>
+<script>
+  /* Carrusel de paquetes: flechas, contador, pausa y avance automático suave
+     (se para al pasar el ratón, al tocarlo, con el teclado y si el sistema pide menos movimiento). */
+  (function () {
+    'use strict';
+    var root = document.querySelector('.gr-carousel');
+    if (!root) return;
+    var track = root.querySelector('.gr-track');
+    var slides = Array.prototype.slice.call(track.querySelectorAll('.gr-slide'));
+    var prev = root.querySelector('.gr-nav--prev');
+    var next = root.querySelector('.gr-nav--next');
+    var now = root.querySelector('.gr-count__now');
+    var pauseBtn = root.querySelector('.gr-pause');
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var paused = reduce, hover = false, timer = null;
+
+    function step() { return slides.length > 1 ? slides[1].offsetLeft - slides[0].offsetLeft : track.clientWidth; }
+    function index() { return Math.round(track.scrollLeft / step()); }
+    function atEnd() { return track.scrollLeft + track.clientWidth >= track.scrollWidth - 4; }
+    function go(dir) {
+      if (dir > 0 && atEnd()) { track.scrollTo({ left: 0 }); return; }
+      if (dir < 0 && track.scrollLeft <= 4) { track.scrollTo({ left: track.scrollWidth }); return; }
+      track.scrollBy({ left: dir * step() });
+    }
+    function update() { if (now) now.textContent = Math.min(slides.length, index() + 1); }
+    function setPaused(p) {
+      paused = p;
+      pauseBtn.setAttribute('aria-pressed', p ? 'true' : 'false');
+      pauseBtn.textContent = p ? '▶ Reanudar' : '⏸ Pausar';
+    }
+    function tick() { if (!paused && !hover && !document.hidden) go(1); }
+
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    pauseBtn.addEventListener('click', function () { setPaused(!paused); });
+    track.addEventListener('scroll', function () { window.requestAnimationFrame(update); }, { passive: true });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+    });
+    root.addEventListener('mouseenter', function () { hover = true; });
+    root.addEventListener('mouseleave', function () { hover = false; });
+    root.addEventListener('focusin', function () { hover = true; });
+    root.addEventListener('focusout', function () { hover = false; });
+    track.addEventListener('touchstart', function () { setPaused(true); }, { passive: true });
+
+    setPaused(paused);
+    update();
+    timer = setInterval(tick, 4000);
+  })();
+
+  /* Vídeo de YouTube: se carga solo al pulsar (más rápido y sin cookies hasta entonces) */
+  document.querySelectorAll('.gr-video__play[data-yt]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + a.getAttribute('data-yt') + '?autoplay=1&rel=0';
+      f.title = 'Cómo limpio la electrónica antes de venderla';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      f.allowFullscreen = true;
+      a.parentNode.replaceChild(f, a);
+      f.focus();
+    });
+  });
+</script>
+</body>
+</html>

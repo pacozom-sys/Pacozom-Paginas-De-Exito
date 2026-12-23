@@ -34,6 +34,47 @@
     .lightbox-modal__prev{left:16px}
     .lightbox-modal__next{right:16px}
     .lightbox-modal__counter{position:absolute; bottom:20px; left:50%; transform:translateX(-50%); background:rgba(0,0,0,0.6); color:#fff; padding:8px 12px; border-radius:4px; font-size:14px}
+    /* Zoom dentro del visor */
+    .lightbox-modal__image{cursor:zoom-in}
+    .lightbox-modal__zoom{position:absolute;top:20px;left:20px;z-index:10000;min-height:44px;padding:8px 14px;border:1px solid #e3d043;border-radius:10px;background:rgba(23,47,62,0.9);color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+    .lightbox-modal__zoom:focus-visible,.lightbox-modal__close:focus-visible,.lightbox-modal__nav:focus-visible{outline:3px solid #e3d043;outline-offset:3px}
+    .lightbox-modal.is-zoomed .lightbox-modal__inner{display:block;overflow:auto;-webkit-overflow-scrolling:touch}
+    .lightbox-modal.is-zoomed .lightbox-modal__image{max-width:none;max-height:none;width:auto;height:auto;margin:0 auto;display:block;cursor:zoom-out}
+    .lightbox-modal.is-zoomed .lightbox-modal__close,.lightbox-modal.is-zoomed .lightbox-modal__zoom,.lightbox-modal.is-zoomed .lightbox-modal__nav,.lightbox-modal.is-zoomed .lightbox-modal__counter{position:fixed}
+    /* Trabajos reales */
+    .dron-works__title{margin:22px 0 10px;color:#fff;font-size:19px}
+    .dron-works .vuelos-gallery{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .dron-works .vuelos-gallery__item img{height:220px}
+    @media(max-width:720px){ .dron-works .vuelos-gallery__item img{height:200px} }
+    .vuelos-gallery__item{margin:0}
+    .vuelos-gallery__item img:focus-visible{outline:3px solid #e3d043;outline-offset:3px}
+    .dron-works__tip{margin:22px 0 0;padding:14px 16px;border-radius:12px;background:#0f2430;border:1px solid rgba(227,208,67,0.35);color:#fff;line-height:1.6}
+    .dron-works__tip strong{color:#e3d043}
+    /* Idea de negocio */
+    .dron-idea{margin-top:18px;padding:24px;border:1px solid rgba(227,208,67,0.35)}
+    .dron-idea__grid{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:28px;align-items:start}
+    .dron-idea__poster{margin:0}
+    .dron-idea__poster img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 14px 36px rgba(0,0,0,0.35);cursor:zoom-in}
+    .dron-idea__poster img:focus-visible{outline:3px solid #e3d043;outline-offset:4px}
+    .dron-idea__poster figcaption{margin-top:8px;text-align:center;font-size:14px;color:rgba(255,255,255,0.75)}
+    .dron-idea__badge{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(227,208,67,0.15);border:1px solid rgba(227,208,67,0.5);color:#e3d043;font-weight:700;font-size:14px}
+    .dron-idea h2{margin:12px 0 10px;color:#e3d043;font-size:clamp(26px,3vw,36px);line-height:1.15}
+    .dron-idea h3{margin:22px 0 8px;color:#fff;font-size:19px}
+    .dron-idea p,.dron-idea li{color:#fff;font-size:16px;line-height:1.6}
+    .dron-idea__calc{margin:16px 0;padding:16px 18px;border-radius:12px;background:#0f2430;border:1px solid rgba(227,208,67,0.35)}
+    .dron-idea__calc-title{margin:0 0 8px;font-weight:800;color:#e3d043}
+    .dron-idea__calc ul{list-style:none;margin:0;padding:0}
+    .dron-idea__calc li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,0.15)}
+    .dron-idea__calc li strong{white-space:nowrap}
+    .dron-idea__calc li.dron-idea__total{border-bottom:0;font-size:18px}
+    .dron-idea__calc li.dron-idea__total strong{color:#e3d043}
+    .dron-idea__calc-note{margin:10px 0 0;font-size:14px !important;color:rgba(255,255,255,0.8) !important}
+    .dron-idea__list{margin:0;padding-left:20px}
+    .dron-idea__list li{margin-bottom:6px}
+    .dron-idea__disclaimer{margin-top:16px;font-size:14px !important;color:rgba(255,255,255,0.7) !important;font-style:italic}
+    .dron-idea .button{min-height:44px;white-space:normal}
+    @media(max-width:760px){ .dron-idea{padding:16px} .dron-idea__grid{grid-template-columns:1fr;gap:20px} .dron-idea__poster{max-width:420px;margin:0 auto} }
+    @media (prefers-reduced-motion: reduce){ .vuelos-gallery__item img{transition:none} }
     @media(max-width:720px){ .vuelos-hero{padding:20px} .vuelos-gallery img{height:180px} .lightbox-modal__nav{font-size:18px; padding:8px 12px} }
   </style>
 </head>
@@ -56,28 +97,29 @@
           <ul class="submenu" aria-label="submenu tienda online">
             <li><a href="https://es.wallapop.com/user/francov-473397259">Primera Mano</a></li>
             <li><a href="https://es.wallapop.com/user/franciscov-445021808">Segunda Mano</a></li>
-            <li><a href="https://es.wallapop.com/user/nuriab-470208504">Electrónica y Componentes</a></li>
+            <li><a href="https://es.wallapop.com/user/franv-483168789">Electrónica y Componentes</a></li>
+            <li><a href="detectores-metales.html">🧲 Detectores de metales</a></li>
             <li><a href="casas-prefabricadas.html">Casas Prefabricadas</a></li>
             <li><a href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746">Terrenos</a></li>
             <li class="has-submenu">
               <button class="submenu-trigger" aria-expanded="false">📚 Libros<span class="submenu-arrow">▼</span></button>
               <ul class="submenu" aria-label="submenu libros">
-                <li><a href="https://www.vinted.es/member/121968348-pacovalverde1987">📖 Libros de segunda mano</a></li>
+                <li><a href="https://www.vinted.es/member/3222495350" target="_blank" rel="noopener noreferrer">📖 Libros de segunda mano</a></li>
                 <li><a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02">📘 Mi libro - El Método Pacozom</a></li>
               </ul>
             </li>
             <li><a href="nft/nft.html">Tienda NFT</a></li>
-            <li><a href="https://pacozom.wordpress.com/cuidado-de-la-piel-productos-y-cremas/">Cuidado de la piel</a></li>
+            <li><a href="cuidado-piel.html">Cuidado de la piel</a></li>
             <li class="has-submenu">
               <button class="submenu-trigger" aria-expanded="false">Salud & Bienestar<span class="submenu-arrow">▼</span></button>
               <ul class="submenu" aria-label="submenu salud y bienestar">
-                <li><a href="https://healthyandhappyvalverde.wordpress.com/prueba-de-pagina/">Boots</a></li>
-                <li><a href="https://healthyandhappyvalverde.wordpress.com/super-suplemento-fusion-copiar/">Fusion</a></li>
-                <li><a href="https://healthyandhappyvalverde.wordpress.com/blog-2/">Indigo</a></li>
+                <li><a href="suplemento-boost.html">Boost</a></li>
+                <li><a href="suplemento-fusion.html">Fusion</a></li>
+                <li><a href="suplemento-indigo.html">Indigo</a></li>
               </ul>
             </li>
-            <li><a href="https://healthyandhappyvalverde.wordpress.com/home/">Zona Fitness</a></li>
-            <li><a href="#muebles">Muebles, Próximamente</a></li>
+            <li><a href="zona-fitness.html">Zona Fitness</a></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
           </ul>
         </li>
 
@@ -85,14 +127,14 @@
           <button class="submenu-trigger" aria-expanded="false">📚 Cursos<span class="submenu-arrow">▼</span></button>
           <ul class="submenu" aria-label="submenu cursos">
             <li><a href="cursos/cursos.html">Curso Marketing digital</a></li>
-            <li><a href="#">Inversión Segura en Criptomonedas, Próximamente</a></li>
-            <li><a href="#">Curso de Ventas, Próximamente</a></li>
-            <li><a href="#">Curso de Branding, Próximamente</a></li>
-            <li><a href="#chatgpt">Chat GPT, Próximamente</a></li>
-            <li><a href="#potcaster">Potcaster, próximamente</a></li>
-            <li><a href="#canva">Canva, Próximamente</a></li>
-            <li><a href="#woocommerce">Venta online, woocommerce, Próximamente</a></li>
-            <li><a href="#">Creador de Páginas Web, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Inversión Segura en Criptomonedas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Ventas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Branding, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Chat GPT, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Potcaster, próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Canva, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Venta online, woocommerce, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Creador de Páginas Web, Próximamente</a></li>
           </ul>
         </li>
 
@@ -100,16 +142,17 @@
           <button class="submenu-trigger" aria-expanded="false">🎯 Servicios<span class="submenu-arrow">▼</span></button>
           <ul class="submenu" aria-label="submenu servicios">
             <li><a href="servicios2.html">Nuestros Servicios</a></li>
-            <li><a href="servicios2.html">Nuestros Presupuestos</a></li>
+            <li><a href="servicios2.html#presupuesto">Nuestros Presupuestos</a></li>
             <li><a href="servicios-ayuda-vender.html">💰 Ayuda a Vender</a></li>
                 <li style="display: flex;"><a href="merchandising.html">🎁 Merchandising</a></li>
                 <li><a href="vuelos-dron.html">🚁 Vuelos con Dron</a></li>
-            <li><a href="#">Marketing Digital, Próximamente</a></li>
-            <li><a href="#">SEO, Próximamente</a></li>
-            <li><a href="#">Publicidad, Próximamente</a></li>
-            <li><a href="#">Gestión de Redes Sociales, Próximamente</a></li>
-            <li><a href="#">Email Marketing, Próximamente</a></li>
-            <li><a href="#">Branding, Próximamente</a></li>
+                <li><a href="impresion-3d.html">🖨️ Impresión 3D</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Marketing Digital, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">SEO, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Publicidad, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Gestión de Redes Sociales, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Email Marketing, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Branding, Próximamente</a></li>
           </ul>
         </li>
 
@@ -123,12 +166,14 @@
         <li class="has-submenu">
           <button class="submenu-trigger" aria-expanded="false">ℹ️ Sobre Nosotros<span class="submenu-arrow">▼</span></button>
           <ul class="submenu" aria-label="submenu sobre nosotros">
-            <li><a href="https://pacozom.wordpress.com/dondeestamosquienessomos/">¿Quiénes Somos?</a></li>
-            <li><a href="https://pacozom.wordpress.com/historia-manual-corporativo/">Historia</a></li>
-            <li><a href="https://pacozom.wordpress.com/historia-manual-corporativo/">Manual Corporativo</a></li>
+            <li><a href="quienes-somos.html">¿Quiénes Somos?</a></li>
+            <li><a href="quienes-somos.html#qs-historia">Historia</a></li>
+            <li><a href="manual-corporativo.html">Manual Corporativo</a></li>
             <li><button class="menu-collab-premium" data-open-collab-modal aria-label="Colaboraciones y sinergias con Paco" role="menuitem">🤝 Colaboraciones &amp; Sinergias</button></li>
-            <li><a href="https://healthyandhappyvalverde.wordpress.com/blog/">Donación Criptomonedas</a></li>
-            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Donación Comprando Afiliación</a></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
+            <li><a href="donaciones.html">💛 Donaciones</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808" target="_blank" rel="noopener noreferrer">🛍️ Donación Comprando Afiliación</a></li>
+            <li><a href="gracias.html">🙏 Gracias a mis clientes</a></li>
           </ul>
         </li>
 
@@ -137,7 +182,7 @@
           <ul class="submenu" aria-label="submenu contáctanos">
             <li><button class="menu-contact-premium" data-open-contact-modal aria-label="Contacto directo con Paco" role="menuitem">🚀 Contacto Directo</button></li>
             <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhPK91KPSCJB4-ZLhxTHnD9JTOB9YDy7W8Dfpz0TqrMXrUQ/viewform">📬 Newsletter</a></li>
-            <li><a href="#">📋 Formulario, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">📋 Formulario, Próximamente</a></li>
             <li><a href="https://t.me/+73RwEETHmWkyNzI0">💬 Grupo Telegram</a></li>
           </ul>
         </li>
@@ -194,6 +239,37 @@
     </div>
   </section>
 
+  <!-- TRABAJOS REALES por tipo de cliente. Miniatura ?w=600; data-full = versión grande para el visor. -->
+  <section class="card dron-works" style="margin-top:18px;padding:18px" aria-labelledby="dron-works-title">
+    <h2 id="dron-works-title" style="color:#e3d043">📍 Trabajos reales</h2>
+    <p style="color:#fff">Así se ve tu terreno, tu nave o tu inmueble desde el aire. Pulsa cualquier foto para verla en grande.</p>
+
+    <h3 class="dron-works__title">🌄 Fincas y terrenos rurales</h3>
+    <div class="vuelos-gallery">
+      <figure class="vuelos-gallery__item"><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-07-14-184915.png?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-07-14-184915.png?w=1600&amp;quality=80" alt="Vista aérea de una finca con monte bajo y pinos, un camino de tierra y bancales al fondo" loading="lazy" decoding="async"></figure>
+      <figure class="vuelos-gallery__item"><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-07-14-184729.png?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-07-14-184729.png?w=1600&amp;quality=80" alt="Toma aérea de un terreno rural con vegetación y una carretera que serpentea entre bancales" loading="lazy" decoding="async"></figure>
+      <figure class="vuelos-gallery__item"><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-07-14-184407.png?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-07-14-184407.png?w=1600&amp;quality=80" alt="Camino de tierra entre pinos visto desde el dron con luz de atardecer" loading="lazy" decoding="async"></figure>
+      <figure class="vuelos-gallery__item"><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-07-14-184213.png?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/captura-de-pantalla-2026-07-14-184213.png?w=1600&amp;quality=80" alt="Ladera con pinos y caminos vista desde el aire, ideal para mostrar los límites de una finca" loading="lazy" decoding="async"></figure>
+    </div>
+
+    <h3 class="dron-works__title">🏭 Solares, naves e inmuebles</h3>
+    <div class="vuelos-gallery">
+      <figure class="vuelos-gallery__item"><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/imagen-de-whatsapp-2025-09-18-a-las-17.52.53_228573e9.jpg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/imagen-de-whatsapp-2025-09-18-a-las-17.52.53_228573e9.jpg?w=1600&amp;quality=80" alt="Vista aérea de un solar urbano entre edificios y una calle con coches aparcados" loading="lazy" decoding="async"></figure>
+      <figure class="vuelos-gallery__item"><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/imagen-de-whatsapp-2025-09-18-a-las-17.52.53_496db4e7.jpg?crop=0,32,100,44&amp;w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/imagen-de-whatsapp-2025-09-18-a-las-17.52.53_496db4e7.jpg?crop=0,32,100,44&amp;w=1600&amp;quality=80" alt="Dos fotos aéreas de las cubiertas de una nave industrial y la calle de al lado" loading="lazy" decoding="async"></figure>
+      <figure class="vuelos-gallery__item"><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/imagen-de-whatsapp-2025-09-18-a-las-17.52.54_21acea23.jpg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/imagen-de-whatsapp-2025-09-18-a-las-17.52.54_21acea23.jpg?w=1600&amp;quality=80" alt="Cuatro fotos del interior de una nave industrial amplia, con vehículos y zona de almacén" loading="lazy" decoding="async"></figure>
+    </div>
+
+    <h3 class="dron-works__title">📐 Tomas a baja altura: espacio y escala</h3>
+    <div class="vuelos-gallery">
+      <figure class="vuelos-gallery__item"><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/dji_0054.jpg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/dji_0054.jpg?w=1600&amp;quality=80" alt="Explanada asfaltada vista desde el dron, con una persona en el centro para dar escala" loading="lazy" decoding="async"></figure>
+      <figure class="vuelos-gallery__item"><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/dji_0052.jpg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/dji_0052.jpg?w=1600&amp;quality=80" alt="Aparcamiento amplio rodeado de árboles visto desde poca altura, con una persona de pie" loading="lazy" decoding="async"></figure>
+      <figure class="vuelos-gallery__item"><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/dji_0037.jpg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/dji_0037.jpg?w=1600&amp;quality=80" alt="Terreno con vegetación junto a una nave, con montañas al fondo y una persona en primer plano" loading="lazy" decoding="async"></figure>
+      <figure class="vuelos-gallery__item"><img class="vuelos-dron-lightbox-trigger" tabindex="0" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/dji_0030.jpg?w=600&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/dji_0030.jpg?w=1600&amp;quality=80" alt="Parcela con árboles y un camino de tierra junto a una nave, vista desde el dron" loading="lazy" decoding="async"></figure>
+    </div>
+
+    <p class="dron-works__tip">💡 <strong>Tip de marketing:</strong> un anuncio de terreno, nave o casa con foto aérea se entiende de un vistazo: tamaño, accesos y entorno. Si vendes o alquilas, usa la toma aérea como primera foto del anuncio para que destaque entre los demás.</p>
+  </section>
+
   <section class="card" style="margin-top:18px;padding:18px">
     <h2 style="color:#e3d043">Servicios Incluidos</h2>
     <ul>
@@ -203,7 +279,67 @@
       <li>Inspección y mapeo de obra / terrenos</li>
       <li>Pilotos certificados y seguro de operación</li>
     </ul>
-    <p style="margin-top:12px;color:#fff">Precios desde €120 por sesión según alcance y localización. Consulta disponibilidad y tiempos de entrega.</p>
+    <p style="margin-top:12px;color:#fff">Precios desde 120 € por sesión según alcance y localización. Consulta disponibilidad y tiempos de entrega.</p>
+  </section>
+
+  <!-- IDEA DE NEGOCIO (contenido de valor). Las cifras son las del cartel: ejemplo orientativo, NO promesa de ingresos. -->
+  <section class="card dron-idea" aria-labelledby="dron-idea-title">
+    <div class="dron-idea__grid">
+      <figure class="dron-idea__poster">
+        <img class="vuelos-dron-lightbox-trigger" tabindex="0"
+             src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/anadir-un-titulo.png?w=700&amp;quality=80"
+             srcset="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/anadir-un-titulo.png?w=420&amp;quality=80 420w,
+                     https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/anadir-un-titulo.png?w=700&amp;quality=80 700w,
+                     https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/anadir-un-titulo.png?w=1000&amp;quality=80 1000w"
+             sizes="(max-width: 760px) 92vw, 420px"
+             data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/anadir-un-titulo.png?quality=80"
+             width="1414" height="2000" loading="lazy" decoding="async"
+             alt="Cartel 'Emprende con inteligencia': un dron sobrevolando la costa al atardecer. Compra un dron por 400 €, ofrece fotos y vídeos aéreos a turistas, bodas y negocios. Cobra 5 € por foto y 10 € por vídeo. Con 10 fotos y 2 vídeos al día, facturas 70 € diarios.">
+        <figcaption>Pulsa el cartel para verlo en grande.</figcaption>
+      </figure>
+
+      <div class="dron-idea__copy">
+        <span class="dron-idea__badge">💡 Idea de negocio</span>
+        <h2 id="dron-idea-title">Emprende con un dron</h2>
+        <p>Un dron puede ser mucho más que un hobby. Antes de lanzarte a cualquier negocio, lo primero es <strong>hacer números</strong>. Estas son las cuentas del ejemplo del cartel:</p>
+
+        <div class="dron-idea__calc" role="group" aria-label="Cuentas del ejemplo">
+          <p class="dron-idea__calc-title">🧮 Las cuentas del ejemplo</p>
+          <ul>
+            <li><span>Inversión inicial (dron)</span><strong>400 €</strong></li>
+            <li><span>10 fotos × 5 €</span><strong>50 €</strong></li>
+            <li><span>2 vídeos × 10 €</span><strong>20 €</strong></li>
+            <li class="dron-idea__total"><span>Facturación de un día</span><strong>70 €</strong></li>
+          </ul>
+          <p class="dron-idea__calc-note">Facturar no es ganar: a esos 70 € tendrías que restar impuestos, la cuota de autónomo, el seguro, los desplazamientos y tu tiempo de edición. Haz siempre las cuentas con tus gastos reales.</p>
+        </div>
+
+        <h3>🎯 Clave de marketing: ve donde están tus clientes</h3>
+        <ul class="dron-idea__list">
+          <li><strong>Turistas:</strong> miradores, calas y puntos con vistas, donde la gente ya quiere un recuerdo especial.</li>
+          <li><strong>Bodas y eventos:</strong> colabora con fotógrafos, fincas y wedding planners; ellos ya tienen los clientes.</li>
+          <li><strong>Negocios:</strong> hoteles, casas rurales, restaurantes e inmobiliarias necesitan imágenes que destaquen.</li>
+          <li><strong>Crea packs:</strong> por ejemplo, fotos + un vídeo corto a un precio cerrado. Al cliente le resulta más fácil decir que sí y tú subes el valor de cada venta.</li>
+          <li><strong>Tu escaparate son las redes:</strong> sube tus mejores tomas a Instagram y TikTok; cada vídeo es publicidad gratuita.</li>
+        </ul>
+
+        <h3>⚖️ Antes de empezar (en España)</h3>
+        <ul class="dron-idea__list">
+          <li>Regístrate como operador de drones en <a href="https://www.seguridadaerea.gob.es/" target="_blank" rel="noopener noreferrer">AESA</a> y obtén la formación de piloto que corresponda a tu dron.</li>
+          <li>Contrata un seguro de responsabilidad civil.</li>
+          <li>Consulta antes de cada vuelo si la zona está permitida (por ejemplo, con la app ENAIRE Drones).</li>
+          <li>No vueles sobre grupos de personas: en bodas o playas llenas, infórmate bien de lo que exige la normativa.</li>
+          <li>Respeta la privacidad y pide permiso para grabar a personas o propiedades privadas.</li>
+          <li>Para cobrar, date de alta como autónomo o factura de forma legal.</li>
+        </ul>
+
+        <p class="dron-idea__disclaimer">Ejemplo orientativo: los precios y la demanda dependen de tu zona, de la temporada y de tu trabajo. No es una promesa de ingresos.</p>
+
+        <div class="vuelos-actions" style="justify-content:flex-start">
+          <button class="button primary" data-open-contact-modal data-contact-service="vuelos-dron">¿Prefieres que lo grabe yo? Pide presupuesto</button>
+        </div>
+      </div>
+    </div>
   </section>
 </main>
 
@@ -226,6 +362,7 @@
         <a class="social" href="https://es.pinterest.com/pacovalverdepealver/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest Pacozom"><i class="fa-brands fa-pinterest" style="font-size:24px;color:#E60023"></i></a>
         <a class="social x-center" href="https://x.com/ValverdePaco" target="_blank" rel="noopener noreferrer" aria-label="X Pacozom"><img src="images/x.png" alt="X Pacozom" class="x-icon"/></a>
         <a class="social li-center" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Pacozom"><i class="fa-brands fa-linkedin" style="font-size:24px;color:#0077b5"></i></a>
+        <a class="social tg-center" href="https://t.me/Pacozom" target="_blank" rel="noopener noreferrer" aria-label="Telegram Pacozom"><i class="fa-brands fa-telegram" style="font-size:24px;color:#26A5E4" aria-hidden="true"></i></a>
       </div>
       <a class="social small-web web-right" href="paginahome.html" aria-label="Web Pacozom derecha"><img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" class="small-footer-logo"/></a>
     </div>
@@ -310,6 +447,7 @@
 <div id="vuelos-dron-lightbox-modal" class="lightbox-modal" aria-hidden="true">
   <div class="lightbox-modal__inner" role="dialog" aria-label="Visualizador de imágenes de vuelos con dron">
     <button id="vuelos-dron-lightbox-close" class="lightbox-modal__close" aria-label="Cerrar galería">✕</button>
+    <button id="vuelos-dron-lightbox-zoom" class="lightbox-modal__zoom" type="button" aria-pressed="false">➕ Acercar</button>
     <button id="vuelos-dron-lightbox-prev" class="lightbox-modal__nav lightbox-modal__prev" aria-label="Imagen anterior">❮</button>
     <img id="vuelos-dron-lightbox-image" src="" alt="" class="lightbox-modal__image">
     <button id="vuelos-dron-lightbox-next" class="lightbox-modal__nav lightbox-modal__next" aria-label="Siguiente imagen">❯</button>
@@ -320,6 +458,79 @@
 </div>
 
 <!-- Scripts necesarios para modal y funcionalidad -->
+  <!-- ===== MODAL DE COLABORACIONES ===== -->
+  <div id="collab-modal-backdrop" class="collab-modal-backdrop collab-modal-hidden" aria-hidden="true"></div>
+  <div id="collab-modal-container" class="collab-modal-container collab-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="collab-modal-title">
+    <div class="collab-modal-box">
+      <!-- Botón cerrar -->
+      <button id="collab-modal-close" class="collab-modal-close" aria-label="Cerrar diálogo">×</button>
+
+      <!-- Header -->
+      <div class="collab-modal-header">
+        <h2 id="collab-modal-title">🤝 Colaboremos Juntos</h2>
+        <p>Cuéntame tu propuesta de colaboración y elige cómo quieres contactarme</p>
+      </div>
+
+      <!-- Formulario -->
+      <div class="collab-form-section">
+        <!-- Campo de tipo de colaboración -->
+        <div class="collab-type-field">
+          <label for="collab-type">Tipo de Colaboración <span class="required">*</span></label>
+          <select id="collab-type" class="collab-type-select" aria-label="Selecciona el tipo de colaboración">
+            <option value="">-- Elige una opción --</option>
+            <option value="podcast-entrevista">🎙️ Podcast/Entrevista</option>
+            <option value="affiliate-programa">💰 Programa Afiliado</option>
+            <option value="contenido-colaborativo">📝 Contenido Colaborativo</option>
+            <option value="alianza-estrategica">🏢 Alianza Estratégica</option>
+            <option value="evento-conferencia">🎤 Evento/Conferencia</option>
+            <option value="producto-conjunto">🛍️ Producto Conjunto</option>
+            <option value="otro-propuesta">✨ Otra Propuesta</option>
+          </select>
+        </div>
+
+        <!-- Campo de detalles -->
+        <div class="collab-details-field">
+          <label for="collab-details">Cuéntame más sobre tu propuesta (opcional)</label>
+          <textarea id="collab-details" class="collab-details-textarea" placeholder="Comparte los detalles de tu propuesta de colaboración..." maxlength="300" aria-label="Detalles de colaboración"></textarea>
+          <span class="char-count"><span id="collab-char-count">0</span>/300</span>
+        </div>
+      </div>
+
+      <!-- Opciones de contacto -->
+      <div class="collab-options two-col">
+        <!-- WhatsApp -->
+        <button class="collab-option-btn" data-collab-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="collab-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Mensaje rápido</p>
+        </button>
+
+        <!-- Email -->
+        <button class="collab-option-btn" data-collab-method="email" aria-label="Contactar por Email">
+          <div class="collab-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Propuesta formal</p>
+        </button>
+
+        <!-- Telegram -->
+        <button class="collab-option-btn" data-collab-method="telegram" aria-label="Contactar por Telegram">
+          <div class="collab-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Chat privado</p>
+        </button>
+      </div>
+
+      <!-- Mensaje de validación -->
+      <div id="collab-validation-msg" class="collab-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Footer con info -->
+      <div class="collab-modal-footer">
+        <p><strong>⚡ Me encanta colaborar</strong></p>
+        <p>Exploremos oportunidades juntos para crear algo genial</p>
+      </div>
+    </div>
+  </div>
+
 <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 <script src="js/script.js"></script>
 <script src="js/consulta-modal.js"></script>

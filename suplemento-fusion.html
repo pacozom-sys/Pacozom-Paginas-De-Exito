@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Batido Fusion de B:HIP: proteína en sobres — Healthy &amp; Happy</title>
+  <meta name="description" content="Batido Fusion de B:HIP Europe: proteína de suero y guisante, fibra, vitaminas y probióticos, sin azúcares añadidos. Chocolate, vainilla y fresa-ruibarbo. 55 € la caja de 15 sobres. Bajo pedido.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/consulta-modal.css">
+  <link rel="stylesheet" href="css/contact-direct-modal.css">
+  <link rel="stylesheet" href="css/collab-modal.css">
+  <link rel="stylesheet" href="css/venta-productos-modal.css">
+  <link rel="stylesheet" href="css/select-styles.css">
+  <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- Estilos propios de esta página (prefijo cp- = cuidado de la piel; misma base que detectores-metales.html) -->
+  <style>
+    body{background:#172f3e;color:#fff;font-family:Arial, Helvetica, sans-serif;margin:0;padding:18px}
+    a{color:#e3d043}
+    :focus-visible{outline:3px solid #e3d043;outline-offset:3px}
+
+    /* Cabecera */
+    .cp-hero{padding:34px 0 10px;color:#fff}
+    .cp-hero__grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);gap:32px;align-items:center}
+    .cp-hero__brand{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+    .cp-hero__brand img{width:72px;height:72px;object-fit:contain;border-radius:10px}
+    .cp-badge{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(227,208,67,0.15);border:1px solid rgba(227,208,67,0.5);color:#e3d043;font-weight:700;font-size:14px}
+    .cp-hero h1{margin:10px 0 12px;font-size:clamp(32px,4.4vw,52px);line-height:1.1;color:#fff}
+    .cp-hero h1 span{color:#e3d043}
+    .cp-hero__lead{margin:0 0 14px;font-size:clamp(17px,1.6vw,20px);line-height:1.6;color:rgba(255,255,255,0.9)}
+    .cp-pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+    .cp-pills li{padding:5px 12px;border-radius:999px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.14);font-size:14px;font-weight:700}
+    .cp-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+    .cp-actions .button{min-height:44px;white-space:normal;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+    .cp-chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 4px;padding:0;list-style:none}
+    .cp-chips a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;background:#0f2430;border:1px solid rgba(227,208,67,0.35);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+    .cp-chips a:hover{background:rgba(227,208,67,0.15)}
+    .cp-hero__photo{margin:0}
+    .cp-hero__photo img{display:block;width:100%;height:auto;border-radius:18px;background:#fff;border:1px solid rgba(227,208,67,0.35);box-shadow:0 20px 50px rgba(0,0,0,0.35);cursor:zoom-in}
+    .cp-hero__photo figcaption{margin-top:8px;font-size:14px;text-align:center;color:rgba(255,255,255,0.75)}
+
+    /* Secciones */
+    main.cp-main{padding:18px 36px 28px}
+    .cp-section{margin-top:18px;padding:22px;scroll-margin-top:90px}
+    .cp-section h2{margin:0 0 8px;color:#e3d043;font-size:clamp(24px,2.6vw,32px);line-height:1.2}
+    .cp-section > p,.cp-section li{color:#fff;font-size:16px;line-height:1.6}
+
+    /* Tarjetas de producto (una foto; al pulsarla, el visor pasa solo las fotos de ese producto) */
+    .cp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}
+    .cp-product{display:flex;flex-direction:column;border-radius:16px;background:#0f2430;border:1px solid rgba(227,208,67,0.28);overflow:hidden;scroll-margin-top:90px;transition:border-color .2s,box-shadow .2s}
+    .cp-product:hover{border-color:rgba(227,208,67,0.7);box-shadow:0 14px 34px rgba(0,0,0,0.35)}
+    .cp-product__media{position:relative;background:#fff;overflow:hidden}
+    .cp-product__media > img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;cursor:zoom-in;transition:transform .3s}
+    .cp-product:hover .cp-product__media > img{transform:scale(1.04)}
+    .cp-product__more-imgs{display:none}
+    .cp-product__count{position:absolute;right:8px;bottom:8px;margin:0;padding:4px 10px;border-radius:999px;background:rgba(15,36,48,0.9);color:#fff;font-size:12px;font-weight:800;pointer-events:none}
+    .cp-product__order{position:absolute;left:8px;bottom:8px;margin:0;padding:4px 10px;border-radius:999px;background:rgba(15,36,48,0.9);color:#e3d043;font-size:12px;font-weight:800;pointer-events:none}
+    .cp-product__price{position:absolute;left:8px;top:8px;margin:0;padding:5px 12px;border-radius:999px;background:#e3d043;color:#172f3e;font-size:15px;font-weight:900;pointer-events:none}
+    .cp-product__info{display:flex;flex-direction:column;flex:1;padding:14px}
+    .cp-product__tag{align-self:flex-start;padding:3px 10px;border-radius:999px;background:rgba(227,208,67,0.15);border:1px solid rgba(227,208,67,0.45);color:#e3d043;font-weight:800;font-size:12px}
+    .cp-product h3{margin:8px 0 2px;font-size:18px;line-height:1.25;color:#fff}
+    .cp-product__en{margin:0 0 8px;font-size:13px;color:rgba(255,255,255,0.6);font-style:italic}
+    .cp-product__info > p.cp-product__desc{margin:0 0 10px;font-size:14.5px;line-height:1.55;color:rgba(255,255,255,0.9)}
+    .cp-more{margin:auto 0 10px;border-radius:10px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08)}
+    .cp-more summary{min-height:44px;display:flex;align-items:center;padding:8px 12px;cursor:pointer;font-weight:800;color:#e3d043;font-size:14px;list-style:none}
+    .cp-more summary::-webkit-details-marker{display:none}
+    .cp-more summary::before{content:"＋";margin-right:8px;font-weight:900}
+    .cp-more[open] summary::before{content:"－"}
+    .cp-more > div{padding:0 12px 10px;font-size:14px;line-height:1.55}
+    .cp-more h4{margin:6px 0 4px;color:#e3d043;font-size:14px}
+    .cp-more ul{margin:0 0 6px;padding-left:18px}
+    .cp-more li{font-size:14px !important;line-height:1.5 !important}
+    .cp-more p{margin:0 0 6px}
+    .cp-product .cp-actions{gap:8px}
+    .cp-product .cp-actions .button{flex:1 1 100%;font-size:13px;padding-left:10px;padding-right:10px}
+
+    /* Rutina */
+    .cp-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0 0;padding:0;list-style:none;counter-reset:paso}
+    .cp-steps li{position:relative;padding:58px 14px 16px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.08);counter-increment:paso;font-size:15px !important}
+    .cp-steps li::before{content:counter(paso);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:#e3d043;color:#172f3e;font-weight:900;display:flex;align-items:center;justify-content:center}
+    .cp-steps strong{display:block;color:#e3d043;margin-bottom:2px}
+    .cp-steps a{font-weight:700}
+
+    /* Guía rápida */
+    .cp-guide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+    .cp-guide a{display:block;padding:14px 16px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.08);color:#fff;text-decoration:none;line-height:1.5}
+    .cp-guide a:hover{border-color:#e3d043}
+    .cp-guide strong{display:block;color:#e3d043;margin-bottom:2px}
+
+    /* Plegables */
+    .cp-fold > summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-radius:12px}
+    .cp-fold > summary::-webkit-details-marker{display:none}
+    .cp-fold > summary:focus-visible{outline:3px solid #e3d043;outline-offset:6px}
+    .cp-fold__text{flex:1 1 260px}
+    .cp-fold > summary h2{margin:0 0 4px}
+    .cp-fold__sub{display:block;color:rgba(255,255,255,0.8);font-size:15px}
+    .cp-fold__hint{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid #e3d043;background:#0f2430;color:#e3d043;font-weight:800;font-size:15px}
+    .cp-fold__hint::before{content:"＋ Ver"}
+    .cp-fold[open] > summary .cp-fold__hint::before{content:"－ Ocultar"}
+    .cp-fold > summary:hover .cp-fold__hint{background:rgba(227,208,67,0.15)}
+    .cp-fold[open] > summary{margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,0.1)}
+    .cp-fold > p{color:#fff;line-height:1.6;font-size:16px}
+
+    /* Catálogo */
+    .cp-catalog{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:12px}
+    .cp-catalog figure{margin:0}
+    .cp-catalog img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:top;background:#fff;border-radius:10px;cursor:zoom-in}
+    .cp-catalog figcaption{margin-top:6px;text-align:center;font-size:13px;color:rgba(255,255,255,0.8)}
+
+    /* Sobre la marca */
+    .cp-about{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:24px;align-items:center}
+    .cp-about img{display:block;width:100%;height:auto;border-radius:14px;cursor:zoom-in}
+    .cp-list{margin:8px 0 0;padding-left:0;list-style:none}
+    .cp-list li{position:relative;padding:4px 0 4px 26px}
+    .cp-list li::before{content:"✔";position:absolute;left:2px;color:#e3d043;font-weight:900}
+
+    /* Preguntas */
+    .cp-faq details:not(.cp-fold){margin-top:10px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.08)}
+    .cp-faq details:not(.cp-fold) > summary{min-height:44px;padding:12px 16px;cursor:pointer;font-weight:700;color:#fff;list-style-position:inside}
+    .cp-faq details:not(.cp-fold)[open] > summary{color:#e3d043}
+    .cp-faq details:not(.cp-fold) > p{margin:0;padding:0 16px 14px;line-height:1.6}
+
+    .cp-note{margin-top:16px;padding:12px 16px;border-radius:12px;background:rgba(227,208,67,0.08);border-left:4px solid #e3d043;font-size:14px;line-height:1.6}
+    .cp-final{text-align:center}
+    .cp-final .cp-actions{justify-content:center;margin-top:14px}
+
+    /* Visor ampliado (mismo patrón que vuelos-dron) */
+    .lightbox-modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px}
+    .lightbox-modal[aria-hidden="true"]{display:none}
+    .lightbox-modal__inner{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+    .lightbox-modal__image{max-width:90%;max-height:85%;object-fit:contain;cursor:zoom-in}
+    .lightbox-modal__close{position:absolute;top:20px;right:20px;background:none;border:none;font-size:32px;color:#fff;cursor:pointer;z-index:10000;min-width:44px;min-height:44px}
+    .lightbox-modal__nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.2);border:none;color:#fff;font-size:24px;cursor:pointer;padding:12px 16px;border-radius:4px;min-width:44px;min-height:44px}
+    .lightbox-modal__prev{left:16px}
+    .lightbox-modal__next{right:16px}
+    .lightbox-modal__counter{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,0.6);color:#fff;padding:8px 12px;border-radius:4px;font-size:14px}
+    .lightbox-modal__zoom{position:absolute;top:20px;left:20px;z-index:10000;min-height:44px;padding:8px 14px;border:1px solid #e3d043;border-radius:10px;background:rgba(23,47,62,0.9);color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+    .lightbox-modal.is-zoomed .lightbox-modal__inner{display:block;overflow:auto;-webkit-overflow-scrolling:touch}
+    .lightbox-modal.is-zoomed .lightbox-modal__image{max-width:none;max-height:none;width:auto;height:auto;margin:0 auto;display:block;cursor:zoom-out}
+    .lightbox-modal.is-zoomed .lightbox-modal__close,.lightbox-modal.is-zoomed .lightbox-modal__zoom,.lightbox-modal.is-zoomed .lightbox-modal__nav,.lightbox-modal.is-zoomed .lightbox-modal__counter{position:fixed}
+
+    @media(max-width:1100px){ .cp-grid{grid-template-columns:repeat(2,minmax(0,1fr))} .cp-steps{grid-template-columns:repeat(2,minmax(0,1fr))} .cp-catalog{grid-template-columns:repeat(3,minmax(0,1fr))} }
+    @media(max-width:860px){ .cp-hero__grid,.cp-about{grid-template-columns:1fr;gap:22px} .cp-hero__photo,.cp-about figure{max-width:440px;margin:0 auto} .cp-guide{grid-template-columns:1fr 1fr} }
+    @media(max-width:720px){
+      body{padding:12px}
+      main.cp-main{padding:12px 0 20px}
+      .cp-section{padding:16px}
+      .cp-actions .button{width:100%}
+      .cp-steps,.cp-guide{grid-template-columns:1fr}
+      .cp-catalog{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .lightbox-modal__nav{font-size:18px;padding:8px 12px}
+    }
+    @media(max-width:520px){ .cp-grid{grid-template-columns:1fr} }
+    @media (prefers-reduced-motion: reduce){ .cp-product,.cp-product__media > img{transition:none} .cp-product:hover .cp-product__media > img{transform:none} }
+/* Extras para las páginas de suplementos B:HIP (Boost, Fusion, Indigo) */
+    .cp-badge--hh{background:rgba(255,107,107,0.14);border-color:rgba(255,107,107,0.55);color:#ff8a8a}
+    .cp-hero__price{margin:0 0 18px;font-size:16px;color:rgba(255,255,255,0.85)}
+    .cp-hero__ship{margin:-8px 0 18px;font-size:15px;color:rgba(255,255,255,0.85)}
+    .cp-hero__ship strong{color:#e3d043}
+    .cp-hero__price span{display:inline-block;margin-right:6px;padding:4px 14px;border-radius:999px;background:#e3d043;color:#172f3e;font-weight:900;font-size:22px}
+    .cp-sub{margin:22px 0 8px;color:#e3d043;font-size:19px}
+    .cp-guide--static > div{padding:14px 16px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.08);line-height:1.5}
+    .cp-guide--static strong{display:block;color:#e3d043;margin-bottom:2px}
+    .cp-two{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:24px;align-items:start}
+    .cp-table-wrap{overflow-x:auto;border-radius:12px;border:1px solid rgba(255,255,255,0.1)}
+    .cp-table{width:100%;border-collapse:collapse;font-size:15px;background:#0f2430}
+    .cp-table th,.cp-table td{padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.08)}
+    .cp-table thead th{color:#e3d043;font-size:13px;background:rgba(227,208,67,0.08)}
+    .cp-table tbody th{color:#fff}
+    .cp-table tbody tr:last-child th,.cp-table tbody tr:last-child td{border-bottom:0}
+    .cp-small{margin:8px 0 0;font-size:13px;color:rgba(255,255,255,0.7)}
+    .cp-steps--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .cp-warn{margin-top:16px;padding:14px 16px;border-radius:12px;background:rgba(255,107,107,0.08);border:1px solid rgba(255,107,107,0.4)}
+    .cp-warn p{margin:0;line-height:1.6}
+    .cp-warn p + p{margin-top:6px}
+    .cp-combo{max-width:520px;margin:18px auto 0}
+    .cp-combo img{display:block;width:100%;height:auto;border-radius:14px;background:#fff;cursor:zoom-in}
+    .cp-combo figcaption{margin-top:6px;text-align:center;font-size:13px;color:rgba(255,255,255,0.75)}
+    @media(max-width:860px){ .cp-two{grid-template-columns:1fr} }
+    @media(max-width:720px){ .cp-steps--3{grid-template-columns:1fr} }
+    .hh-link{color:#ff6b6b;font-weight:700;text-decoration-color:rgba(255,107,107,0.6);text-underline-offset:3px}
+    .hh-link:hover{color:#ff8a8a}
+  </style></head>
+<body>
+<!-- Header (copiado de impresion-3d.html para mantener consistencia) -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <button class="menu-toggle-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <nav id="main-menu" class="main-menu" aria-hidden="true" role="navigation">
+      <button class="menu-close" aria-label="Cerrar menú">✕</button>
+      <ul class="menu-list">
+        <li><a href="paginahome.html">🏠 Home</a></li>
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🛒 Tienda Online<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu tienda online">
+            <li><a href="https://es.wallapop.com/user/francov-473397259">Primera Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Segunda Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franv-483168789">Electrónica y Componentes</a></li>
+            <li><a href="detectores-metales.html">🧲 Detectores de metales</a></li>
+            <li><a href="casas-prefabricadas.html">Casas Prefabricadas</a></li>
+            <li><a href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746">Terrenos</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">📚 Libros<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu libros">
+                <li><a href="https://www.vinted.es/member/3222495350" target="_blank" rel="noopener noreferrer">📖 Libros de segunda mano</a></li>
+                <li><a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02">📘 Mi libro - El Método Pacozom</a></li>
+              </ul>
+            </li>
+            <li><a href="nft/nft.html">Tienda NFT</a></li>
+            <li><a href="cuidado-piel.html">Cuidado de la piel</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">Salud & Bienestar<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu salud y bienestar">
+                <li><a href="suplemento-boost.html">Boost</a></li>
+                <li><a href="suplemento-fusion.html" aria-current="page">Fusion</a></li>
+                <li><a href="suplemento-indigo.html">Indigo</a></li>
+              </ul>
+            </li>
+            <li><a href="zona-fitness.html">Zona Fitness</a></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📚 Cursos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu cursos">
+            <li><a href="cursos/cursos.html">Curso Marketing digital</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Inversión Segura en Criptomonedas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Ventas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Branding, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Chat GPT, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Potcaster, próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Canva, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Venta online, woocommerce, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Creador de Páginas Web, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🎯 Servicios<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu servicios">
+            <li><a href="servicios2.html">Nuestros Servicios</a></li>
+            <li><a href="servicios2.html#presupuesto">Nuestros Presupuestos</a></li>
+            <li><a href="servicios-ayuda-vender.html">💰 Ayuda a Vender</a></li>
+                <li style="display: flex;"><a href="merchandising.html">🎁 Merchandising</a></li>
+                <li><a href="vuelos-dron.html">🚁 Vuelos con Dron</a></li>
+                <li><a href="impresion-3d.html">🖨️ Impresión 3D</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Marketing Digital, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">SEO, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Publicidad, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Gestión de Redes Sociales, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Email Marketing, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Branding, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📖 Blog<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu blog">
+            <li><a href="blog.html">Blog Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">ℹ️ Sobre Nosotros<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu sobre nosotros">
+            <li><a href="quienes-somos.html">¿Quiénes Somos?</a></li>
+            <li><a href="quienes-somos.html#qs-historia">Historia</a></li>
+            <li><a href="manual-corporativo.html">Manual Corporativo</a></li>
+            <li><button class="menu-collab-premium" data-open-collab-modal aria-label="Colaboraciones y sinergias con Paco" role="menuitem">🤝 Colaboraciones &amp; Sinergias</button></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
+            <li><a href="donaciones.html">💛 Donaciones</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808" target="_blank" rel="noopener noreferrer">🛍️ Donación Comprando Afiliación</a></li>
+            <li><a href="gracias.html">🙏 Gracias a mis clientes</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📞 Contáctanos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu contáctanos">
+            <li><button class="menu-contact-premium" data-open-contact-modal aria-label="Contacto directo con Paco" role="menuitem">🚀 Contacto Directo</button></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhPK91KPSCJB4-ZLhxTHnD9JTOB9YDy7W8Dfpz0TqrMXrUQ/viewform">📬 Newsletter</a></li>
+            <li><a class="menu-soon" aria-disabled="true">📋 Formulario, Próximamente</a></li>
+            <li><a href="https://t.me/+73RwEETHmWkyNzI0">💬 Grupo Telegram</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="menu-overlay" aria-hidden="true"></div>
+  </div>
+</header>
+
+<!--
+  PÁGINA BATIDO FUSION (B:HIP Europe) — marca Healthy & Happy Valverde
+  - Fotos alojadas en healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/ (las mismas de la página antigua).
+  - Precio 55 € (imagen de precios del autor). Bajo pedido, como Boost.
+  - Se han quitado: las 4 fotos de "antes y después" (63 kg y bikini) y las frases de "dieta de pérdida de peso".
+    Las declaraciones de sustitución de comidas para control de peso solo se pueden usar si el producto cumple requisitos legales de composición.
+  - [REVISAR] Características nutricionales: la página antigua no indica si son por ración o por 100 g; se ponen tal cual del catálogo.
+  - [REVISAR] Modo de preparación (agua o leche, cantidad): no figura en la página antigua; se pone una indicación general.
+-->
+<section class="cp-hero" aria-labelledby="cp-title">
+  <div class="container">
+    <div class="cp-hero__grid">
+      <div>
+        <div class="cp-hero__brand">
+          <img src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-125623.png?w=200" alt="Healthy &amp; Happy Valverde" width="72" height="72" style="background:#fff;object-fit:cover">
+          <span class="cp-badge cp-badge--hh">❤️ Healthy &amp; Happy · Salud y bienestar</span>
+        </div>
+        <h1 id="cp-title">Fusion: <span>tu batido completo y con proteína</span></h1>
+        <p class="cp-hero__lead">Batido de B:HIP Europe con proteína de suero de leche y de guisante, fibra, vitaminas, minerales y probióticos. En sobres individuales, fácil de preparar y de llevar a cualquier parte. Sin azúcares añadidos.</p>
+        <ul class="cp-pills" aria-label="Características">
+          <li>🥤 15 sobres por caja</li>
+          <li>💪 Rico en proteína</li>
+          <li>🍬 Sin azúcares añadidos</li>
+          <li>🦠 Con probióticos BB-12®</li>
+          <li>📦 Bajo pedido</li>
+        </ul>
+        <p class="cp-hero__price"><span>55 €</span> la caja de 15 sobres</p>
+        <p class="cp-hero__ship">🍫 <strong>3 sabores:</strong> chocolate, vainilla y fresa-ruibarbo. 📦 <strong>Bajo pedido:</strong> te llega en una semana aproximadamente.</p>
+        <div class="cp-actions">
+          <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesa%20el%20batido%20Fusion%20de%20B%3AHIP%20(55%20%E2%82%AC).%20%C2%BFMe%20lo%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer">Pídelo por WhatsApp</a>
+          <a class="button outline" href="#fu-contiene">Qué contiene</a>
+        </div>
+        <ul class="cp-chips" aria-label="Ir a una sección">
+          <li><a href="#fu-por-que">✨ Por qué Fusion</a></li>
+          <li><a href="#fu-sabores">🍫 Sabores e ideas</a></li>
+          <li><a href="#fu-contiene">🧪 Qué contiene</a></li>
+          <li><a href="#fu-combina">🤝 Combínalo</a></li>
+          <li><a href="#fu-faq">❓ Preguntas</a></li>
+        </ul>
+      </div>
+      <figure class="cp-hero__photo">
+        <img class="vuelos-dron-lightbox-trigger" data-lb-group="fu-fotos" tabindex="0" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-222527-3.png?w=700" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-222527-3.png" width="700" height="691" fetchpriority="high" decoding="async" alt="Tres batidos Fusion de vainilla, chocolate y fresa con sus sobres">
+        <figcaption>📷 Pulsa para ver las 5 fotos.</figcaption>
+        <div class="cp-product__more-imgs">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fu-fotos" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-221943-1.png?w=200" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-221943-1.png" loading="lazy" alt="Cajas de Fusion de los tres sabores">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fu-fotos" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-222645-3.png?w=200" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-222645-3.png" loading="lazy" alt="Caja y sobre de Fusion vainilla con un batido, plátano y mango">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fu-fotos" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-222323-1.png?w=200" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-222323-1.png" loading="lazy" alt="Mujer bebiendo un batido Fusion de chocolate">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fu-fotos" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/fusion-healthy-happy-valverde-b-hip.png?w=200" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/fusion-healthy-happy-valverde-b-hip.png" loading="lazy" alt="Cajas y sobres de Fusion en la mano">
+        </div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<main class="container cp-main">
+
+  <!-- 1. POR QUÉ FUSION -->
+  <section id="fu-por-que" class="card cp-section" aria-labelledby="fu-pq-title">
+    <h2 id="fu-pq-title">✨ Rebuild · Perform · Energy</h2>
+    <p>Un batido pensado para quien tiene poco tiempo y quiere cuidarse:</p>
+    <div class="cp-guide cp-guide--static">
+      <div><strong>💪 Proteína de calidad</strong>Proteína de suero de leche y de guisante, ideal si haces deporte o te cuesta llegar a la proteína que necesitas.</div>
+      <div><strong>⏱️ Una comida completa en un minuto</strong>Según el fabricante, es un alimento completo. Sobres individuales: lo mezclas, lo agitas y listo. Perfecto para el desayuno, después de entrenar o para llevar al trabajo.</div>
+      <div><strong>🌾 Fibra y probióticos</strong>Con inulina, psyllium y el probiótico Bifidobacterium BB-12®. Endulzado con estevia, sin azúcares añadidos.</div>
+    </div>
+
+    <h3 class="cp-sub">✅ Lo que aportan sus nutrientes</h3>
+    <ul class="cp-list">
+      <li>Las <strong>proteínas</strong> contribuyen a conservar y aumentar la masa muscular.</li>
+      <li>Las vitaminas <strong>B3, B6, B12 y C</strong> contribuyen al metabolismo energético normal.</li>
+      <li>Las vitaminas <strong>B3, B6, B12 y C</strong> contribuyen a disminuir el cansancio y la fatiga.</li>
+      <li>La <strong>vitamina C</strong> contribuye a la protección de las células frente al daño oxidativo.</li>
+    </ul>
+    <p class="cp-note">💡 Fusion te ayuda a organizarte, pero no sustituye una alimentación variada. Si quieres un plan de hábitos a tu medida, en <a class="hh-link" href="https://xxhealthyandhappyxx-cpu.github.io/-Healthy-And-happy-valverde/intro.html" target="_blank" rel="noopener noreferrer">Healthy &amp; Happy Valverde</a> te acompaño.</p>
+  </section>
+
+  <!-- 2. SABORES E IDEAS -->
+  <section id="fu-sabores" class="card cp-section" aria-labelledby="fu-sab-title">
+    <h2 id="fu-sab-title">🍫 Sabores e ideas para prepararlo</h2>
+    <div class="cp-guide cp-guide--static">
+      <div><strong>🍫 Chocolate</strong>Con cacao. El favorito para después de entrenar.</div>
+      <div><strong>🍦 Vainilla</strong>Suave y versátil: combina con cualquier fruta.</div>
+      <div><strong>🍓 Fresa y ruibarbo</strong>Afrutado y refrescante.</div>
+    </div>
+    <div class="cp-two" style="margin-top:18px;align-items:center">
+      <figure class="cp-combo" style="margin:0">
+        <img class="vuelos-dron-lightbox-trigger" data-lb-group="fu-receta" tabindex="0" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-222552-1.png?w=600" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-222552-1.png" width="600" height="579" loading="lazy" decoding="async" alt="Receta Fusion Vanilla Cherry: batido de vainilla con cerezas y chocolate negro">
+        <figcaption>Receta del fabricante: Fusion Vanilla Cherry.</figcaption>
+      </figure>
+      <div>
+        <h3 class="cp-sub" style="margin-top:0">🍒 Receta: Fusion Vainilla y Cereza</h3>
+        <ul class="cp-list">
+          <li>1 sobre de Fusion vainilla</li>
+          <li>100 g de cerezas</li>
+          <li>10 g de chocolate negro</li>
+          <li>10 g de frutos secos</li>
+          <li>200 ml de leche desnatada</li>
+          <li>Un toque de estevia, si te gusta más dulce</li>
+        </ul>
+        <p style="margin:10px 0 0">Bátelo todo y ¡a disfrutar! Unas 430 kcal, según el fabricante.</p>
+        <p class="cp-small">También puedes prepararlo solo, con agua o leche, o añadir fruta como plátano o mango.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. QUÉ CONTIENE -->
+  <section id="fu-contiene" class="card cp-section" aria-labelledby="fu-cont-title">
+    <h2 id="fu-cont-title">🧪 Qué contiene</h2>
+    <div class="cp-two">
+      <div>
+        <h3 class="cp-sub" style="margin-top:4px">📊 Características nutricionales</h3>
+        <div class="cp-table-wrap">
+          <table class="cp-table">
+            <tbody>
+              <tr><th scope="row">Proteína</th><td>48,4 g</td></tr>
+              <tr><th scope="row">Fibra</th><td>22,3 g</td></tr>
+              <tr><th scope="row">Grasa</th><td>2,7 g</td></tr>
+              <tr><th scope="row">Azúcares añadidos</th><td>0 g</td></tr>
+              <tr><th scope="row">Lactosa</th><td>0 g</td></tr>
+              <tr><th scope="row">Probióticos</th><td>BB-12®</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cp-small">Datos del catálogo del fabricante.</p>
+        <div class="cp-warn" role="note"><p><strong>⚠️ Alérgenos:</strong> contiene <strong>proteína de leche</strong> (suero de leche). Aunque el fabricante indica 0 g de lactosa, no es apto para personas alérgicas a la proteína de la leche.</p></div>
+      </div>
+      <div>
+        <details class="cp-more" open>
+          <summary>Ingredientes completos (sabor chocolate)</summary>
+          <div>
+            <p>Proteína de suero de leche, cacao (10-12 %), proteína de guisante, inulina de achicoria, minerales (calcio, magnesio, potasio, cloruro de sodio), goma arábiga, maltitol, fosfato pentasódico, pectina cítrica, óxido de silicio, <em>Bifidobacterium</em> BB-12®, aromas naturales (vainilla), psyllium (<em>Plantago ovata</em>), vitaminas y minerales (biotina, cromo, cobre, ácido fólico, yodo, hierro, manganeso, niacina, ácido pantoténico, selenio, tiamina, vitamina A, vitamina B12, riboflavina, vitamina B6, vitamina C, vitamina D3, vitamina E, cinc), goma xantana y edulcorante (glucósidos de esteviol).</p>
+          </div>
+        </details>
+        <figure class="cp-combo" style="margin-top:12px">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fu-catalogo" tabindex="0" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-222235-1.png?w=500" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-222235-1.png" width="500" height="616" loading="lazy" decoding="async" alt="Página del catálogo de B:HIP sobre Fusion chocolate con ingredientes y características nutricionales">
+          <img class="vuelos-dron-lightbox-trigger" data-lb-group="fu-catalogo" src="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-222458-2.png?w=200" data-full="https://healthyandhappyvalverde.wordpress.com/wp-content/uploads/2024/10/captura-de-pantalla-2024-10-15-222458-2.png" loading="lazy" alt="Página del catálogo de B:HIP: Fusion para gente deportista" hidden>
+          <figcaption>📖 Catálogo del fabricante (2 páginas). Pulsa para ampliar.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. COMBÍNALO -->
+  <section id="fu-combina" class="card cp-section" aria-labelledby="fu-comb-title">
+    <h2 id="fu-comb-title">🤝 Combínalo con otros productos B:HIP</h2>
+    <p>Fusion forma parte de la gama B:FIT:</p>
+    <div class="cp-guide">
+      <a href="suplemento-boost.html"><strong>💊 Boost · 48 €</strong>Comprimidos con vitaminas B6 y B12, cromo y extractos vegetales.</a>
+      <a href="suplemento-indigo.html"><strong>⚡ Indigo · 65 €</strong>Bebida energética natural y sin azúcar añadido: vitaminas B y cafeína de guaraná y té verde.</a>
+      <a href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesa%20The%20Bar%20de%20B%3AHIP%20(33%20%E2%82%AC).%20%C2%BFMe%20lo%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer"><strong>🍫 The Bar · 33 €</strong>Barritas de proteína sabor chocolate. Pregúntame por ellas.</a>
+    </div>
+  </section>
+
+  <!-- 5. PREGUNTAS FRECUENTES -->
+  <section id="fu-faq" class="card cp-section cp-faq" aria-labelledby="fu-faq-title">
+    <details class="cp-fold">
+      <summary><span class="cp-fold__text"><h2 id="fu-faq-title">❓ Preguntas frecuentes</h2><span class="cp-fold__sub">Cómo comprarlo, cuánto tarda, cuándo tomarlo, alergias y si sirve para adelgazar.</span></span><span class="cp-fold__hint" aria-hidden="true"></span></summary>
+      <details><summary>¿Dónde puedo comprarlo?</summary><p>Fusion no se vende en tiendas: se consigue a través de un asesor, con asesoramiento personal. Escríbeme por WhatsApp: lo pido para ti y te explico todo.</p></details>
+      <details><summary>¿Cuánto tarda en llegar a mi casa?</summary><p>Fusion es <strong>bajo pedido</strong>: no lo tengo en stock y lo pido para ti al fabricante. Son plazos aproximados: de 1 a 3 días laborables para preparar el pedido y de 3 a 7 de envío, alrededor de una semana en total a la península. A Baleares, Canarias, Ceuta y Melilla tarda unos días más. Recibirás un número de seguimiento.</p></details>
+      <details><summary>¿Cuándo lo tomo?</summary><p>El fabricante lo presenta como un <strong>alimento completo</strong>: en un solo batido tienes proteína, fibra, vitaminas, minerales y probióticos. Por eso es perfecto como <strong>comida rápida y completa</strong> cuando no tienes tiempo para cocinar: un desayuno, la comida en el trabajo, la merienda o después de entrenar. Escríbeme y te ayudo a encajarlo en tu día.</p></details>
+      <details><summary>¿Puedo elegir sabores distintos?</summary><p>Cada caja es de un sabor: chocolate, vainilla o fresa-ruibarbo. Dime cuál quieres al hacer el pedido.</p></details>
+      <details><summary>¿Lleva lactosa? ¿Y gluten?</summary><p>Según el fabricante, 0 g de lactosa, pero contiene proteína de leche: no es apto para alérgicos a la leche. Si tienes alguna alergia o intolerancia, pregúntame antes y lo comprobamos en la etiqueta.</p></details>
+      <details><summary>¿Sirve para adelgazar?</summary><p>Por sí solo, no: ningún batido hace adelgazar. Lo que de verdad te ayuda a <strong>perder peso de forma saludable son unos buenos hábitos</strong>: comer bien, moverte y descansar. Fusion puede acompañarte en ese camino: te ayuda a organizar tus comidas y a llegar a la proteína que necesitas, y las proteínas contribuyen a conservar la masa muscular. Y si quieres, yo te acompaño con tus hábitos en <a class="hh-link" href="https://xxhealthyandhappyxx-cpu.github.io/-Healthy-And-happy-valverde/intro.html" target="_blank" rel="noopener noreferrer">Healthy &amp; Happy Valverde</a>.</p></details>
+      <details><summary>¿Lo puedo tomar con Boost o Indigo?</summary><p>Sí, son productos de la misma gama. Escríbeme y te explico cómo combinarlos.</p></details>
+    </details>
+  </section>
+
+  <!-- 6. LLAMADA FINAL -->
+  <section class="card cp-section cp-final" aria-labelledby="fu-final-title">
+    <h2 id="fu-final-title">¿Lo probamos?</h2>
+    <p>Dime qué sabor te apetece y te lo pido. Sin compromiso.</p>
+    <div class="cp-actions">
+      <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20me%20interesa%20el%20batido%20Fusion%20de%20B%3AHIP%20(55%20%E2%82%AC).%20%C2%BFMe%20lo%20puedes%20pedir%3F" target="_blank" rel="noopener noreferrer">Pídelo por WhatsApp</a>
+      <a class="button outline" href="#fu-combina">Ver toda la gama</a>
+    </div>
+    <p class="cp-note" style="text-align:left">Fusion es un alimento, no un medicamento. No debe usarse como sustituto de una dieta variada y equilibrada ni de un estilo de vida saludable. Información del fabricante B:HIP Europe.</p>
+  </section>
+</main>
+
+
+<!-- Footer (copiado de vuelos-dron.html para consistencia de redes) -->
+<footer class="footer">
+  <div class="container">
+    <div class="social-links footer-row" aria-label="Redes y página web de Pacozom">
+      <a class="social small-web web-left" href="paginahome.html" aria-label="Web Pacozom izquierda">
+        <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Pacozom" class="small-footer-logo" />
+      </a>
+      <div class="social-center">
+        <a class="social fb-center" href="https://www.facebook.com/profile.php?id=100093509592951" target="_blank" rel="noopener noreferrer" aria-label="Facebook Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 12C22 6.48 17.52 2 12 2S2 6.48 2 12c0 4.84 3.44 8.84 7.94 9.8v-6.93H7.9v-2.87h2.04V9.41c0-2.02 1.2-3.13 3.03-3.13.88 0 1.8.16 1.8.16v1.98h-1.01c-1 0-1.31.62-1.31 1.26v1.5h2.23l-.36 2.87h-1.87V21.8C18.56 20.84 22 16.84 22 12z" fill="#1877F2"/></svg>
+        </a>
+        <a class="social ig-center" href="https://www.instagram.com/pacozom/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919A118.66 118.66 0 0 1 12 2.163zm0 1.441c-3.143 0-3.505.012-4.73.068-2.79.128-3.975 1.31-4.103 4.103-.056 1.225-.068 1.586-.068 4.73s.012 3.505.068 4.73c.128 2.793 1.31 3.975 4.103 4.103 1.225.056 1.586.068 4.73.068 3.143 0 3.505-.012 4.73-.068 2.79-.128 3.975-1.31 4.103-4.103.056-1.225.068-1.586.068-4.73s-.012-3.505-.068-4.73c-.128-2.793-1.31-3.975-4.103-4.103-1.225-.056-1.586-.068-4.73-.068zm0 2.882a4.51 4.51 0 1 0 0 9.02 4.51 4.51 0 0 0 0-9.02zm0 7.538a3.028 3.028 0 1 1 0-6.056 3.028 3.028 0 0 1 0 6.056zm4.908-7.167a1.08 1.08 0 1 0 0-2.16 1.08 1.08 0 0 0 0 2.16z" fill="#E1306C"/></svg>
+        </a>
+        <a class="social" href="https://www.youtube.com/channel/UCYglOKrAM95nyPqcSDPjG0Q" target="_blank" rel="noopener noreferrer" aria-label="YouTube Pacozom"><i class="fa-brands fa-youtube" style="font-size:24px;color:#FF0000"></i></a>
+        <a class="social" href="https://www.tiktok.com/@pacozom" target="_blank" rel="noopener noreferrer" aria-label="TikTok Pacozom"><i class="fa-brands fa-tiktok" style="font-size:24px;color:#000;background:#fff;padding:5px;border-radius:5px"></i></a>
+        <a class="social" href="https://es.pinterest.com/pacovalverdepealver/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest Pacozom"><i class="fa-brands fa-pinterest" style="font-size:24px;color:#E60023"></i></a>
+        <a class="social x-center" href="https://x.com/ValverdePaco" target="_blank" rel="noopener noreferrer" aria-label="X Pacozom"><img src="images/x.png" alt="X Pacozom" class="x-icon"/></a>
+        <a class="social li-center" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Pacozom"><i class="fa-brands fa-linkedin" style="font-size:24px;color:#0077b5"></i></a>
+        <a class="social tg-center" href="https://t.me/Pacozom" target="_blank" rel="noopener noreferrer" aria-label="Telegram Pacozom"><i class="fa-brands fa-telegram" style="font-size:24px;color:#26A5E4" aria-hidden="true"></i></a>
+      </div>
+      <a class="social small-web web-right" href="paginahome.html" aria-label="Web Pacozom derecha"><img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" class="small-footer-logo"/></a>
+    </div>
+    <p>© 2026 Pacozom · Healthy &amp; Happy Valverde — Fusion. Autor: Paco Valverde</p>
+  </div>
+</footer>
+
+<!-- MODAL DE CONTACTO (genérico de Pacozom; js/contact-direct-modal.js) -->
+<div id="contact-modal-backdrop" class="contact-modal-backdrop contact-modal-hidden" aria-hidden="true"></div>
+<div id="contact-modal-container" class="contact-modal-container contact-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+  <div class="contact-modal-box">
+    <button id="contact-modal-close" class="contact-modal-close" aria-label="Cerrar diálogo">×</button>
+    <div class="contact-modal-header">
+      <h2 id="contact-modal-title">¿Cómo puedo ayudarte?</h2>
+      <p>Cuéntame primero en qué puedo ayudarte, luego elige tu método de contacto preferido</p>
+    </div>
+    <div class="contact-form-section">
+      <div class="contact-service-field">
+        <label for="contact-service">¿En qué puedo ayudarte? <span class="required">*</span></label>
+        <select id="contact-service" class="contact-service-select" aria-label="Selecciona el tipo de servicio">
+          <option value="">-- Elige una opción --</option>
+          <option value="tienda-online">🛒 Tienda Online</option>
+          <option value="marketing-digital">📱 Marketing Digital</option>
+          <option value="mentoria">🎓 Mentoría y Consultoría</option>
+          <option value="cursos">📚 Cursos y Formación</option>
+          <option value="branding">🎨 Branding y Diseño</option>
+          <option value="seo">🔍 SEO y Posicionamiento</option>
+          <option value="redes-sociales">📲 Redes Sociales</option>
+          <option value="otro">💡 Otro (especificar en mensaje)</option>
+        </select>
+      </div>
+      <div class="contact-details-field">
+        <label for="contact-details">Cuéntame más (opcional)</label>
+        <textarea id="contact-details" class="contact-details-textarea" placeholder="Ejemplo: Quiero conseguir más clientes en Instagram..." maxlength="200" aria-label="Detalles adicionales"></textarea>
+        <span class="char-count"><span id="char-count">0</span>/200</span>
+      </div>
+    </div>
+    <div class="contact-options">
+      <button class="contact-option-btn" data-contact-method="whatsapp" aria-label="Contactar por WhatsApp">
+        <div class="contact-icon">💬</div>
+        <h3>💬 WhatsApp</h3>
+        <p>Chat rápido e inmediato</p>
+      </button>
+      <button class="contact-option-btn" data-contact-method="email" aria-label="Contactar por Email">
+        <div class="contact-icon">📧</div>
+        <h3>📧 Email</h3>
+        <p>Mensaje profesional con detalles</p>
+      </button>
+      <button class="contact-option-btn" data-contact-method="telegram" aria-label="Contactar por Telegram">
+        <div class="contact-icon">✈️</div>
+        <h3>✈️ Telegram</h3>
+        <p>Contacto privado y seguro</p>
+      </button>
+    </div>
+    <div id="contact-validation-msg" class="contact-validation-msg" aria-live="polite" aria-atomic="true"></div>
+    <div class="contact-modal-footer">
+      <p><strong>⏱️ Respuesta en 24h</strong></p>
+      <p>Estaré encantado de ayudarte</p>
+    </div>
+  </div>
+</div>
+
+<!-- VISOR AMPLIADO DE FOTOS (mismo script que vuelos-dron e impresion-3d) -->
+<div id="vuelos-dron-lightbox-modal" class="lightbox-modal" aria-hidden="true">
+  <div class="lightbox-modal__inner" role="dialog" aria-label="Visualizador de las páginas del manual">
+    <button id="vuelos-dron-lightbox-close" class="lightbox-modal__close" aria-label="Cerrar galería">✕</button>
+    <button id="vuelos-dron-lightbox-zoom" class="lightbox-modal__zoom" type="button" aria-pressed="false">➕ Acercar</button>
+    <button id="vuelos-dron-lightbox-prev" class="lightbox-modal__nav lightbox-modal__prev" aria-label="Imagen anterior">❮</button>
+    <img id="vuelos-dron-lightbox-image" src="" alt="" class="lightbox-modal__image">
+    <button id="vuelos-dron-lightbox-next" class="lightbox-modal__nav lightbox-modal__next" aria-label="Siguiente imagen">❯</button>
+    <div class="lightbox-modal__counter">
+      <span id="vuelos-dron-lightbox-current">1</span> / <span id="vuelos-dron-lightbox-total">1</span>
+    </div>
+  </div>
+</div>
+
+  <!-- ===== MODAL DE COLABORACIONES ===== -->
+  <div id="collab-modal-backdrop" class="collab-modal-backdrop collab-modal-hidden" aria-hidden="true"></div>
+  <div id="collab-modal-container" class="collab-modal-container collab-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="collab-modal-title">
+    <div class="collab-modal-box">
+      <!-- Botón cerrar -->
+      <button id="collab-modal-close" class="collab-modal-close" aria-label="Cerrar diálogo">×</button>
+
+      <!-- Header -->
+      <div class="collab-modal-header">
+        <h2 id="collab-modal-title">🤝 Colaboremos Juntos</h2>
+        <p>Cuéntame tu propuesta de colaboración y elige cómo quieres contactarme</p>
+      </div>
+
+      <!-- Formulario -->
+      <div class="collab-form-section">
+        <!-- Campo de tipo de colaboración -->
+        <div class="collab-type-field">
+          <label for="collab-type">Tipo de Colaboración <span class="required">*</span></label>
+          <select id="collab-type" class="collab-type-select" aria-label="Selecciona el tipo de colaboración">
+            <option value="">-- Elige una opción --</option>
+            <option value="podcast-entrevista">🎙️ Podcast/Entrevista</option>
+            <option value="affiliate-programa">💰 Programa Afiliado</option>
+            <option value="contenido-colaborativo">📝 Contenido Colaborativo</option>
+            <option value="alianza-estrategica">🏢 Alianza Estratégica</option>
+            <option value="evento-conferencia">🎤 Evento/Conferencia</option>
+            <option value="producto-conjunto">🛍️ Producto Conjunto</option>
+            <option value="otro-propuesta">✨ Otra Propuesta</option>
+          </select>
+        </div>
+
+        <!-- Campo de detalles -->
+        <div class="collab-details-field">
+          <label for="collab-details">Cuéntame más sobre tu propuesta (opcional)</label>
+          <textarea id="collab-details" class="collab-details-textarea" placeholder="Comparte los detalles de tu propuesta de colaboración..." maxlength="300" aria-label="Detalles de colaboración"></textarea>
+          <span class="char-count"><span id="collab-char-count">0</span>/300</span>
+        </div>
+      </div>
+
+      <!-- Opciones de contacto -->
+      <div class="collab-options two-col">
+        <!-- WhatsApp -->
+        <button class="collab-option-btn" data-collab-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="collab-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Mensaje rápido</p>
+        </button>
+
+        <!-- Email -->
+        <button class="collab-option-btn" data-collab-method="email" aria-label="Contactar por Email">
+          <div class="collab-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Propuesta formal</p>
+        </button>
+
+        <!-- Telegram -->
+        <button class="collab-option-btn" data-collab-method="telegram" aria-label="Contactar por Telegram">
+          <div class="collab-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Chat privado</p>
+        </button>
+      </div>
+
+      <!-- Mensaje de validación -->
+      <div id="collab-validation-msg" class="collab-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Footer con info -->
+      <div class="collab-modal-footer">
+        <p><strong>⚡ Me encanta colaborar</strong></p>
+        <p>Exploremos oportunidades juntos para crear algo genial</p>
+      </div>
+    </div>
+  </div>
+
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/consulta-modal.js"></script>
+<script src="js/contact-direct-modal.js"></script>
+<script src="js/collab-modal.js"></script>
+<script src="js/venta-productos-modal.js"></script>
+<script src="js/vuelos-dron-lightbox.js"></script>
+<script>
+  /* Abrir plegables al saltar a una sección o a un producto desde un enlace interno */
+  (function () {
+    'use strict';
+    function openFor(hash) {
+      if (!hash || hash.length < 2) return;
+      var el; try { el = document.querySelector(hash); } catch (e) { return; }
+      if (!el) return;
+      var fold = el.closest('details') || el.querySelector('details.cp-fold');
+      if (fold) fold.open = true;
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (a) openFor(a.getAttribute('href'));
+    });
+    window.addEventListener('hashchange', function () { openFor(location.hash); });
+    openFor(location.hash);
+  })();
+</script>
+</body>
+</html>

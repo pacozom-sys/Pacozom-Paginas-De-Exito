@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manual corporativo — PACOZOM</title>
+  <meta name="description" content="Manual corporativo de PACOZOM: logo y su significado, valores, cliente ideal, tono de marca, colores, tipografías, storytelling y eslóganes de la marca de Paco Valverde.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/consulta-modal.css">
+  <link rel="stylesheet" href="css/contact-direct-modal.css">
+  <link rel="stylesheet" href="css/collab-modal.css">
+  <link rel="stylesheet" href="css/venta-productos-modal.css">
+  <link rel="stylesheet" href="css/select-styles.css">
+  <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- Estilos propios de esta página (misma base que quienes-somos.html) -->
+  <style>
+    body{background:#172f3e;color:#fff;font-family:Arial, Helvetica, sans-serif;margin:0;padding:18px}
+    a{color:#e3d043}
+    :focus-visible{outline:3px solid #e3d043;outline-offset:3px}
+
+    .mc-badge{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(227,208,67,0.15);border:1px solid rgba(227,208,67,0.5);color:#e3d043;font-weight:700;font-size:14px}
+
+    /* Cabecera */
+    .mc-hero{padding:34px 0 10px}
+    .mc-hero__grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,0.85fr);gap:32px;align-items:center}
+    .mc-hero h1{margin:12px 0 14px;font-size:clamp(32px,4.4vw,50px);line-height:1.12;color:#fff}
+    .mc-hero h1 span{color:#e3d043}
+    .mc-hero__lead{margin:0 0 14px;font-size:clamp(17px,1.6vw,19px);line-height:1.65;color:rgba(255,255,255,0.9)}
+    .mc-hero__photo{margin:0}
+    .mc-hero__photo img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid rgba(227,208,67,0.35);box-shadow:0 20px 50px rgba(0,0,0,0.35);cursor:zoom-in}
+    .mc-chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+    .mc-chips a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;background:#0f2430;border:1px solid rgba(227,208,67,0.35);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+    .mc-chips a:hover{background:rgba(227,208,67,0.15)}
+
+    /* Secciones */
+    main.mc-main{padding:18px 36px 28px}
+    .mc-section{margin-top:18px;padding:24px;scroll-margin-top:90px}
+    .mc-section h2{margin:0 0 8px;color:#e3d043;font-size:clamp(24px,2.8vw,34px);line-height:1.15}
+    .mc-section h3{margin:0 0 6px;color:#e3d043;font-size:19px}
+    .mc-section p,.mc-section li{color:#fff;font-size:16px;line-height:1.65}
+    .mc-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;margin-right:8px;border-radius:50%;background:#e3d043;color:#172f3e;font-size:17px;font-weight:900;vertical-align:middle}
+
+    /* Carrusel del manual (sin librerías: scroll-snap + botones) */
+    .mc-carousel{position:relative;margin-top:16px}
+    .mc-track{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:0 0 14px;margin:0;list-style:none;scrollbar-width:thin;scrollbar-color:#e3d043 #0f2430;border-radius:16px;border:1px solid rgba(227,208,67,0.3);background:#192f3c}
+    .mc-track:focus-visible{outline:3px solid #e3d043;outline-offset:4px}
+    .mc-slide{flex:0 0 min(78%,460px);scroll-snap-align:center;margin:0}
+    .mc-slide:first-child{scroll-snap-align:start}
+    .mc-slide:last-child{scroll-snap-align:end}
+    .mc-slide img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:#192f3c;cursor:zoom-in}
+    .mc-slide figcaption{margin-top:10px;text-align:center;font-weight:700;color:rgba(255,255,255,0.9)}
+    /* Ajuste fino para que líneas y círculos casen entre páginas (medido sobre las imágenes de 1080 px).
+       translateY mueve la página; clip-path recorta lo que se saldría de su hueco. */
+    .mc-slide:nth-child(2) img{transform:translateY(-0.46%);clip-path:inset(0.46% 0 0 0)}
+    /* Páginas 6 y 7: en las imágenes de Canva la curva amarilla llega 40 px más abajo que en la página anterior (5→6 y 7→8). Se suben las dos juntas para que 6→7 siga casando. */
+    .mc-slide:nth-child(6) img,
+    .mc-slide:nth-child(7) img{transform:translateY(-3.7%);clip-path:inset(3.7% 0 0 0)}
+    .mc-slide:nth-child(9) img{transform:translateY(0.51%);clip-path:inset(0 0 0.51% 0)}
+    .mc-slide:nth-child(14) img{transform:translateY(-6.94%);clip-path:inset(6.94% 0 0 0)}
+    /* Página 16: no es cuadrada y trae un marco claro de 3-4 px; se oculta el marco */
+    .mc-slide:nth-child(16) img{clip-path:inset(8.5% 0.8% 8.7% 0.8%)}
+    .mc-carousel__bar{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:12px}
+    /* Flechas de abajo, junto al contador (estilo original) */
+    .mc-carousel__btn2{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;border:1px solid #e3d043;background:#0f2430;color:#e3d043;font-size:22px;cursor:pointer}
+    .mc-carousel__btn2:hover{background:rgba(227,208,67,0.15)}
+    .mc-carousel__btn2:focus-visible{outline:3px solid #fff;outline-offset:3px}
+    .mc-carousel__btn2:disabled{opacity:0.35;cursor:default}
+    /* Flechas doradas superpuestas a los lados, centradas sobre las fotos (no sobre los pies de foto) */
+    .mc-carousel__btn{position:absolute;top:calc(50% - 55px);transform:translateY(-50%);z-index:2;display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;border:2px solid #172f3e;background:#e3d043;color:#172f3e;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,0.55),0 0 0 4px rgba(227,208,67,0.25);transition:transform .2s ease,opacity .2s ease,box-shadow .2s ease}
+    .mc-carousel__btn svg{width:26px;height:26px}
+    #mc-prev{left:12px}
+    #mc-next{right:12px}
+    .mc-carousel__btn:hover{transform:translateY(-50%) scale(1.08);box-shadow:0 8px 22px rgba(0,0,0,0.6),0 0 0 6px rgba(227,208,67,0.35)}
+    .mc-carousel__btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+    .mc-carousel__btn:disabled{opacity:0;pointer-events:none}
+    .mc-carousel__count{min-width:90px;padding:6px 16px;border-radius:999px;background:#0f2430;border:1px solid rgba(227,208,67,0.45);text-align:center;font-weight:800;color:#fff}
+    @media (max-width:600px){ .mc-carousel__btn{width:46px;height:46px} .mc-carousel__btn svg{width:22px;height:22px} #mc-prev{left:6px} #mc-next{right:6px} }
+    @media (prefers-reduced-motion: reduce){ .mc-carousel__btn{transition:none} .mc-carousel__btn:hover{transform:translateY(-50%)} }
+    @media (prefers-reduced-motion: reduce){ .mc-track{scroll-behavior:auto} }
+
+    /* Rejilla de bloques */
+    .mc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:16px}
+    .mc-card{padding:18px;border-radius:14px;background:#0f2430;border:1px solid rgba(255,255,255,0.08)}
+    .mc-card p{margin:0}
+    .mc-card ul{margin:0;padding-left:20px}
+
+    .mc-split{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px;align-items:start;margin-top:12px}
+    .mc-split > figure{margin:0}
+    .mc-split > figure img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid rgba(227,208,67,0.3);cursor:zoom-in}
+
+    .mc-quote{margin:16px 0 0;padding:16px 20px;border-left:4px solid #e3d043;border-radius:10px;background:rgba(227,208,67,0.1);font-size:clamp(18px,1.8vw,22px) !important;font-weight:700;line-height:1.5}
+
+    /* Valores */
+    .mc-values{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:16px 0 0;padding:0;list-style:none}
+    .mc-values li{padding:18px;border-radius:14px;background:#0f2430;border:1px solid rgba(227,208,67,0.3);text-align:center}
+    .mc-values strong{display:block;font-size:30px;line-height:1.2}
+    .mc-values span{display:block;margin-top:6px;font-weight:800;color:#e3d043}
+    .mc-values small{display:block;margin-top:6px;font-size:14px;color:rgba(255,255,255,0.8)}
+
+    /* Colores */
+    .mc-colors{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:16px 0 0;padding:0;list-style:none}
+    .mc-color{border-radius:14px;overflow:hidden;background:#0f2430;border:1px solid rgba(255,255,255,0.08)}
+    .mc-color__swatch{height:90px}
+    .mc-color__info{padding:12px 14px}
+    .mc-color__info strong{display:block;color:#fff}
+    .mc-color__info code{display:inline-block;margin-top:4px;padding:2px 8px;border-radius:6px;background:rgba(255,255,255,0.08);color:#e3d043;font-size:14px}
+
+    /* Tipografía */
+    .mc-fonts{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+    .mc-fonts li{padding:12px 16px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.08);font-weight:700}
+
+    .mc-box{margin:18px 0 0;padding:16px 18px;border-radius:12px;background:#0f2430;border:1px solid rgba(227,208,67,0.35)}
+    .mc-box p{margin:0}
+    .mc-box strong{color:#e3d043}
+    .mc-steps{margin:10px 0 0;padding-left:22px}
+    .mc-steps li{margin-bottom:6px}
+
+    .mc-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+    .mc-actions .button{min-height:44px;white-space:normal;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+    .mc-final{text-align:center}
+    .mc-final .mc-actions{justify-content:center}
+
+    .mc-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:12px}
+    .mc-photos img{display:block;width:100%;height:auto;border-radius:14px;cursor:zoom-in}
+
+    /* Visor ampliado (mismo patrón que vuelos-dron) */
+    .lightbox-modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px}
+    .lightbox-modal[aria-hidden="true"]{display:none}
+    .lightbox-modal__inner{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+    .lightbox-modal__image{max-width:90%;max-height:85%;object-fit:contain;cursor:zoom-in}
+    .lightbox-modal__close{position:absolute;top:20px;right:20px;background:none;border:none;font-size:32px;color:#fff;cursor:pointer;z-index:10000;min-width:44px;min-height:44px}
+    .lightbox-modal__nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.2);border:none;color:#fff;font-size:24px;cursor:pointer;padding:12px 16px;border-radius:4px;min-width:44px;min-height:44px}
+    .lightbox-modal__prev{left:16px}
+    .lightbox-modal__next{right:16px}
+    .lightbox-modal__counter{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,0.6);color:#fff;padding:8px 12px;border-radius:4px;font-size:14px}
+    .lightbox-modal__zoom{position:absolute;top:20px;left:20px;z-index:10000;min-height:44px;padding:8px 14px;border:1px solid #e3d043;border-radius:10px;background:rgba(23,47,62,0.9);color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+    .lightbox-modal.is-zoomed .lightbox-modal__inner{display:block;overflow:auto;-webkit-overflow-scrolling:touch}
+    .lightbox-modal.is-zoomed .lightbox-modal__image{max-width:none;max-height:none;width:auto;height:auto;margin:0 auto;display:block;cursor:zoom-out}
+    .lightbox-modal.is-zoomed .lightbox-modal__close,.lightbox-modal.is-zoomed .lightbox-modal__zoom,.lightbox-modal.is-zoomed .lightbox-modal__nav,.lightbox-modal.is-zoomed .lightbox-modal__counter{position:fixed}
+
+    @media(max-width:860px){
+      .mc-hero__grid,.mc-split{grid-template-columns:1fr;gap:20px}
+      .mc-hero__photo{max-width:440px;margin:0 auto}
+      .mc-split > figure{max-width:360px;margin:0 auto}
+    }
+    @media(max-width:720px){
+      body{padding:12px}
+      main.mc-main{padding:12px 0 20px}
+      .mc-section{padding:16px}
+      .mc-slide{flex-basis:86%}
+      .mc-actions .button{width:100%}
+      .lightbox-modal__nav{font-size:18px;padding:8px 12px}
+    }
+  </style>
+</head>
+<body>
+<!-- Header (copiado de quienes-somos para mantener consistencia) -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <button class="menu-toggle-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+    <nav id="main-menu" class="main-menu" aria-hidden="true" role="navigation">
+      <button class="menu-close" aria-label="Cerrar menú">✕</button>
+      <ul class="menu-list">
+        <li><a href="paginahome.html">🏠 Home</a></li>
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🛒 Tienda Online<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu tienda online">
+            <li><a href="https://es.wallapop.com/user/francov-473397259">Primera Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Segunda Mano</a></li>
+            <li><a href="https://es.wallapop.com/user/franv-483168789">Electrónica y Componentes</a></li>
+            <li><a href="detectores-metales.html">🧲 Detectores de metales</a></li>
+            <li><a href="casas-prefabricadas.html">Casas Prefabricadas</a></li>
+            <li><a href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746">Terrenos</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">📚 Libros<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu libros">
+                <li><a href="https://www.vinted.es/member/3222495350" target="_blank" rel="noopener noreferrer">📖 Libros de segunda mano</a></li>
+                <li><a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02">📘 Mi libro - El Método Pacozom</a></li>
+              </ul>
+            </li>
+            <li><a href="nft/nft.html">Tienda NFT</a></li>
+            <li><a href="cuidado-piel.html">Cuidado de la piel</a></li>
+            <li class="has-submenu">
+              <button class="submenu-trigger" aria-expanded="false">Salud & Bienestar<span class="submenu-arrow">▼</span></button>
+              <ul class="submenu" aria-label="submenu salud y bienestar">
+                <li><a href="suplemento-boost.html">Boost</a></li>
+                <li><a href="suplemento-fusion.html">Fusion</a></li>
+                <li><a href="suplemento-indigo.html">Indigo</a></li>
+              </ul>
+            </li>
+            <li><a href="zona-fitness.html">Zona Fitness</a></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📚 Cursos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu cursos">
+            <li><a href="cursos/cursos.html">Curso Marketing digital</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Inversión Segura en Criptomonedas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Ventas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Branding, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Chat GPT, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Potcaster, próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Canva, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Venta online, woocommerce, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Creador de Páginas Web, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">🎯 Servicios<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu servicios">
+            <li><a href="servicios2.html">Nuestros Servicios</a></li>
+            <li><a href="servicios2.html#presupuesto">Nuestros Presupuestos</a></li>
+            <li><a href="servicios-ayuda-vender.html">💰 Ayuda a Vender</a></li>
+                <li style="display: flex;"><a href="merchandising.html">🎁 Merchandising</a></li>
+                <li><a href="vuelos-dron.html">🚁 Vuelos con Dron</a></li>
+                <li><a href="impresion-3d.html">🖨️ Impresión 3D</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Marketing Digital, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">SEO, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Publicidad, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Gestión de Redes Sociales, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Email Marketing, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Branding, Próximamente</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📖 Blog<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu blog">
+            <li><a href="blog.html">Blog Pacozom</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">ℹ️ Sobre Nosotros<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu sobre nosotros">
+            <li><a href="quienes-somos.html">¿Quiénes Somos?</a></li>
+            <li><a href="quienes-somos.html#qs-historia">Historia</a></li>
+            <li><a href="manual-corporativo.html" aria-current="page">Manual Corporativo</a></li>
+            <li><button class="menu-collab-premium" data-open-collab-modal aria-label="Colaboraciones y sinergias con Paco" role="menuitem">🤝 Colaboraciones &amp; Sinergias</button></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
+            <li><a href="donaciones.html">💛 Donaciones</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808" target="_blank" rel="noopener noreferrer">🛍️ Donación Comprando Afiliación</a></li>
+            <li><a href="gracias.html">🙏 Gracias a mis clientes</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <button class="submenu-trigger" aria-expanded="false">📞 Contáctanos<span class="submenu-arrow">▼</span></button>
+          <ul class="submenu" aria-label="submenu contáctanos">
+            <li><button class="menu-contact-premium" data-open-contact-modal aria-label="Contacto directo con Paco" role="menuitem">🚀 Contacto Directo</button></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhPK91KPSCJB4-ZLhxTHnD9JTOB9YDy7W8Dfpz0TqrMXrUQ/viewform">📬 Newsletter</a></li>
+            <li><a class="menu-soon" aria-disabled="true">📋 Formulario, Próximamente</a></li>
+            <li><a href="https://t.me/+73RwEETHmWkyNzI0">💬 Grupo Telegram</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="menu-overlay" aria-hidden="true"></div>
+  </div>
+</header>
+<!--
+  PÁGINA MANUAL CORPORATIVO
+  - Las 16 páginas del manual están en WordPress: wp-content/uploads/2026/11/1-3.png … 4-3.png y 5-2.png … 16-2.png (versión centrada, encajan entre sí: el carrusel va sin hueco entre páginas)
+  - El carrusel no usa librerías (scroll-snap + botones, script al final). Al pulsar una página se abre el visor ampliado (js/vuelos-dron-lightbox.js).
+  - En el texto se han corregido las erratas que tienen las imágenes (Buyer persona, LinkedIn, simbolizan, sofisticación, exclusividad).
+  - [REVISAR] La imagen 15 muestra el teléfono +3463367168 (le falta un dígito). El correcto es +34 632 367 168.
+-->
+<section class="mc-hero" aria-labelledby="mc-title">
+  <div class="container">
+    <div class="mc-hero__grid">
+      <div>
+        <span class="mc-badge">📘 Manual corporativo</span>
+        <h1 id="mc-title">La identidad de <span>PACOZOM</span>, página a página</h1>
+        <p class="mc-hero__lead">El manual corporativo es el documento que define quién es una marca: su logo, sus colores, su tono, sus valores y a quién se dirige. Es la guía que hace que PACOZOM se vea y suene igual en la web, en las redes y en cada tarjeta de visita.</p>
+        <p class="mc-hero__lead">Aquí te enseño el manual de mi propia marca para que veas cómo está construida por dentro… y para que te inspires a crear el tuyo.</p>
+        <ul class="mc-chips" aria-label="Ir a una sección">
+          <li><a href="#mc-carrusel">📖 Ver el manual</a></li>
+          <li><a href="#mc-logo">👑 Logo</a></li>
+          <li><a href="#mc-valores">💎 Valores</a></li>
+          <li><a href="#mc-cliente">🎯 Cliente ideal</a></li>
+          <li><a href="#mc-colores">🎨 Colores</a></li>
+          <li><a href="#mc-tipografia">🔤 Tipografía</a></li>
+          <li><a href="#mc-tip">💡 Crea el tuyo</a></li>
+        </ul>
+      </div>
+      <figure class="mc-hero__photo">
+        <img src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/1-3.png?w=700&amp;quality=80" width="800" height="800" fetchpriority="high" decoding="async" alt="Portada del manual corporativo: Paco Valverde, PACOZOM, en un círculo amarillo sobre fondo azul marino" style="cursor:default">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<main class="container mc-main">
+
+  <!-- CARRUSEL CON LAS 16 PÁGINAS -->
+  <section id="mc-carrusel" class="card mc-section" aria-labelledby="mc-carrusel-title">
+    <h2 id="mc-carrusel-title">📖 Recorre el manual completo</h2>
+    <p>Desliza o usa las flechas para pasar de página. Pulsa cualquier página para verla en grande y acercarte.</p>
+    <div class="mc-carousel">
+      <ul class="mc-track" id="mc-track" tabindex="0" aria-label="Páginas del manual corporativo. Usa las flechas del teclado para desplazarte.">
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/1-3.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/1-3.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 1: portada del manual corporativo de Paco Valverde, PACOZOM"><figcaption>1 · Portada</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/2-4.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/2-4.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 2: el logo de PACOZOM, un escudo dorado con alas, corona y las letras PCZ"><figcaption>2 · Logo</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/3-3.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/3-3.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 3: significado del logo. Elevamos tu negocio a las alturas: las alas simbolizan el impulso y la velocidad, y la corona simboliza el éxito"><figcaption>3 · Significado del logo</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/4-3.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/4-3.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 4: nombre de negocio, PACOZOM, con el logo dentro de la letra O"><figcaption>4 · Nombre de negocio</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/5-2.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/5-2.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 5: idea de negocio, enseñar marketing digital y hacer venta online"><figcaption>5 · Idea de negocio</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/6-2.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/6-2.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 6: valores de marca, conocimiento, emprendimiento, éxito y sostenibilidad"><figcaption>6 · Valores de marca</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/7-2.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/7-2.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 7: buyer persona o cliente ideal, emprendedor, CEO o empresa; bien vestido; en LinkedIn, Facebook e Instagram; de 25 a 65 años"><figcaption>7 · Cliente ideal</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/8-2.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/8-2.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 8: personalidad de marca, un tono neutro, amigable, educado y con intención de fidelizar al cliente"><figcaption>8 · Personalidad de marca</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/9-2.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/9-2.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 9: colores de marca y su significado, dorado, blanco y azul marino"><figcaption>9 · Colores y significado</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/10-2.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/10-2.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 10: storytelling, el nacimiento de PACOZOM en el universo digital"><figcaption>10 · Storytelling</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/11-2.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/11-2.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 11: colores del logo y sus códigos, azul oscuro #0D048A, oro #CC9F0A, dark goldenrod #B8860B y dark gold #9E6E2F"><figcaption>11 · Colores del logo</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/12-2.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/12-2.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 12: tipografías de la marca, Anton, Lilita One, Rowdies y Cinzel Decorative"><figcaption>12 · Tipografía</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/13-2.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/13-2.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 13: eslogan, ¡Potencia tu emprendimiento o negocio en línea con PACOZOM!"><figcaption>13 · Eslogan</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/14-2.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/14-2.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 14: slogan, si quieres destacar no dudes a PACOZOM hablar"><figcaption>14 · Slogan</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/15-2.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/15-2.png?quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Página 15: ¡Contáctame ahora! Redes sociales @Pacozom y correo Pacozom@hotmail.com"><figcaption>15 · Contacto</figcaption></figure></li>
+        <li class="mc-slide"><figure style="margin:0"><img class="vuelos-dron-lightbox-trigger" src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/16-2.png?w=700&amp;quality=80" data-full="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/16-2.png?quality=80" width="647" height="545" loading="lazy" decoding="async" alt="Página 16: cuatro fotos de Paco Valverde en círculos amarillos, su imagen de marca"><figcaption>16 · Mi imagen</figcaption></figure></li>
+      </ul>
+      <div class="mc-carousel__bar">
+        <button type="button" class="mc-carousel__btn" id="mc-prev" aria-label="Página anterior" aria-controls="mc-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="mc-carousel__btn2" id="mc-prev2" aria-label="Página anterior" aria-controls="mc-track">‹</button>
+        <span class="mc-carousel__count" id="mc-count" aria-live="polite">1 / 16</span>
+        <button type="button" class="mc-carousel__btn2" id="mc-next2" aria-label="Página siguiente" aria-controls="mc-track">›</button>
+        <button type="button" class="mc-carousel__btn" id="mc-next" aria-label="Página siguiente" aria-controls="mc-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. LOGO Y SIGNIFICADO -->
+  <section id="mc-logo" class="card mc-section" aria-labelledby="mc-logo-title">
+    <h2 id="mc-logo-title"><span class="mc-num">1</span>El logo y su significado</h2>
+    <div class="mc-split">
+      <figure><img src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/2-4.png?w=640&amp;quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Logo de PACOZOM: escudo dorado con alas, corona y las letras PCZ sobre fondo azul marino" style="cursor:default"></figure>
+      <div>
+        <p class="mc-quote">“Elevamos tu negocio a las alturas.”</p>
+        <p>Cada elemento del logo tiene un porqué:</p>
+        <ul>
+          <li><strong>Las alas</strong> simbolizan el impulso y la velocidad.</li>
+          <li><strong>La corona</strong> simboliza el éxito.</li>
+          <li><strong>Las letras PCZ</strong> resumen el nombre de la marca en un sello fácil de recordar.</li>
+        </ul>
+        <p>La misión que hay detrás: que tu negocio alcance su máximo potencial.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. NOMBRE E IDEA DE NEGOCIO -->
+  <section class="card mc-section" aria-labelledby="mc-nombre-title">
+    <h2 id="mc-nombre-title"><span class="mc-num">2</span>Nombre e idea de negocio</h2>
+    <div class="mc-grid">
+      <div class="mc-card"><h3>🏷️ Nombre</h3><p><strong>PACOZOM</strong>. En el logotipo, el escudo PCZ ocupa el lugar de la letra O, así el nombre y el símbolo forman una sola pieza.</p></div>
+      <div class="mc-card"><h3>💡 Idea de negocio</h3><p><strong>Enseñar marketing digital y hacer venta online.</strong> Dos caminos con un mismo objetivo: ayudarte a vender más.</p></div>
+    </div>
+  </section>
+
+  <!-- 3. VALORES -->
+  <section id="mc-valores" class="card mc-section" aria-labelledby="mc-valores-title">
+    <h2 id="mc-valores-title"><span class="mc-num">3</span>Valores de marca</h2>
+    <ul class="mc-values">
+      <li><strong aria-hidden="true">🧠</strong><span>Conocimiento</span><small>Aprender y compartir lo aprendido.</small></li>
+      <li><strong aria-hidden="true">🌱</strong><span>Emprendimiento</span><small>Atreverse a empezar y a crecer.</small></li>
+      <li><strong aria-hidden="true">🏆</strong><span>Éxito</span><small>Trabajar para que tu negocio llegue lejos.</small></li>
+      <li><strong aria-hidden="true">♻️</strong><span>Sostenibilidad</span><small>Prácticas responsables que respetan a las personas y al medio ambiente.</small></li>
+    </ul>
+  </section>
+
+  <!-- 4. CLIENTE IDEAL -->
+  <section id="mc-cliente" class="card mc-section" aria-labelledby="mc-cliente-title">
+    <h2 id="mc-cliente-title"><span class="mc-num">4</span>Cliente ideal (buyer persona)</h2>
+    <p>Saber a quién te diriges es la base de todo. Este es el cliente ideal de PACOZOM:</p>
+    <div class="mc-grid">
+      <div class="mc-card"><h3>👔 Tipo de persona</h3><p>Emprendedor, CEO o empresa.</p></div>
+      <div class="mc-card"><h3>🧥 Cómo suele vestir</h3><p>Va bien vestido. Tiene un negocio o está emprendiendo.</p></div>
+      <div class="mc-card"><h3>❤️ Relaciones</h3><p>Suele tener pareja y casa, y busca emprender o mejorar la visibilidad de su negocio.</p></div>
+      <div class="mc-card"><h3>📱 Redes sociales</h3><p>LinkedIn, Facebook e Instagram.</p></div>
+      <div class="mc-card"><h3>🌍 En general</h3><p>Hombres y mujeres de 25 a 65 años, sobre todo de la Unión Europea, aunque puede ser de cualquier parte del mundo, con un negocio o con ganas de emprender.</p></div>
+    </div>
+  </section>
+
+  <!-- 5. PERSONALIDAD Y TONO -->
+  <section class="card mc-section" aria-labelledby="mc-tono-title">
+    <h2 id="mc-tono-title"><span class="mc-num">5</span>Personalidad y tono de marca</h2>
+    <p class="mc-quote">“Mi tono será neutro, amigable, educado y con la intención de fidelizar al cliente.”</p>
+    <p>Por eso en PACOZOM se habla de tú, con cercanía y respeto, sin tecnicismos innecesarios y pensando siempre en construir una relación a largo plazo.</p>
+  </section>
+
+  <!-- 6. COLORES -->
+  <section id="mc-colores" class="card mc-section" aria-labelledby="mc-colores-title">
+    <h2 id="mc-colores-title"><span class="mc-num">6</span>Colores y su significado</h2>
+    <div class="mc-grid">
+      <div class="mc-card"><h3>✨ Dorado</h3><p>Se asocia con el lujo, la calidad y el prestigio. Da al logo una apariencia elegante y transmite sofisticación y exclusividad.</p></div>
+      <div class="mc-card"><h3>⚪ Blanco</h3><p>Representa pureza, simplicidad y limpieza. Hace que el logo sea más legible y atractivo.</p></div>
+      <div class="mc-card"><h3>🔵 Azul marino</h3><p>Se asocia con la profesionalidad, la confianza y la estabilidad. El fondo azul marino transmite que la marca es seria y digna de confianza.</p></div>
+    </div>
+    <h3 style="margin-top:22px;color:#fff">🎨 Códigos de color del logo</h3>
+    <ul class="mc-colors">
+      <li class="mc-color"><div class="mc-color__swatch" style="background:#0D048A"></div><div class="mc-color__info"><strong>Azul oscuro</strong><code>#0D048A</code></div></li>
+      <li class="mc-color"><div class="mc-color__swatch" style="background:#CC9F0A"></div><div class="mc-color__info"><strong>Oro (Chinese gold)</strong><code>#CC9F0A</code></div></li>
+      <li class="mc-color"><div class="mc-color__swatch" style="background:#B8860B"></div><div class="mc-color__info"><strong>Dark goldenrod</strong><code>#B8860B</code></div></li>
+      <li class="mc-color"><div class="mc-color__swatch" style="background:#9E6E2F"></div><div class="mc-color__info"><strong>Dark gold</strong><code>#9E6E2F</code></div></li>
+      <li class="mc-color"><div class="mc-color__swatch" style="background:#FFFFFF"></div><div class="mc-color__info"><strong>Blanco</strong><code>#FFFFFF</code></div></li>
+    </ul>
+  </section>
+
+  <!-- 7. TIPOGRAFÍA (se muestra la imagen del manual; no se cargan fuentes nuevas en la web) -->
+  <section id="mc-tipografia" class="card mc-section" aria-labelledby="mc-tipo-title">
+    <h2 id="mc-tipo-title"><span class="mc-num">7</span>Tipografía</h2>
+    <div class="mc-split">
+      <figure><img src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/12-2.png?w=640&amp;quality=80" width="800" height="800" loading="lazy" decoding="async" alt="Muestra de las cuatro tipografías de la marca: Anton, Lilita One, Rowdies y Cinzel Decorative" style="cursor:default"></figure>
+      <div>
+        <p>Cuatro tipografías dan personalidad a los diseños de PACOZOM: letras fuertes para los titulares y un toque clásico y elegante para el nombre.</p>
+        <ul class="mc-fonts">
+          <li>Anton</li>
+          <li>Lilita One</li>
+          <li>Rowdies</li>
+          <li>Cinzel Decorative</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. STORYTELLING -->
+  <section class="card mc-section" aria-labelledby="mc-story-title">
+    <h2 id="mc-story-title"><span class="mc-num">8</span>Storytelling</h2>
+    <p class="mc-quote">“En el vasto universo digital, donde las marcas luchan por destacar, nació PACOZOM: tu aliado para elevar a emprendedores y marcas en su viaje digital. Juntos conquistaremos el espacio virtual y dejaremos nuestra huella en el mundo digital.”</p>
+    <p style="margin-top:12px">¿Quieres conocer la historia de la persona detrás de la marca? <a href="quienes-somos.html#qs-historia">Lee mi historia</a>.</p>
+  </section>
+
+  <!-- 9. ESLÓGANES -->
+  <section class="card mc-section" aria-labelledby="mc-slogan-title">
+    <h2 id="mc-slogan-title"><span class="mc-num">9</span>Eslóganes</h2>
+    <div class="mc-grid">
+      <div class="mc-card"><p class="mc-quote" style="margin:0">“¡Potencia tu emprendimiento o negocio en línea con PACOZOM!”</p></div>
+      <div class="mc-card"><p class="mc-quote" style="margin:0">“Si quieres destacar, no dudes a PACOZOM hablar.”</p></div>
+      <div class="mc-card"><p class="mc-quote" style="margin:0">“Tu éxito es nuestra misión.”</p></div>
+    </div>
+  </section>
+
+  <!-- 10. IMAGEN PERSONAL -->
+  <section class="card mc-section" aria-labelledby="mc-imagen-title">
+    <h2 id="mc-imagen-title"><span class="mc-num">10</span>Mi imagen</h2>
+    <div class="mc-split">
+      <figure><img src="https://pacozomcom.wordpress.com/wp-content/uploads/2026/11/16-2.png?w=640&amp;quality=80" width="647" height="545" loading="lazy" decoding="async" alt="Cuatro fotos de Paco Valverde dentro de círculos amarillos" style="cursor:default"></figure>
+      <div>
+        <p>En una marca personal, la cara de la marca también forma parte de la identidad. Mis fotos dentro de un círculo amarillo aparecen en las tarjetas de visita, los carteles y las redes, y hacen que me reconozcas al instante.</p>
+        <p>Siempre con el mismo estilo: fondo amarillo de la marca, ropa oscura y una sonrisa cercana, que encaja con el tono amigable de PACOZOM.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIP DE MARKETING -->
+  <section id="mc-tip" class="card mc-section" aria-labelledby="mc-tip-title" style="border:1px solid rgba(227,208,67,0.35)">
+    <h2 id="mc-tip-title">💡 Tip de marketing: ¿por qué tu negocio necesita un manual corporativo?</h2>
+    <ul>
+      <li><strong>Te reconocen al instante:</strong> si usas siempre los mismos colores, letras y tono, la gente te identifica antes incluso de leer tu nombre.</li>
+      <li><strong>Transmites profesionalidad:</strong> una imagen coherente da confianza, y la confianza es lo que hace que te compren.</li>
+      <li><strong>Ahorras tiempo:</strong> cada vez que diseñas un cartel o una publicación, ya sabes qué colores y qué letras usar.</li>
+      <li><strong>Puedes delegar:</strong> si contratas a un diseñador o a un community manager, el manual le dice exactamente cómo es tu marca.</li>
+    </ul>
+    <div class="mc-box">
+      <p>🛠️ <strong>Crea el manual de tu marca en 6 pasos:</strong></p>
+      <ol class="mc-steps">
+        <li>Tu logo y lo que significa.</li>
+        <li>Tus colores, con sus códigos exactos.</li>
+        <li>Tus tipografías (dos o tres como máximo para empezar).</li>
+        <li>Tu tono de voz: cómo hablas a tus clientes.</li>
+        <li>Tu cliente ideal: a quién te diriges.</li>
+        <li>Tu eslogan: una frase corta que resuma lo que haces.</li>
+      </ol>
+    </div>
+    <div class="mc-box">
+      <p>🤝 <strong>¿Prefieres que lo hagamos juntos?</strong> Yo creé el manual de <strong style="color:#e3d043">PACOZOM</strong> y también el de <a href="https://xxhealthyandhappyxx-cpu.github.io/-Healthy-And-happy-valverde/intro.html" target="_blank" rel="noopener noreferrer" style="color:#ff6b6b;font-weight:700;text-decoration-color:rgba(255,107,107,0.6);text-underline-offset:3px">Healthy &amp; Happy Valverde</a>: dos marcas muy distintas, una de marketing y otra de salud. Puedo ayudarte con el de tu marca, completo o solo la parte que te falte: logo y su significado, colores, tipografías, cliente ideal, tono de voz o eslogan.</p>
+      <p style="margin-top:8px">Así funciona: me cuentas tu negocio, te hago una propuesta a tu medida y, si te encaja, nos ponemos manos a la obra.</p>
+    </div>
+    <div class="mc-actions">
+      <button class="button primary" data-open-contact-modal data-contact-service="manual-corporativo">¿Te ayudo a crear el manual de tu marca?</button>
+    </div>
+  </section>
+
+  <!-- LLAMADA FINAL (texto de la página antigua, mejorado) -->
+  <section class="card mc-section mc-final" aria-labelledby="mc-final-title">
+    <h2 id="mc-final-title">Aprende marketing digital con PACOZOM</h2>
+    <p>Gracias por recorrer mi manual y por ser parte de esta comunidad. Si quieres dar el siguiente paso, empieza hoy tu viaje digital.</p>
+    <div class="mc-actions">
+      <a class="button primary" href="cursos/cursos.html">¡Empieza tu viaje digital!</a>
+      <a class="button outline" href="quienes-somos.html">Conóceme</a>
+    </div>
+  </section>
+</main>
+
+<!-- Footer (copiado de vuelos-dron.html para consistencia de redes) -->
+<footer class="footer">
+  <div class="container">
+    <div class="social-links footer-row" aria-label="Redes y página web de Pacozom">
+      <a class="social small-web web-left" href="paginahome.html" aria-label="Web Pacozom izquierda">
+        <img src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Pacozom" class="small-footer-logo" />
+      </a>
+      <div class="social-center">
+        <a class="social fb-center" href="https://www.facebook.com/profile.php?id=100093509592951" target="_blank" rel="noopener noreferrer" aria-label="Facebook Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 12C22 6.48 17.52 2 12 2S2 6.48 2 12c0 4.84 3.44 8.84 7.94 9.8v-6.93H7.9v-2.87h2.04V9.41c0-2.02 1.2-3.13 3.03-3.13.88 0 1.8.16 1.8.16v1.98h-1.01c-1 0-1.31.62-1.31 1.26v1.5h2.23l-.36 2.87h-1.87V21.8C18.56 20.84 22 16.84 22 12z" fill="#1877F2"/></svg>
+        </a>
+        <a class="social ig-center" href="https://www.instagram.com/pacozom/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pacozom">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919A118.66 118.66 0 0 1 12 2.163zm0 1.441c-3.143 0-3.505.012-4.73.068-2.79.128-3.975 1.31-4.103 4.103-.056 1.225-.068 1.586-.068 4.73s.012 3.505.068 4.73c.128 2.793 1.31 3.975 4.103 4.103 1.225.056 1.586.068 4.73.068 3.143 0 3.505-.012 4.73-.068 2.79-.128 3.975-1.31 4.103-4.103.056-1.225.068-1.586.068-4.73s-.012-3.505-.068-4.73c-.128-2.793-1.31-3.975-4.103-4.103-1.225-.056-1.586-.068-4.73-.068zm0 2.882a4.51 4.51 0 1 0 0 9.02 4.51 4.51 0 0 0 0-9.02zm0 7.538a3.028 3.028 0 1 1 0-6.056 3.028 3.028 0 0 1 0 6.056zm4.908-7.167a1.08 1.08 0 1 0 0-2.16 1.08 1.08 0 0 0 0 2.16z" fill="#E1306C"/></svg>
+        </a>
+        <a class="social" href="https://www.youtube.com/channel/UCYglOKrAM95nyPqcSDPjG0Q" target="_blank" rel="noopener noreferrer" aria-label="YouTube Pacozom"><i class="fa-brands fa-youtube" style="font-size:24px;color:#FF0000"></i></a>
+        <a class="social" href="https://www.tiktok.com/@pacozom" target="_blank" rel="noopener noreferrer" aria-label="TikTok Pacozom"><i class="fa-brands fa-tiktok" style="font-size:24px;color:#000;background:#fff;padding:5px;border-radius:5px"></i></a>
+        <a class="social" href="https://es.pinterest.com/pacovalverdepealver/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest Pacozom"><i class="fa-brands fa-pinterest" style="font-size:24px;color:#E60023"></i></a>
+        <a class="social x-center" href="https://x.com/ValverdePaco" target="_blank" rel="noopener noreferrer" aria-label="X Pacozom"><img src="images/x.png" alt="X Pacozom" class="x-icon"/></a>
+        <a class="social li-center" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Pacozom"><i class="fa-brands fa-linkedin" style="font-size:24px;color:#0077b5"></i></a>
+        <a class="social tg-center" href="https://t.me/Pacozom" target="_blank" rel="noopener noreferrer" aria-label="Telegram Pacozom"><i class="fa-brands fa-telegram" style="font-size:24px;color:#26A5E4" aria-hidden="true"></i></a>
+      </div>
+      <a class="social small-web web-right" href="paginahome.html" aria-label="Web Pacozom derecha"><img src="https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png" alt="Pacozom" class="small-footer-logo"/></a>
+    </div>
+    <p>© 2026 Pacozom — Manual corporativo. Autor: Paco Valverde</p>
+  </div>
+</footer>
+
+<!-- MODAL DE CONTACTO (genérico de Pacozom; js/contact-direct-modal.js) -->
+<div id="contact-modal-backdrop" class="contact-modal-backdrop contact-modal-hidden" aria-hidden="true"></div>
+<div id="contact-modal-container" class="contact-modal-container contact-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+  <div class="contact-modal-box">
+    <button id="contact-modal-close" class="contact-modal-close" aria-label="Cerrar diálogo">×</button>
+    <div class="contact-modal-header">
+      <h2 id="contact-modal-title">¿Cómo puedo ayudarte?</h2>
+      <p>Cuéntame primero en qué puedo ayudarte, luego elige tu método de contacto preferido</p>
+    </div>
+    <div class="contact-form-section">
+      <div class="contact-service-field">
+        <label for="contact-service">¿En qué puedo ayudarte? <span class="required">*</span></label>
+        <select id="contact-service" class="contact-service-select" aria-label="Selecciona el tipo de servicio">
+          <option value="">-- Elige una opción --</option>
+          <option value="tienda-online">🛒 Tienda Online</option>
+          <option value="marketing-digital">📱 Marketing Digital</option>
+          <option value="mentoria">🎓 Mentoría y Consultoría</option>
+          <option value="cursos">📚 Cursos y Formación</option>
+          <option value="branding">🎨 Branding y Diseño</option>
+          <option value="seo">🔍 SEO y Posicionamiento</option>
+          <option value="redes-sociales">📲 Redes Sociales</option>
+          <option value="otro">💡 Otro (especificar en mensaje)</option>
+        </select>
+      </div>
+      <div class="contact-details-field">
+        <label for="contact-details">Cuéntame más (opcional)</label>
+        <textarea id="contact-details" class="contact-details-textarea" placeholder="Ejemplo: Quiero conseguir más clientes en Instagram..." maxlength="200" aria-label="Detalles adicionales"></textarea>
+        <span class="char-count"><span id="char-count">0</span>/200</span>
+      </div>
+    </div>
+    <div class="contact-options">
+      <button class="contact-option-btn" data-contact-method="whatsapp" aria-label="Contactar por WhatsApp">
+        <div class="contact-icon">💬</div>
+        <h3>💬 WhatsApp</h3>
+        <p>Chat rápido e inmediato</p>
+      </button>
+      <button class="contact-option-btn" data-contact-method="email" aria-label="Contactar por Email">
+        <div class="contact-icon">📧</div>
+        <h3>📧 Email</h3>
+        <p>Mensaje profesional con detalles</p>
+      </button>
+      <button class="contact-option-btn" data-contact-method="telegram" aria-label="Contactar por Telegram">
+        <div class="contact-icon">✈️</div>
+        <h3>✈️ Telegram</h3>
+        <p>Contacto privado y seguro</p>
+      </button>
+    </div>
+    <div id="contact-validation-msg" class="contact-validation-msg" aria-live="polite" aria-atomic="true"></div>
+    <div class="contact-modal-footer">
+      <p><strong>⏱️ Respuesta en 24h</strong></p>
+      <p>Estaré encantado de ayudarte</p>
+    </div>
+  </div>
+</div>
+
+<!-- VISOR AMPLIADO DE FOTOS (mismo script que vuelos-dron e impresion-3d) -->
+<div id="vuelos-dron-lightbox-modal" class="lightbox-modal" aria-hidden="true">
+  <div class="lightbox-modal__inner" role="dialog" aria-label="Visualizador de las páginas del manual">
+    <button id="vuelos-dron-lightbox-close" class="lightbox-modal__close" aria-label="Cerrar galería">✕</button>
+    <button id="vuelos-dron-lightbox-zoom" class="lightbox-modal__zoom" type="button" aria-pressed="false">➕ Acercar</button>
+    <button id="vuelos-dron-lightbox-prev" class="lightbox-modal__nav lightbox-modal__prev" aria-label="Imagen anterior">❮</button>
+    <img id="vuelos-dron-lightbox-image" src="" alt="" class="lightbox-modal__image">
+    <button id="vuelos-dron-lightbox-next" class="lightbox-modal__nav lightbox-modal__next" aria-label="Siguiente imagen">❯</button>
+    <div class="lightbox-modal__counter">
+      <span id="vuelos-dron-lightbox-current">1</span> / <span id="vuelos-dron-lightbox-total">1</span>
+    </div>
+  </div>
+</div>
+
+  <!-- ===== MODAL DE COLABORACIONES ===== -->
+  <div id="collab-modal-backdrop" class="collab-modal-backdrop collab-modal-hidden" aria-hidden="true"></div>
+  <div id="collab-modal-container" class="collab-modal-container collab-modal-hidden" role="dialog" aria-modal="true" aria-labelledby="collab-modal-title">
+    <div class="collab-modal-box">
+      <!-- Botón cerrar -->
+      <button id="collab-modal-close" class="collab-modal-close" aria-label="Cerrar diálogo">×</button>
+
+      <!-- Header -->
+      <div class="collab-modal-header">
+        <h2 id="collab-modal-title">🤝 Colaboremos Juntos</h2>
+        <p>Cuéntame tu propuesta de colaboración y elige cómo quieres contactarme</p>
+      </div>
+
+      <!-- Formulario -->
+      <div class="collab-form-section">
+        <!-- Campo de tipo de colaboración -->
+        <div class="collab-type-field">
+          <label for="collab-type">Tipo de Colaboración <span class="required">*</span></label>
+          <select id="collab-type" class="collab-type-select" aria-label="Selecciona el tipo de colaboración">
+            <option value="">-- Elige una opción --</option>
+            <option value="podcast-entrevista">🎙️ Podcast/Entrevista</option>
+            <option value="affiliate-programa">💰 Programa Afiliado</option>
+            <option value="contenido-colaborativo">📝 Contenido Colaborativo</option>
+            <option value="alianza-estrategica">🏢 Alianza Estratégica</option>
+            <option value="evento-conferencia">🎤 Evento/Conferencia</option>
+            <option value="producto-conjunto">🛍️ Producto Conjunto</option>
+            <option value="otro-propuesta">✨ Otra Propuesta</option>
+          </select>
+        </div>
+
+        <!-- Campo de detalles -->
+        <div class="collab-details-field">
+          <label for="collab-details">Cuéntame más sobre tu propuesta (opcional)</label>
+          <textarea id="collab-details" class="collab-details-textarea" placeholder="Comparte los detalles de tu propuesta de colaboración..." maxlength="300" aria-label="Detalles de colaboración"></textarea>
+          <span class="char-count"><span id="collab-char-count">0</span>/300</span>
+        </div>
+      </div>
+
+      <!-- Opciones de contacto -->
+      <div class="collab-options two-col">
+        <!-- WhatsApp -->
+        <button class="collab-option-btn" data-collab-method="whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="collab-icon">💬</div>
+          <h3>💬 WhatsApp</h3>
+          <p>Mensaje rápido</p>
+        </button>
+
+        <!-- Email -->
+        <button class="collab-option-btn" data-collab-method="email" aria-label="Contactar por Email">
+          <div class="collab-icon">📧</div>
+          <h3>📧 Email</h3>
+          <p>Propuesta formal</p>
+        </button>
+
+        <!-- Telegram -->
+        <button class="collab-option-btn" data-collab-method="telegram" aria-label="Contactar por Telegram">
+          <div class="collab-icon">✈️</div>
+          <h3>✈️ Telegram</h3>
+          <p>Chat privado</p>
+        </button>
+      </div>
+
+      <!-- Mensaje de validación -->
+      <div id="collab-validation-msg" class="collab-validation-msg" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Footer con info -->
+      <div class="collab-modal-footer">
+        <p><strong>⚡ Me encanta colaborar</strong></p>
+        <p>Exploremos oportunidades juntos para crear algo genial</p>
+      </div>
+    </div>
+  </div>
+
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/consulta-modal.js"></script>
+<script src="js/contact-direct-modal.js"></script>
+<script src="js/collab-modal.js"></script>
+<script src="js/venta-productos-modal.js"></script>
+<script src="js/vuelos-dron-lightbox.js"></script>
+<script>
+  /* Carrusel del manual: botones ‹ ›, contador y teclado. Sin librerías. */
+  (function () {
+    'use strict';
+    var track = document.getElementById('mc-track');
+    var prev = document.getElementById('mc-prev');
+    var next = document.getElementById('mc-next');
+    var count = document.getElementById('mc-count');
+    var prev2 = document.getElementById('mc-prev2');
+    var next2 = document.getElementById('mc-next2');
+    if (!track || !prev || !next) return;
+    var slides = track.querySelectorAll('.mc-slide');
+    var total = slides.length;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function current() {
+      if (track.scrollLeft <= 4) return 0;
+      if (track.scrollLeft >= track.scrollWidth - track.clientWidth - 4) return total - 1;
+      var center = track.scrollLeft + track.clientWidth / 2, best = 0, dist = Infinity;
+      for (var i = 0; i < total; i++) {
+        var s = slides[i], c = s.offsetLeft - track.offsetLeft + s.offsetWidth / 2, d = Math.abs(c - center);
+        if (d < dist) { dist = d; best = i; }
+      }
+      return best;
+    }
+    // idx = página objetivo. Se actualiza al pulsar (aunque el desplazamiento siga en marcha) y al terminar de deslizar con el dedo.
+    var idx = 0, moving = false;
+    function show(i) {
+      count.textContent = (i + 1) + ' / ' + total;
+      prev.disabled = i === 0;
+      next.disabled = i === total - 1;
+      if (prev2) prev2.disabled = prev.disabled;
+      if (next2) next2.disabled = next.disabled;
+    }
+    function goTo(i) {
+      idx = Math.max(0, Math.min(total - 1, i));
+      var s = slides[idx];
+      var left = s.offsetLeft - track.offsetLeft - (track.clientWidth - s.offsetWidth) / 2;
+      moving = true;
+      show(idx);
+      track.scrollTo({ left: left, behavior: reduce ? 'auto' : 'smooth' });
+    }
+    function update() { moving = false; idx = current(); show(idx); }
+    prev.addEventListener('click', function () { goTo(idx - 1); });
+    next.addEventListener('click', function () { goTo(idx + 1); });
+    if (prev2) prev2.addEventListener('click', function () { goTo(idx - 1); });
+    if (next2) next2.addEventListener('click', function () { goTo(idx + 1); });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); goTo(idx + 1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(idx - 1); }
+    });
+    var t;
+    track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(update, moving ? 250 : 80); }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  })();
+</script>
+</body>
+</html>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Propuesta de Servicios Digitales — Pacozom | Redes, Email, Web</title>
-  <meta name="description" content="Servicios digitales profesionales: gestión de redes sociales, email marketing, diseño web y consultoría online. Pacozom te ayuda a crecer tu negocio en 30 días.">
+  <meta name="description" content="Servicios digitales profesionales: gestión de redes sociales, email marketing, diseño web y consultoría online. Precios claros y entregables concretos. Pide tu presupuesto por WhatsApp.">
   <meta name="theme-color" content="#172f3e">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="css/style.css">
@@ -13,7 +13,7 @@
   <!-- Fallback CSS minimal -->
   <style>
     body{background:#172f3e;color:#fff;font-family:Arial, Helvetica, sans-serif;margin:0;padding:18px}
-    a{color:#1e90ff}
+    a{color:#e3d043}
   </style>
   <link rel="stylesheet" href="css/collab-modal.css">
   <link rel="icon" href="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png">
@@ -25,6 +25,85 @@
     .card{padding:22px}
     .center-features-inner .feature{margin:12px 0}
     @media (max-width:980px){.container{padding:20px}.card{padding:16px}}
+    /* Botones de contacto (WhatsApp) */
+    .sv-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+    .sv-cta--center{justify-content:center}
+    .intro.card > p{max-width:860px;margin-left:auto;margin-right:auto;text-align:center}
+    .sv-cta .button{min-height:44px;display:inline-flex;align-items:center;justify-content:center;text-align:center;white-space:normal}
+    #presupuesto{scroll-margin-top:90px}
+    /* Desplegables de detalle y preguntas frecuentes */
+    .sv-details__intro{margin:0 0 14px;color:rgba(255,255,255,0.85)}
+    .sv-fold{margin-top:10px;border-radius:14px;background:#0f2430;border:1px solid rgba(227,208,67,0.25);overflow:hidden}
+    .sv-fold[open]{border-color:#e3d043}
+    .sv-fold > summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;min-height:56px;padding:14px 16px}
+    .sv-fold > summary::-webkit-details-marker{display:none}
+    .sv-fold > summary:hover{background:rgba(227,208,67,0.06)}
+    .sv-fold > summary:focus-visible{outline:3px solid #e3d043;outline-offset:-3px}
+    .sv-fold__icon{flex:0 0 auto;font-size:24px}
+    .sv-fold__text{flex:1 1 auto;min-width:0}
+    .sv-fold__text strong{display:block;color:#fff;font-size:17px}
+    .sv-fold__text small{display:block;margin-top:2px;color:rgba(255,255,255,0.75);font-size:14px}
+    .sv-fold__price{flex:0 0 auto;color:#e3d043;font-weight:900;font-size:18px;white-space:nowrap}
+    .sv-fold__price::after{content:"＋";display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin-left:12px;border-radius:50%;border:1px solid #e3d043;font-size:16px;vertical-align:middle}
+    .sv-fold[open] .sv-fold__price::after{content:"－";background:#e3d043;color:#172f3e}
+    .sv-fold__body{padding:4px 18px 16px;border-top:1px solid rgba(255,255,255,0.08)}
+    .sv-fold__body h4{margin:14px 0 6px;color:#e3d043}
+    .sv-fold__body ul{margin:0 0 8px;padding-left:20px}
+    .sv-fold__body li{margin-bottom:4px;line-height:1.5}
+    .sv-fold__meta{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:rgba(227,208,67,0.08);border-left:3px solid #e3d043}
+    .sv-faq__all > summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:56px;padding:6px 4px;border-radius:12px}
+    .sv-faq__all > summary::-webkit-details-marker{display:none}
+    .sv-faq__all > summary:hover{background:rgba(227,208,67,0.06)}
+    .sv-faq__all > summary:focus-visible{outline:3px solid #e3d043;outline-offset:2px}
+    .sv-faq__all > summary h2{margin:0}
+    .sv-faq__sub{display:block;margin-top:4px;opacity:.85}
+    .sv-faq__toggle::after{content:"＋";display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;border:1px solid #e3d043;color:#e3d043;font-size:18px;flex-shrink:0}
+    .sv-faq__all[open] .sv-faq__toggle::after{content:"－";background:#e3d043;color:#172f3e}
+    .sv-faq__all[open] > summary{margin-bottom:8px}
+    .sv-q{margin-top:8px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.1)}
+    .sv-q > summary{min-height:48px;display:flex;align-items:center;padding:12px 16px;cursor:pointer;font-weight:700;list-style:none}
+    .sv-q > summary::-webkit-details-marker{display:none}
+    .sv-q > summary::before{content:"＋";margin-right:10px;color:#e3d043;font-weight:900}
+    .sv-q[open] > summary{color:#e3d043}
+    .sv-q[open] > summary::before{content:"－"}
+    .sv-q > p{margin:0;padding:0 16px 14px 40px;line-height:1.6}
+    #detalles,#preguntas{scroll-margin-top:90px}
+    @media (max-width:600px){ .sv-fold > summary{flex-wrap:wrap;gap:8px 12px} .sv-fold__text{flex:1 1 0} .sv-fold__price{flex:1 0 100%;padding-left:36px} .sv-q > p{padding-left:16px} }
+    /* Tarjetas de precios con explicación sencilla */
+    .prices .price-tab-panel:not(.hidden){grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+    .prices .price{flex-direction:column;align-items:stretch;justify-content:flex-start;gap:10px;padding:14px 16px;border:1px solid rgba(227,208,67,0.18)}
+    .prices .price-text{flex:1}
+    .prices .price h3{font-size:16px;line-height:1.3}
+    .prices .price .amount{margin:0;padding-top:8px;border-top:1px solid rgba(255,255,255,0.08);font-size:20px}
+    .prices .price-desc{margin:4px 0 0;font-size:13.5px;line-height:1.45;color:rgba(255,255,255,0.78);font-weight:400}
+
+    /* Calculadora: mismo azul de la web, opciones en tarjetas fáciles de leer y pulsar */
+    #presupuesto.calculator-center{background:linear-gradient(180deg,#1d3a4c 0%,#122a37 100%);border:1px solid rgba(227,208,67,0.35);box-shadow:0 16px 40px rgba(0,0,0,0.3);padding:28px 22px}
+    #presupuesto .calculator-inner > h3{text-align:center;color:#e3d043;font-size:clamp(22px,2.4vw,28px);margin-bottom:6px}
+    #presupuesto .calculator-inner > .sub{text-align:center;margin:0 0 16px}
+    #presupuesto .tab-buttons{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+    #presupuesto .tab-btn{min-height:44px;padding:8px 20px;border-radius:999px;border:1px solid rgba(227,208,67,0.45);background:#0f2430;color:#fff;font-weight:700;font-size:15px}
+    #presupuesto .tab-btn:hover{background:rgba(227,208,67,0.12)}
+    #presupuesto .tab-btn.active{background:#e3d043;border-color:#e3d043;color:#172f3e}
+    #presupuesto .tab-panel:not(.hidden){display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+    #presupuesto .tab-panel label{display:flex;align-items:center;flex-wrap:nowrap;gap:8px 10px;min-height:52px;padding:10px 14px;border-radius:12px;background:#0f2430;border:1px solid rgba(255,255,255,0.1);color:#fff;font-size:15px;line-height:1.35;cursor:pointer;transition:border-color .2s,background .2s}
+    #presupuesto .tab-panel label:has(select),#presupuesto .tab-panel label:has(input[type="number"]){flex-wrap:wrap}
+    #presupuesto .tab-panel label:hover{border-color:rgba(227,208,67,0.6)}
+    #presupuesto .tab-panel label:has(input:checked){border-color:#e3d043;background:rgba(227,208,67,0.12)}
+    #presupuesto .tab-panel label:has(select option:checked:not([value="0"])){border-color:#e3d043;background:rgba(227,208,67,0.12)}
+    #presupuesto .tab-panel input[type="checkbox"]{width:20px;height:20px;flex:0 0 auto;margin:0;accent-color:#e3d043;cursor:pointer}
+    #presupuesto .tab-panel input[type="number"],#presupuesto .tab-panel select{min-height:40px;padding:6px 10px;border-radius:8px;border:1px solid rgba(227,208,67,0.45);background:#172f3e;color:#fff;font:inherit;font-size:15px}
+    #presupuesto .tab-panel input[type="number"]{width:72px}
+    #presupuesto .tab-panel .price-inline{margin-left:auto;flex:0 0 auto;color:#e3d043;font-weight:800;white-space:nowrap}
+    #presupuesto .total-row{margin:20px auto 16px;width:fit-content;padding:10px 26px;border-radius:999px;background:#0f2430;border:1px solid #e3d043;color:#fff;font-size:18px}
+    #presupuesto .total-row strong{color:#e3d043;font-size:24px;margin-left:6px}
+    #presupuesto .calc-cta{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+    #presupuesto .calc-contact-btn{min-width:160px;min-height:64px}
+    #presupuesto .calc-contact-btn.whatsapp-btn{min-width:200px}
+    #presupuesto .calc-telegram-note{margin:10px 0 0;text-align:center;font-size:13.5px;color:rgba(255,255,255,0.75)}
+    @media (max-width:600px){ #presupuesto.calculator-center{padding:20px 12px} #presupuesto .tab-panel:not(.hidden){grid-template-columns:1fr} #presupuesto .calc-contact-btn{min-width:0;flex:1 1 100%} }
+    @media (prefers-reduced-motion: reduce){ #presupuesto .tab-panel label{transition:none} }
+    @media (max-width:600px){.sv-cta .button{width:100%}}
   </style>
   <!-- JSON-LD Schema para SEO -->
   <script type="application/ld+json">
@@ -35,17 +114,17 @@
     "description": "Servicios digitales profesionales: redes sociales, email marketing, diseño web",
     "telephone": "+34632367168",
     "email": "pacozom@hotmail.com",
-    "url": "https://pacozom.com",
     "image": "https://pacozom.wordpress.com/wp-content/uploads/2025/02/pacozom-valverde-.png",
     "sameAs": [
       "https://www.instagram.com/pacozom/",
       "https://www.facebook.com/profile.php?id=100093509592951",
-      "https://www.linkedin.com/in/paco-pacozom-valverde-591610280/"
+      "https://www.linkedin.com/in/paco-pacozom-valverde-591610280/",
+      "https://t.me/Pacozom"
     ],
     "offers": {
       "@type": "AggregateOffer",
       "priceCurrency": "EUR",
-      "lowPrice": "120",
+      "lowPrice": "25",
       "highPrice": "1560"
     }
   }
@@ -70,28 +149,29 @@
           <ul class="submenu" aria-label="submenu tienda online">
             <li><a href="https://es.wallapop.com/user/francov-473397259">Primera Mano</a></li>
             <li><a href="https://es.wallapop.com/user/franciscov-445021808">Segunda Mano</a></li>
-            <li><a href="https://es.wallapop.com/user/nuriab-470208504">Electrónica y Componentes</a></li>
+            <li><a href="https://es.wallapop.com/user/franv-483168789">Electrónica y Componentes</a></li>
+            <li><a href="detectores-metales.html">🧲 Detectores de metales</a></li>
             <li><a href="casas-prefabricadas.html">Casas Prefabricadas</a></li>
             <li><a href="https://es.wallapop.com/item/solar---nave-industrial-en-churra-1195406746">Terrenos</a></li>
             <li class="has-submenu">
               <button class="submenu-trigger" aria-expanded="false">📚 Libros<span class="submenu-arrow">▼</span></button>
               <ul class="submenu" aria-label="submenu libros">
-                <li><a href="https://www.vinted.es/member/121968348-pacovalverde1987">📖 Libros de segunda mano</a></li>
+                <li><a href="https://www.vinted.es/member/3222495350" target="_blank" rel="noopener noreferrer">📖 Libros de segunda mano</a></li>
                 <li><a href="https://buy.stripe.com/3cI28s0HDdLcbMu2eN9sk02">📘 Mi libro - El Método Pacozom</a></li>
               </ul>
             </li>
             <li><a href="nft/nft.html">Tienda NFT</a></li>
-            <li><a href="https://pacozom.wordpress.com/cuidado-de-la-piel-productos-y-cremas/">Cuidado de la piel</a></li>
+            <li><a href="cuidado-piel.html">Cuidado de la piel</a></li>
             <li class="has-submenu">
               <button class="submenu-trigger" aria-expanded="false">Salud & Bienestar<span class="submenu-arrow">▼</span></button>
               <ul class="submenu" aria-label="submenu salud y bienestar">
-                <li><a href="https://healthyandhappyvalverde.wordpress.com/prueba-de-pagina/">Boots</a></li>
-                <li><a href="https://healthyandhappyvalverde.wordpress.com/super-suplemento-fusion-copiar/">Fusion</a></li>
-                <li><a href="https://healthyandhappyvalverde.wordpress.com/blog-2/">Indigo</a></li>
+                <li><a href="suplemento-boost.html">Boost</a></li>
+                <li><a href="suplemento-fusion.html">Fusion</a></li>
+                <li><a href="suplemento-indigo.html">Indigo</a></li>
               </ul>
             </li>
-            <li><a href="https://healthyandhappyvalverde.wordpress.com/home/">Zona Fitness</a></li>
-            <li><a href="#muebles">Muebles, Próximamente</a></li>
+            <li><a href="zona-fitness.html">Zona Fitness</a></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
           </ul>
         </li>
 
@@ -99,14 +179,14 @@
           <button class="submenu-trigger" aria-expanded="false">📚 Cursos<span class="submenu-arrow">▼</span></button>
           <ul class="submenu" aria-label="submenu cursos">
             <li><a href="cursos/cursos.html">Curso Marketing digital</a></li>
-            <li><a href="#">Inversión Segura en Criptomonedas, Próximamente</a></li>
-            <li><a href="#">Curso de Ventas, Próximamente</a></li>
-            <li><a href="#">Curso de Branding, Próximamente</a></li>
-            <li><a href="#chatgpt">Chat GPT, Próximamente</a></li>
-            <li><a href="#potcaster">Potcaster, próximamente</a></li>
-            <li><a href="#canva">Canva, Próximamente</a></li>
-            <li><a href="#woocommerce">Venta online, woocommerce, Próximamente</a></li>
-            <li><a href="#">Creador de Páginas Web, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Inversión Segura en Criptomonedas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Ventas, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Curso de Branding, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Chat GPT, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Potcaster, próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Canva, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Venta online, woocommerce, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Creador de Páginas Web, Próximamente</a></li>
           </ul>
         </li>
 
@@ -114,16 +194,17 @@
           <button class="submenu-trigger" aria-expanded="false">🎯 Servicios<span class="submenu-arrow">▼</span></button>
           <ul class="submenu" aria-label="submenu servicios">
             <li><a href="servicios2.html">Nuestros Servicios</a></li>
-            <li><a href="servicios2.html">Nuestros Presupuestos</a></li>
+            <li><a href="servicios2.html#presupuesto">Nuestros Presupuestos</a></li>
             <li><a href="servicios-ayuda-vender.html">💰 Ayuda a Vender</a></li>
             <li style="display: flex;"><a href="merchandising.html">🎁 Merchandising</a></li>
             <li><a href="vuelos-dron.html">🚁 Vuelos con Dron</a></li>
-            <li><a href="#">Marketing Digital, Próximamente</a></li>
-            <li><a href="#">SEO, Próximamente</a></li>
-            <li><a href="#">Publicidad, Próximamente</a></li>
-            <li><a href="#">Gestión de Redes Sociales, Próximamente</a></li>
-            <li><a href="#">Email Marketing, Próximamente</a></li>
-            <li><a href="#">Branding, Próximamente</a></li>
+            <li><a href="impresion-3d.html">🖨️ Impresión 3D</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Marketing Digital, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">SEO, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Publicidad, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Gestión de Redes Sociales, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Email Marketing, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">Branding, Próximamente</a></li>
           </ul>
         </li>
 
@@ -137,12 +218,14 @@
         <li class="has-submenu">
           <button class="submenu-trigger" aria-expanded="false">ℹ️ Sobre Nosotros<span class="submenu-arrow">▼</span></button>
           <ul class="submenu" aria-label="submenu sobre nosotros">
-            <li><a href="https://pacozom.wordpress.com/dondeestamosquienessomos/">¿Quiénes Somos?</a></li>
-            <li><a href="https://pacozom.wordpress.com/historia-manual-corporativo/">Historia</a></li>
-            <li><a href="https://pacozom.wordpress.com/historia-manual-corporativo/">Manual Corporativo</a></li>
+            <li><a href="quienes-somos.html">¿Quiénes Somos?</a></li>
+            <li><a href="quienes-somos.html#qs-historia">Historia</a></li>
+            <li><a href="manual-corporativo.html">Manual Corporativo</a></li>
             <li><button class="menu-collab-premium" data-open-collab-modal aria-label="Colaboraciones y sinergias con Paco" role="menuitem">🤝 Colaboraciones &amp; Sinergias</button></li>
-            <li><a href="https://healthyandhappyvalverde.wordpress.com/blog/">Donación Criptomonedas</a></li>
-            <li><a href="https://es.wallapop.com/user/franciscov-445021808">Donación Comprando Afiliación</a></li>
+            <li><a href="vende-en-pacozom.html">🏪 Vende en Pacozom</a></li>
+            <li><a href="donaciones.html">💛 Donaciones</a></li>
+            <li><a href="https://es.wallapop.com/user/franciscov-445021808" target="_blank" rel="noopener noreferrer">🛍️ Donación Comprando Afiliación</a></li>
+            <li><a href="gracias.html">🙏 Gracias a mis clientes</a></li>
           </ul>
         </li>
 
@@ -151,7 +234,7 @@
           <ul class="submenu" aria-label="submenu contáctanos">
             <li><button class="menu-contact-premium" data-open-contact-modal aria-label="Contacto directo con Paco" role="menuitem">🚀 Contacto Directo</button></li>
             <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhPK91KPSCJB4-ZLhxTHnD9JTOB9YDy7W8Dfpz0TqrMXrUQ/viewform">📬 Newsletter</a></li>
-            <li><a href="#">📋 Formulario, Próximamente</a></li>
+            <li><a class="menu-soon" aria-disabled="true">📋 Formulario, Próximamente</a></li>
             <li><a href="https://t.me/+73RwEETHmWkyNzI0">💬 Grupo Telegram</a></li>
           </ul>
         </li>
@@ -174,19 +257,8 @@
         </div>
   <img class="profile" src="https://pacozom.wordpress.com/wp-content/uploads/2025/01/pacozom-mejorado.png2-redondo-modified.png" alt="Foto Pacozom">
       </div>
-      <div id="countdown-top" class="countdown-wrap-top">
-        <p class="countdown-label" style="text-align: left;">Final de la oferta:</p>
-        <div class="countdown" data-date="2025-11-07T23:59:59">
-            <div class="cd-box"><span class="cd-num cd-days">0</span><span class="cd-unit">días</span></div>
-            <div class="cd-box"><span class="cd-num cd-hours">00</span><span class="cd-unit">h</span></div>
-            <div class="cd-box"><span class="cd-num cd-mins">00</span><span class="cd-unit">min</span></div>
-            <div class="cd-box"><span class="cd-num cd-secs">00</span><span class="cd-unit">s</span></div>
-        </div>
-      </div>
       <!-- Footer textual links and countdown -->
       <div class="meta">
-        <p><strong>Cliente:</strong> </p>
-        <p><strong>Fecha:</strong> 07/10/2025</p>
         <p><strong>Contacto:</strong> <a class="phone" href="tel:+34632367168">+34 632 367 168</a></p>
       </div>
     </div>
@@ -195,19 +267,26 @@
   <main class="container">
     <section class="intro card">
       <h2>Propuesta de Servicios Digitales</h2>
-      <p><strong>Resumen ejecutivo:</strong> Te ofrezco un paquete integral para transformar tu presencia online en 30 días. Gestión profesional de redes sociales, email marketing optimizado y creación o rediseño de página web. Todos nuestros servicios incluyen <strong>entregables concretos, plazos realistas y precios transparentes</strong>. Sin sorpresas, solo resultados.</p>
+      <p><strong>Resumen:</strong> te ayudo a mejorar tu presencia online con un plan de trabajo claro: gestión de redes sociales, email marketing y creación o rediseño de tu página web. Todos los servicios incluyen <strong>entregables concretos, plazos realistas y precios transparentes</strong>. Sin letra pequeña.</p>
+      <div class="sv-cta sv-cta--center">
+        <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20he%20visto%20tus%20servicios%20y%20me%20gustar%C3%ADa%20pedir%20un%20presupuesto." target="_blank" rel="noopener noreferrer">💬 Pide tu presupuesto por WhatsApp</a>
+        <a class="button outline" href="#presupuesto">🧮 Calcula tu presupuesto</a>
+      </div>
     </section>
 
     <!-- Sección central con beneficios destacados (centrada) -->
     <div style="text-align: center;"><h3>Beneficios clave</h3></div>
     <section class="center-features">
       <div class="container center-features-inner">
-        <div class="feature">Visibilidad rápida en 30 días</div>
+        <div class="feature">Plan de trabajo claro de 30 días</div>
         <div class="feature">Contenidos listos para publicar</div>
-        <div class="feature">Reportes y métricas accionables</div>
+        <div class="feature">Informes claros de resultados</div>
       </div>
     </section>
 
+    <!-- [REVISAR] Decidido por Claude (7-12-2026): Paquete Premium = Web Premium + Redes + Email (1.800 € por separado);
+         Web Premium = tienda pequeña (pocos productos) / Tienda online = catálogo amplio. Telegram: chat con @Pacozom (el presupuesto se copia para pegarlo).
+         Pendiente: indicar si los precios llevan IVA incluido. -->
     <section class="prices card grid">
       <h2>Paquetes y precios</h2>
       <div class="price-tabs" role="tablist" aria-label="Categorías de precios">
@@ -221,109 +300,109 @@
         <div class="price-tab-panels">
           <div class="price-tab-panel" data-panel="servicios">
             <div class="price">
-              <h3>Mejora de redes sociales — 1 mes</h3>
-              <p class="amount">€550</p>
+              <div class="price-text"><h3>Mejora de redes sociales — 1 mes</h3><p class="price-desc">Me encargo de tus redes durante un mes: diseño las publicaciones, escribo los textos y las dejo publicadas.</p></div>
+              <p class="amount">550 €</p>
             </div>
             <div class="price">
-              <h3>Email marketing — 1 mes (4 envíos)</h3>
-              <p class="amount">€260</p>
+              <div class="price-text"><h3>Email marketing — 1 mes (4 envíos)</h3><p class="price-desc">Cuatro correos al mes a tus clientes: novedades, ofertas, recordatorios y consejos.</p></div>
+              <p class="amount">260 €</p>
             </div>
             <div class="price">
-              <h3>Rediseño de feed y guía visual</h3>
-              <p class="amount">€180</p>
+              <div class="price-text"><h3>Renovar el aspecto de tus redes sociales</h3><p class="price-desc">En Instagram, Facebook, TikTok o la red que uses: ordeno colores, letras y estilo para que tu perfil y tus publicaciones (el «feed») se vean profesionales y con el mismo estilo, y te dejo una guía para que lo mantengas igual.</p></div>
+              <p class="amount">180 €</p>
             </div>
             <div class="price">
-              <h3>Logo y kit visual (paquete)</h3>
-              <p class="amount">€150</p>
+              <div class="price-text"><h3>Logo y kit de marca</h3><p class="price-desc">Tu logo y los colores y tipos de letra de tu marca, listos para usar en redes, web y tarjetas.</p></div>
+              <p class="amount">150 €</p>
             </div>
             <div class="price">
-              <h3>Producción Reels — por pieza</h3>
-              <p class="amount">€95 / pieza</p>
+              <div class="price-text"><h3>Vídeos cortos (Reels) — por vídeo</h3><p class="price-desc">Vídeos verticales para Instagram, TikTok o Facebook: idea, edición, textos y música.</p></div>
+              <p class="amount">95 € / pieza</p>
             </div>
             <div class="price">
-              <h3>Community management — tarifa por hora</h3>
-              <p class="amount">€25 / h</p>
+              <div class="price-text"><h3>Atención de tus redes (community manager) — por hora</h3><p class="price-desc">Respondo mensajes y comentarios y cuido a tu comunidad. Pagas solo las horas que necesites.</p></div>
+              <p class="amount">25 € / h</p>
             </div>
             <div class="price">
-              <h3>Paquetes CM (ej.)</h3>
-              <p class="amount">8 h — €200 · 20 h — €500</p>
+              <div class="price-text"><h3>Bonos de horas de atención de redes</h3><p class="price-desc">8 horas al mes para lo básico o 20 horas para llevarlo todo.</p></div>
+              <p class="amount">8 h: 200 €<br>20 h: 500 €</p>
             </div>
             <div class="price">
-              <h3>Gestión de anuncios (sin presupuesto de ads)</h3>
-              <p class="amount">€120 / mes</p>
+              <div class="price-text"><h3>Gestión de anuncios</h3><p class="price-desc">Creo y controlo tus anuncios en redes o en Google. Lo que pagas a la plataforma por mostrar los anuncios va aparte.</p></div>
+              <p class="amount">120 € / mes</p>
             </div>
           </div>
 
           <div class="price-tab-panel hidden" data-panel="web">
             <div class="price">
-              <h3>Web Básica</h3>
-              <p class="amount">€450</p>
+              <div class="price-text"><h3>Web Básica</h3><p class="price-desc">Web sencilla de hasta 4 páginas: inicio, servicios, sobre ti y contacto.</p></div>
+              <p class="amount">450 €</p>
             </div>
             <div class="price">
-              <h3>Web Estándar</h3>
-              <p class="amount">€690</p>
+              <div class="price-text"><h3>Web Estándar</h3><p class="price-desc">Hasta 7 páginas, con blog y estadísticas de visitas.</p></div>
+              <p class="amount">690 €</p>
             </div>
             <div class="price">
-              <h3>Web Premium</h3>
-              <p class="amount">€990</p>
+              <div class="price-text"><h3>Web Premium</h3><p class="price-desc">Web completa con una tienda pequeña (para pocos productos) o un sistema de reservas, y conectada a tu email marketing.</p></div>
+              <p class="amount">990 €</p>
             </div>
             <div class="price">
-              <h3>Landing page / One‑page</h3>
-              <p class="amount">€350</p>
+              <div class="price-text"><h3>Página única (landing page)</h3><p class="price-desc">Una sola página pensada para un producto, servicio o campaña, con un botón claro para que te contacten o compren.</p></div>
+              <p class="amount">350 €</p>
             </div>
             <div class="price">
-              <h3>Tienda básica / E‑commerce ligero</h3>
-              <p class="amount">€1.200</p>
+              <div class="price-text"><h3>Tienda online básica</h3><p class="price-desc">Tienda online pensada para vender un catálogo amplio: fichas de producto, carrito, pago y gestión de pedidos. Si vendes pocos productos, te basta con la Web Premium.</p></div>
+              <p class="amount">1.200 €</p>
             </div>
             <div class="price">
-              <h3>Mantenimiento web (mensual)</h3>
-              <p class="amount">€80 / mes</p>
+              <div class="price-text"><h3>Mantenimiento web (mensual)</h3><p class="price-desc">Actualizaciones, copias de seguridad y pequeños cambios para que tu web siga funcionando bien.</p></div>
+              <p class="amount">80 € / mes</p>
             </div>
           </div>
 
           <div class="price-tab-panel hidden" data-panel="combos">
             <div class="price">
-              <h3>Combo: Redes + Email</h3>
-              <p class="amount">€720</p>
+              <div class="price-text"><h3>Combo: Redes + Email</h3><p class="price-desc">Mejora de redes y email marketing durante 1 mes. Por separado serían 810 €.</p></div>
+              <p class="amount">720 €</p>
             </div>
             <div class="price">
-              <h3>Combo: Redes + Web Básica + Email</h3>
-              <p class="amount">€1.150</p>
+              <div class="price-text"><h3>Combo: Redes + Web Básica + Email</h3><p class="price-desc">Tu web básica, más redes y email marketing durante 1 mes. Por separado serían 1.260 €.</p></div>
+              <p class="amount">1.150 €</p>
             </div>
             <div class="price">
-              <h3>Paquete Premium (completo)</h3>
-              <p class="amount">€1.560</p>
+              <div class="price-text"><h3>Paquete Premium (completo)</h3><p class="price-desc">Todo junto: Web Premium, mejora de redes y email marketing durante 1 mes. Por separado serían 1.800 €.</p></div>
+              <p class="amount">1.560 €</p>
             </div>
           </div>
 
           <div class="price-tab-panel hidden" data-panel="extras">
             <div class="price">
-              <h3>Optimización SEO — Básico</h3>
-              <p class="amount">€500</p>
+              <div class="price-text"><h3>Posicionamiento en Google (SEO) — Básico</h3><p class="price-desc">Mejoro tu web para que Google la entienda bien y sea más fácil que te encuentren.</p></div>
+              <p class="amount">500 €</p>
             </div>
             <div class="price">
-              <h3>Optimización SEO — Avanzado</h3>
-              <p class="amount">€700</p>
+              <div class="price-text"><h3>Posicionamiento en Google (SEO) — Avanzado</h3><p class="price-desc">Lo mismo, para webs más grandes o que necesitan más trabajo.</p></div>
+              <p class="amount">700 €</p>
             </div>
             <div class="price">
-              <h3>Formularios avanzados / Integraciones</h3>
-              <p class="amount">€120</p>
+              <div class="price-text"><h3>Formularios a medida y conexiones</h3><p class="price-desc">Formularios de reservas o presupuestos, y conexión de tu web con otras herramientas, como tu email o tu calendario.</p></div>
+              <p class="amount">120 €</p>
             </div>
             <div class="price">
-              <h3>Migración de contenidos</h3>
-              <p class="amount">€250</p>
+              <div class="price-text"><h3>Pasar tu web antigua a la nueva</h3><p class="price-desc">Llevo los textos, fotos y páginas de tu web antigua a la nueva.</p></div>
+              <p class="amount">250 €</p>
             </div>
             <div class="price">
-              <h3>Pack de fotografía / imágenes (shoot + edición)</h3>
-              <p class="amount">€300</p>
+              <div class="price-text"><h3>Sesión de fotos + edición</h3><p class="price-desc">Fotos de tus productos o de tu negocio, retocadas y listas para tu web y tus redes.</p></div>
+              <p class="amount">300 €</p>
             </div>
             <div class="price">
-              <h3>Configuración Google Business / Analytics</h3>
-              <p class="amount">€120</p>
+              <div class="price-text"><h3>Ficha de Google Maps y estadísticas de visitas</h3><p class="price-desc">Configuro tu ficha de empresa en Google (la que sale en Google Maps) y las estadísticas para saber cuánta gente visita tu web.</p></div>
+              <p class="amount">120 €</p>
             </div>
             <div class="price">
-              <h3>Diseño de creatividades para anuncios (paquete)</h3>
-              <p class="amount">€200</p>
+              <div class="price-text"><h3>Imágenes para tus anuncios</h3><p class="price-desc">Paquete de diseños para tus anuncios en redes o en Google.</p></div>
+              <p class="amount">200 €</p>
             </div>
           </div>
         </div>
@@ -334,77 +413,94 @@
 
     <!-- Calculadora movida más abajo (se insertará justo encima de Condiciones) -->
 
-    <section class="details card">
-      <h2>Detalle: Paquete Profesional de Redes Sociales — 1 mes</h2>
-      <p>Objetivo: actualizar la bio, optimizar el feed y gestionar contenido durante 30 días para aumentar visibilidad y engagement.</p>
-      <h4>Entregables</h4>
-      <ul>
-        <li>Auditoría rápida (1 página) con 3–5 acciones prioritarias.</li>
-        <li>Bio optimizada (2 variantes).</li>
-        <li>Calendario de contenidos: 12 posts feed + 8 stories/reels.</li>
-        <li>Diseños listos para publicar: 12 posts + 3 piezas destacadas.</li>
-        <li>Copys SEO/engagement, hashtags y CTA para cada publicación.</li>
-        <li>Programación en la plataforma (ej. Meta Business Suite) y publicación.</li>
-        <li>Informes: inicial, intermedio (2 semanas) y final (4 semanas).</li>
-      </ul>
-  <p><strong>Tiempo de entrega:</strong> 14–25 días desde recepción de materiales. Soporte y programación activa: 30 días. Precio: <span class="price-inline">€550</span>.</p>
-      <h4>Requisitos para empezar</h4>
-      <ul>
-        <li>Acceso de publicación o rol de administrador</li>
-        <li>6–10 imágenes; logo; 3 mensajes clave; contacto para aprobaciones.</li>
-      </ul>
-      <h4>Optimización de SEO — explicación y precio</h4>
-      <p>Optimización de página web en SEO significa trabajar la estructura, contenidos y factores técnicos de la web para que los motores de búsqueda la encuentren y posicionen mejor. Incluye mejora de títulos y descripciones, velocidad, etiquetas H, enlaces internos, imágenes optimizadas, sitemap y configuración para indexación.</p>
-  <p><strong>Precio estimado:</strong> entre <span class="price-inline">€500</span> y <span class="price-inline">€700</span> (dependiendo del tamaño y estado actual del sitio).</p>
-    </section>
+    <!-- Detalle de cada servicio en desplegables: quien quiera más información, lo abre -->
+    <section id="detalles" class="card sv-details" aria-labelledby="sv-det-title">
+      <h2 id="sv-det-title">📋 Qué incluye cada servicio</h2>
+      <p class="sv-details__intro">Pulsa en el servicio que te interese para ver todo lo que incluye, los plazos y lo que necesito para empezar.</p>
 
-    <section class="details card">
-      <h2>Detalle: Email marketing — 1 mes (4 envíos)</h2>
-      <p>Objetivo: 4 envíos mensuales (newsletter, promoción, recordatorio y contenido de valor), optimizados para apertura y conversión.</p>
-      <h4>Entregables</h4>
-      <ul>
-        <li>Estrategia y calendario.</li>
-        <li>4 plantillas responsive adaptadas a la marca (HTML).</li>
-        <li>4 copys optimizados.</li>
-        <li>Prueba A/B de asunto en 1 envío.</li>
-        <li>Setup en plataforma (Mailchimp/Sendinblue/Flodesk/Brevo/MailerLite/Klaviyo).</li>
-        <li>Informe mensual de KPIs.</li>
-      </ul>
-  <p><strong>Tiempo de entrega:</strong> 12–22 días. <strong>Precio:</strong> <span class="price-inline">€260</span>.</p>
-    </section>
+      <details class="sv-fold">
+        <summary><span class="sv-fold__icon" aria-hidden="true">📱</span><span class="sv-fold__text"><strong>Redes sociales — 1 mes</strong><small>Publico por ti durante 30 días: diseños, textos y programación.</small></span><span class="sv-fold__price">550 €</span></summary>
+        <div class="sv-fold__body">
+          <p><strong>Qué consigues:</strong> mejoro la descripción de tu perfil (la «bio»), ordeno el aspecto de tus publicaciones y publico por ti durante 30 días, para que más gente te vea e interactúe contigo.</p>
+          <h4>Qué te entrego</h4>
+          <ul>
+            <li>Revisión de tus redes (1 página) con las 3–5 mejoras más importantes.</li>
+            <li>Descripción del perfil (bio) mejorada, con 2 opciones para que elijas.</li>
+            <li>Calendario de publicaciones: 12 publicaciones + 8 historias o vídeos cortos (stories o reels).</li>
+            <li>Diseños listos para publicar: 12 publicaciones + 3 diseños especiales (por ejemplo, portadas de historias destacadas).</li>
+            <li>El texto de cada publicación, con sus hashtags y una invitación clara a actuar (por ejemplo, «escríbeme por WhatsApp»).</li>
+            <li>Todo programado para que se publique solo, con Meta Business Suite (la herramienta gratuita de Facebook e Instagram).</li>
+            <li>Informes de cómo van tus redes: al empezar, a las 2 semanas y al final del mes.</li>
+          </ul>
+          <h4>Lo que necesito para empezar</h4>
+          <ul>
+            <li>Acceso a tus redes para poder publicar (como administrador o editor de tu página).</li>
+            <li>De 6 a 10 fotos tuyas o de tu negocio, tu logo, las 3 ideas principales que quieres transmitir y una persona que apruebe los diseños.</li>
+          </ul>
+          <p class="sv-fold__meta">⏱️ <strong>Plazo:</strong> 14–25 días desde que recibo los materiales · Soporte y publicación activa: 30 días · <strong>Precio:</strong> <span class="price-inline">550 €</span></p>
+        </div>
+      </details>
 
+      <details class="sv-fold">
+        <summary><span class="sv-fold__icon" aria-hidden="true">📧</span><span class="sv-fold__text"><strong>Email marketing — 1 mes (4 correos)</strong><small>Cuatro correos a tus clientes: novedades, ofertas, recordatorios y consejos.</small></span><span class="sv-fold__price">260 €</span></summary>
+        <div class="sv-fold__body">
+          <p><strong>Qué consigues:</strong> 4 correos al mes a tu lista de clientes: un boletín de novedades, una promoción, un recordatorio y un consejo útil. Pensados para que se abran y lleven a la acción: comprar, reservar o escribirte.</p>
+          <h4>Qué te entrego</h4>
+          <ul>
+            <li>Plan de qué enviar y cuándo.</li>
+            <li>4 diseños de correo con tu marca, que se ven bien en el móvil y en el ordenador.</li>
+            <li>Los textos de los 4 correos.</li>
+            <li>En uno de los correos probamos dos asuntos distintos para ver con cuál lo abre más gente (prueba A/B).</li>
+            <li>Configuración en la plataforma que prefieras (Mailchimp, Brevo, MailerLite, Flodesk o Klaviyo).</li>
+            <li>Informe mensual de resultados: cuánta gente abre los correos y pulsa los enlaces.</li>
+          </ul>
+          <p class="sv-fold__meta">⏱️ <strong>Plazo:</strong> 12–22 días · <strong>Precio:</strong> <span class="price-inline">260 €</span></p>
+        </div>
+      </details>
 
-    <section class="details card">
-      <h2>Detalle: Creación de página web — opciones</h2>
-      <div class="web-options">
-        <article>
-          <h4>Web Básica — <span class="price-inline">€450</span></h4>
-          <p>Incluye: WordPress/Webflow/HTML; plantilla personalizada; hasta 4 páginas (Home, Servicios, Sobre mí, Contacto); formulario; SEO on‑page básico; responsive; 1 revisión. Plazo: 14–25 días.</p>
-        </article>
-        <article>
-          <h4>Web Estándar — <span class="price-inline">€690</span></h4>
-          <p>Incluye: todo lo del Básico + blog (setup); Google Analytics; optimización básica de velocidad; hasta 7 páginas; 2 revisiones; redacción de hasta 6 secciones. Plazo: 17–33 días.</p>
-        </article>
-        <article>
-          <h4>Web Premium — <span class="price-inline">€990</span></h4>
-          <p>Incluye: todo lo del Estándar + tienda ligera o sistema de reservas; integración con email marketing; formularios avanzados; mapa de conversión; 4 revisiones; manual de uso; SEO inicial y checklist de lanzamiento. Plazo: 21–45 días.</p>
-        </article>
-      </div>
-    </section>
+      <details class="sv-fold">
+        <summary><span class="sv-fold__icon" aria-hidden="true">💻</span><span class="sv-fold__text"><strong>Página web — 3 opciones</strong><small>Básica, Estándar o Premium: compara qué lleva cada una.</small></span><span class="sv-fold__price">desde 450 €</span></summary>
+        <div class="sv-fold__body">
+          <div class="web-options">
+            <article>
+              <h4>Web Básica — <span class="price-inline">450 €</span></h4>
+              <p>Incluye: hecha con WordPress, Webflow o código a medida; diseño adaptado a tu marca; hasta 4 páginas (Inicio, Servicios, Sobre mí y Contacto); formulario de contacto; ajustes básicos para Google (SEO); se ve bien en móvil, tablet y ordenador; 1 ronda de cambios. Plazo: 14–25 días.</p>
+            </article>
+            <article>
+              <h4>Web Estándar — <span class="price-inline">690 €</span></h4>
+              <p>Incluye: todo lo de la Básica + blog listo para escribir; estadísticas de visitas (Google Analytics); web más rápida; hasta 7 páginas; 2 rondas de cambios; te escribo los textos de hasta 6 secciones. Plazo: 17–33 días.</p>
+            </article>
+            <article>
+              <h4>Web Premium — <span class="price-inline">990 €</span></h4>
+              <p>Incluye: todo lo de la Estándar + tienda pequeña (para pocos productos) o sistema de reservas; conexión con tu email marketing; formularios a medida; estudio del camino que sigue tu cliente hasta contactarte o comprar, para ponérselo fácil; 4 rondas de cambios; manual de uso; ajustes iniciales para Google y revisión completa antes de publicarla. Plazo: 21–45 días.</p>
+            </article>
+          </div>
+        </div>
+      </details>
 
-    <section class="extras card">
-      <h2>Servicios adicionales</h2>
-      <ul>
-  <li>Rediseño de feed y guía visual: <span class="price-inline">€180</span></li>
-  <li>Logo y kit visual (paquete intermedio): <span class="price-inline">€150</span></li>
-  <li>Producción Reels profesionales: <span class="price-inline">€95</span> / pieza</li>
-  <li>Community management: <span class="price-inline">€25</span> / hora</li>
-  <li>Gestión de anuncios (sin presupuesto de ads): <span class="price-inline">€120</span> / mes</li>
-      </ul>
+      <details class="sv-fold">
+        <summary><span class="sv-fold__icon" aria-hidden="true">🔍</span><span class="sv-fold__text"><strong>Posicionamiento en Google (SEO)</strong><small>Para que te encuentren cuando buscan lo que ofreces.</small></span><span class="sv-fold__price">500–700 €</span></summary>
+        <div class="sv-fold__body">
+          <p>El SEO es el trabajo que se hace en tu web para que aparezca mejor en Google cuando alguien busca lo que ofreces. Incluye: mejorar los títulos y descripciones que salen en Google, que la web cargue rápido, ordenar bien los textos y los enlaces entre tus páginas, preparar las imágenes y avisar a Google de todas tus páginas para que las tenga en cuenta.</p>
+          <p class="sv-fold__meta"><strong>Precio:</strong> entre <span class="price-inline">500 €</span> (básico) y <span class="price-inline">700 €</span> (avanzado), según el tamaño de tu web y cómo esté ahora.</p>
+        </div>
+      </details>
 
-      <h4>Community Management — qué incluye</h4>
-      <p>Qué hace un Community Manager (CM): gestiona el día a día de la comunidad en redes: responde mensajes y comentarios, filtra leads, modera conversaciones, publica y adapta contenido, analiza interacciones y aplica ajustes rápidos para mejorar engagement.</p>
-  <p>Ejemplo de uso por paquete: 8 h/mes (<span class="price-inline">€200</span>) para gestión básica; 20 h/mes (<span class="price-inline">€500</span>) para gestión completa.</p>
+      <details class="sv-fold">
+        <summary><span class="sv-fold__icon" aria-hidden="true">✨</span><span class="sv-fold__text"><strong>Servicios adicionales y atención de redes</strong><small>Logo, vídeos cortos, anuncios y community manager por horas.</small></span><span class="sv-fold__price">desde 25 €</span></summary>
+        <div class="sv-fold__body">
+          <ul>
+            <li>Renovar el aspecto de tus redes sociales (feed) y guía de estilo: <span class="price-inline">180 €</span></li>
+            <li>Logo y kit de marca (colores y tipos de letra): <span class="price-inline">150 €</span></li>
+            <li>Vídeos cortos (Reels): <span class="price-inline">95 €</span> / vídeo</li>
+            <li>Atención de tus redes (community manager): <span class="price-inline">25 €</span> / hora</li>
+            <li>Gestión de anuncios (lo que pagas a la plataforma por los anuncios va aparte): <span class="price-inline">120 €</span> / mes</li>
+          </ul>
+          <h4>Atención de redes (community manager): qué incluye</h4>
+          <p>Un community manager se ocupa del día a día de tus redes: responde mensajes y comentarios, detecta a las personas interesadas en comprarte, cuida el buen ambiente, publica contenido y revisa qué funciona mejor para que tus seguidores participen más.</p>
+          <p class="sv-fold__meta">Bonos de horas: 8 h/mes (<span class="price-inline">200 €</span>) para lo básico o 20 h/mes (<span class="price-inline">500 €</span>) para llevarlo todo.</p>
+        </div>
+      </details>
     </section>
 
     <!-- placeholder central eliminado para ocupar todo el ancho -->
@@ -413,18 +509,10 @@
 
     <!-- Mover Condiciones fuera del centro y colocarlas aquí, justo después de los paquetes -->
     <!-- Inserto la calculadora justo encima de Condiciones -->
-    <section class="calculator-center card">
+    <section id="presupuesto" class="calculator-center card">
       <div class="calculator-inner">
-        <div class="countdown-wrap">
-          <div class="countdown" data-date="2025-11-07T23:59:59" aria-live="polite">
-            <div class="cd-box"><span class="cd-num cd-days">0</span><span class="cd-unit">días</span></div>
-            <div class="cd-box"><span class="cd-num cd-hours">00</span><span class="cd-unit">horas</span></div>
-            <div class="cd-box"><span class="cd-num cd-mins">00</span><span class="cd-unit">min</span></div>
-            <div class="cd-box"><span class="cd-num cd-secs">00</span><span class="cd-unit">seg</span></div>
-          </div>
-        </div>
         <h3>Calcula tu paquete</h3>
-        <p class="sub">Selecciona los servicios que quieres incluir y ajusta cantidades.</p>
+        <p class="sub">Marca los servicios que te interesan y verás el total al momento. Luego envíamelo por WhatsApp con un botón. ¿Dudas con algún nombre? Mira «Paquetes y precios», arriba, o pregúntame.</p>
 
         <div class="tabs">
           <div class="tab-buttons">
@@ -435,37 +523,45 @@
 
           <div class="tab-panels">
             <div class="tab-panel" data-panel="servicios">
-              <label><input type="checkbox" class="pkg" data-price="550" data-name="Mejora de redes"> Mejora de redes — <span class="price-inline">€550</span></label>
-              <label><input type="checkbox" class="pkg" data-price="260" data-name="Email marketing"> Email marketing — <span class="price-inline">€260</span></label>
-              <label><input type="checkbox" class="pkg" data-price="450" data-name="Web Básica"> Web Básica — <span class="price-inline">€450</span></label>
-              <label><input type="checkbox" class="pkg" data-price="690" data-name="Web Estándar"> Web Estándar — <span class="price-inline">€690</span></label>
-              <label><input type="checkbox" class="pkg" data-price="990" data-name="Web Premium"> Web Premium — <span class="price-inline">€990</span></label>
-              <label><input type="checkbox" class="pkg" data-price="180" data-name="Rediseño de feed"> Rediseño de feed y guía visual — <span class="price-inline">€180</span></label>
-              <label><input type="checkbox" class="pkg" data-price="150" data-name="Logo y kit visual"> Logo y kit visual — <span class="price-inline">€150</span></label>
-              <label><input type="checkbox" class="pkg" data-price="120" data-name="Gestión de anuncios"> Gestión de anuncios — <span class="price-inline">€120</span></label>
+              <label><input type="checkbox" class="pkg" data-price="550" data-name="Mejora de redes (1 mes)"> Mejora de redes (1 mes) <span class="price-inline">550 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="260" data-name="Email marketing (1 mes)"> Email marketing (1 mes, 4 correos) <span class="price-inline">260 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="450" data-name="Web Básica"> Web Básica <span class="price-inline">450 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="690" data-name="Web Estándar"> Web Estándar <span class="price-inline">690 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="990" data-name="Web Premium"> Web Premium <span class="price-inline">990 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="180" data-name="Renovar el aspecto de tus redes sociales"> Renovar el aspecto de tus redes sociales <span class="price-inline">180 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="150" data-name="Logo y kit de marca"> Logo y kit de marca <span class="price-inline">150 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="120" data-name="Gestión de anuncios"> Gestión de anuncios <span class="price-inline">120 € / mes</span></label>
+              <label><input type="checkbox" class="pkg" data-price="350" data-name="Página única (landing page)"> Página única (landing page) <span class="price-inline">350 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="1200" data-name="Tienda online básica"> Tienda online básica <span class="price-inline">1.200 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="80" data-name="Mantenimiento web (1 mes)"> Mantenimiento web <span class="price-inline">80 € / mes</span></label>
             </div>
 
             <div class="tab-panel hidden" data-panel="combos">
-              <label><input type="checkbox" class="pkg" data-price="720" data-name="Redes + Email"> Redes + Email — <span class="price-inline">€720</span></label>
-              <label><input type="checkbox" class="pkg" data-price="1150" data-name="Redes + Web Básica + Email"> Redes + Web Básica + Email — <span class="price-inline">€1.150</span></label>
-              <label><input type="checkbox" class="pkg" data-price="1560" data-name="Paquete Premium"> Paquete Premium — <span class="price-inline">€1.560</span></label>
+              <label><input type="checkbox" class="pkg" data-price="720" data-name="Redes + Email"> Redes + Email <span class="price-inline">720 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="1150" data-name="Redes + Web Básica + Email"> Redes + Web Básica + Email <span class="price-inline">1.150 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="1560" data-name="Paquete Premium (Web Premium + Redes + Email)"> Paquete Premium (Web Premium + Redes + Email) <span class="price-inline">1.560 €</span></label>
             </div>
 
             <div class="tab-panel hidden" data-panel="extras">
-              <label>Producción Reels — <input type="number" min="0" value="0" class="qty" data-unit-price="95" data-name="Reels"> <span class="price-inline">€95 / pieza</span></label>
-              <label>Community management (h) — <input type="number" min="0" value="0" class="qty" data-unit-price="25" data-name="Community management"> <span class="price-inline">€25 / h</span></label>
-              <label>Optimización SEO: 
+              <label>Vídeos cortos (Reels) <input type="number" min="0" value="0" class="qty" data-unit-price="95" data-name="Vídeos cortos (Reels)" aria-label="Número de vídeos"> <span class="price-inline">95 € / vídeo</span></label>
+              <label>Atención de redes (horas) <input type="number" min="0" value="0" class="qty" data-unit-price="25" data-name="Atención de redes (horas)" aria-label="Número de horas"> <span class="price-inline">25 € / h</span></label>
+              <label>Posicionamiento en Google (SEO): 
                 <select id="seoSelect" data-name="Optimización SEO">
                   <option value="0">-- No incluir --</option>
-                  <option value="500">SEO Básico — €500</option>
-                  <option value="700">SEO Avanzado — €700</option>
+                  <option value="500">SEO Básico — 500 €</option>
+                  <option value="700">SEO Avanzado — 700 €</option>
                 </select>
               </label>
+              <label><input type="checkbox" class="pkg" data-price="120" data-name="Formularios a medida y conexiones"> Formularios a medida y conexiones <span class="price-inline">120 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="250" data-name="Pasar tu web antigua a la nueva"> Pasar tu web antigua a la nueva <span class="price-inline">250 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="300" data-name="Sesión de fotos + edición"> Sesión de fotos + edición <span class="price-inline">300 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="120" data-name="Ficha de Google Maps y estadísticas"> Ficha de Google Maps y estadísticas de visitas <span class="price-inline">120 €</span></label>
+              <label><input type="checkbox" class="pkg" data-price="200" data-name="Imágenes para anuncios"> Imágenes para tus anuncios (paquete) <span class="price-inline">200 €</span></label>
             </div>
           </div>
         </div>
 
-        <div class="total-row">Total estimado: <strong id="total">€0</strong></div>
+        <div class="total-row">Total estimado: <strong id="total">0 €</strong></div>
         <div class="calc-cta">
           <button class="calc-contact-btn whatsapp-btn" data-method="whatsapp" aria-label="Enviar por WhatsApp">
             <span class="btn-icon">💬</span>
@@ -480,27 +576,42 @@
             <span class="btn-label">Telegram</span>
           </button>
         </div>
+        <p id="calc-telegram-note" class="calc-telegram-note" aria-live="polite">En Telegram, el presupuesto se copia solo: pégalo en el chat que se abre.</p>
       </div>
     </section>
 
+    <!-- Preguntas frecuentes (solo con datos que ya están en la página) -->
+    <section id="preguntas" class="card sv-faq" aria-labelledby="sv-faq-title">
+      <details class="sv-faq__all">
+      <summary><span class="sv-faq__head"><h2 id="sv-faq-title">❓ Preguntas frecuentes</h2><span class="sv-faq__sub">Pagos, plazos, cambios, dominio… pulsa para ver las 9 respuestas</span></span><span class="sv-faq__toggle" aria-hidden="true"></span></summary>
+      <details class="sv-q"><summary>¿Cómo empezamos?</summary><p>Escríbeme por WhatsApp (o usa la calculadora) y cuéntame qué necesitas. Te envío el presupuesto cerrado por escrito y, cuando lo aceptas y pagas la reserva, empiezo en cuanto tenga los materiales y accesos.</p></details>
+      <details class="sv-q"><summary>¿Cómo se paga?</summary><p>En tres partes: 40 % al reservar, 40 % en la entrega intermedia y 20 % al terminar. Puedes pagar por transferencia bancaria, Bizum o PayPal.</p></details>
+      <details class="sv-q"><summary>¿Cuándo empieza a contar el plazo?</summary><p>Cuando recibo todos los materiales (fotos, logo, textos…) y los accesos necesarios. Cuanto antes me los envíes, antes lo tienes.</p></details>
+      <details class="sv-q"><summary>¿Puedo pedir cambios?</summary><p>Sí. Cada paquete incluye sus rondas de cambios (por ejemplo, la Web Básica 1, la Estándar 2 y la Premium 4). Si necesitas más, te los presupuesto aparte antes de hacerlos.</p></details>
+      <details class="sv-q"><summary>¿Tengo que darte mi contraseña de las redes?</summary><p>No hace falta. Me añades como administrador o editor de tu página y puedo publicar sin conocer tu contraseña.</p></details>
+      <details class="sv-q"><summary>¿El dinero de los anuncios va incluido?</summary><p>No. Los 120 € al mes son por crear y controlar tus anuncios. Lo que pagas a Facebook, Instagram o Google por mostrarlos lo decides tú y va aparte.</p></details>
+      <details class="sv-q"><summary>¿De quién es el dominio de mi web?</summary><p>Tuyo. Te recomiendo que el dominio (la dirección de tu web) y el alojamiento estén a tu nombre. Si lo prefieres, lo gestiono yo, siempre que lo acordemos.</p></details>
+      <details class="sv-q"><summary>¿Me aseguras más seguidores o más ventas?</summary><p>No puedo prometerte cifras, porque dependen de muchas cosas (tu sector, tu producto, tu presupuesto…). Lo que sí te aseguro es el trabajo que aparece en cada paquete, en los plazos indicados, con informes para que veas cómo evoluciona.</p></details>
+      <details class="sv-q"><summary>¿Puedo juntar varios servicios?</summary><p>Sí. Tienes los combos, que salen más baratos que por separado, y la <a href="#presupuesto">calculadora</a> para montar tu paquete a medida y enviármelo con un botón.</p></details>
+      </details>
+      <div class="sv-cta sv-cta--center">
+        <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20tengo%20una%20duda%20sobre%20tus%20servicios." target="_blank" rel="noopener noreferrer">💬 ¿Otra duda? Pregúntame por WhatsApp</a>
+      </div>
+    </section>
     <section class="conditions card">
-      <h2>Condiciones, garantías y notas finales</h2>
+      <h2>Condiciones y notas finales</h2>
       <ul>
         <li>Los plazos empiezan una vez que recibo todos los materiales y accesos.</li>
         <li>Revisiones incluidas según cada paquete; cambios extra se presupuestan aparte.</li>
         <li>Se recomienda que el cliente mantenga la titularidad del dominio y hosting; puedo gestionar si se acuerda.</li>
         <li>Facturación: transferencia bancaria, Bizum o PayPal según preferencia.</li>
+      </ul>
       
       <p class="payment-terms"><strong>Condición de pago:</strong> 40% reserva — 40% entrega intermedia — 20% final.</p>
-      <div class="countdown-wrap">
-          <div class="countdown" data-date="2025-11-07T23:59:59" aria-live="polite">
-            <div class="cd-box"><span class="cd-num cd-days">0</span><span class="cd-unit">días</span></div>
-            <div class="cd-box"><span class="cd-num cd-hours">00</span><span class="cd-unit">horas</span></div>
-            <div class="cd-box"><span class="cd-num cd-mins">00</span><span class="cd-unit">min</span></div>
-            <div class="cd-box"><span class="cd-num cd-secs">00</span><span class="cd-unit">seg</span></div>
-          </div>
-        </div>
-      <p class="validity-text"><strong>Validez de la propuesta:</strong> Esta propuesta es válida por 30 días desde la fecha indicada (hasta el 07/11/2025). Tras ese periodo los precios y plazos podrán ser revisados o cambiados.</p>
+      <p class="validity-text"><strong>Precios orientativos:</strong> son los precios de 2026 para un proyecto estándar. Antes de empezar te envío el presupuesto cerrado por escrito, adaptado a lo que necesitas, y su validez.</p>
+      <div class="sv-cta sv-cta--center">
+        <a class="button primary" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20he%20visto%20tus%20servicios%20y%20me%20gustar%C3%ADa%20pedir%20un%20presupuesto." target="_blank" rel="noopener noreferrer">💬 Pide tu presupuesto por WhatsApp</a>
+      </div>
     </section>
 
   </main>
@@ -543,6 +654,7 @@
           <a class="social li-center" href="https://www.linkedin.com/in/paco-pacozom-valverde-591610280/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Pacozom">
             <i class="fa-brands fa-linkedin" style="font-size: 24px; color: #0077b5;"></i>
           </a>
+          <a class="social tg-center" href="https://t.me/Pacozom" target="_blank" rel="noopener noreferrer" aria-label="Telegram Pacozom"><i class="fa-brands fa-telegram" style="font-size:24px;color:#26A5E4" aria-hidden="true"></i></a>
         </div>
 
         <!-- Right web link (logo) -->
@@ -552,7 +664,7 @@
       </div>
      
 
-      <p>© 2025 Pacozom — Propuesta profesional. Autor: Paco Valverde</p>
+      <p>© 2026 Pacozom — Servicios y presupuestos. Autor: Paco Valverde</p>
     </div>
   </footer>
 
@@ -725,7 +837,5 @@
   <script src="js/merchandising-modal.js"></script>
   <script src="js/collab-modal.js"></script>
   <script src="js/calculadora-contacto.js"></script>
-  <!-- Script oficial de Pinterest: renderiza widgets (perfil, tableros, pins) -->
-  <script async defer src="https://assets.pinterest.com/js/pinit.js"></script>
 </body>
 </html>
