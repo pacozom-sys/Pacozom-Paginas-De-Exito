@@ -106,44 +106,29 @@ document.addEventListener('DOMContentLoaded', function () {
   function addMenuAction(element, action) {
     if (!element) return;
     let touchInProgress = false;
-    let touchTimestamp = 0;
 
     // Para dispositivos táctiles
     element.addEventListener('touchstart', function(e) {
       touchInProgress = true;
-      touchTimestamp = Date.now();
-      console.log('👆 touchstart:', element.className);
     }, {passive: true});
 
     element.addEventListener('touchend', function(e) {
       if (touchInProgress) {
-        try {
-          e.preventDefault();
-          e.stopPropagation();
-        } catch(err) {
-          console.warn('⚠️ preventDefault failed:', err);
-        }
+        e.preventDefault();
+        e.stopPropagation();
         touchInProgress = false;
-        console.log('👆 touchend - ejecutando acción');
         action(e);
       }
     }, {passive: false});
 
     element.addEventListener('touchcancel', function(e) {
       touchInProgress = false;
-      console.log('👆 touchcancel');
     }, {passive: true});
 
-    // Para mouse/teclado - ignorar si acaba de haber touch reciente (< 500ms)
+    // Para mouse/teclado (ignorar si acaba de haber touch)
     element.addEventListener('click', function(e) {
-      const timeSinceTouch = Date.now() - touchTimestamp;
-      console.log('🖱️  click - timeSinceTouch:', timeSinceTouch);
-      
-      if (timeSinceTouch > 300 || timeSinceTouch === 0) {
-        // Es un click verdadero (no fue generado por touch)
+      if (!touchInProgress) {
         action(e);
-      } else {
-        console.log('🖱️  click descartado (demasiado pronto después de touch)');
       }
     }, {passive: false});
   }
@@ -151,8 +136,8 @@ document.addEventListener('DOMContentLoaded', function () {
   if (menuToggleBtn) {
     addMenuAction(menuToggleBtn, function(e) {
       console.log('🔲 MENÚ TOGGLE');
-      try { e.preventDefault(); } catch(err) {}
-      try { e.stopPropagation(); } catch(err) {}
+      e.preventDefault();
+      e.stopPropagation();
       toggleMenu();
     });
     console.log('✅ Event listeners registrados en menu-toggle-btn');
@@ -163,8 +148,8 @@ document.addEventListener('DOMContentLoaded', function () {
   if (menuCloseBtn) {
     addMenuAction(menuCloseBtn, function(e) {
       console.log('❌ CERRAR MENÚ');
-      try { e.preventDefault(); } catch(err) {}
-      try { e.stopPropagation(); } catch(err) {}
+      e.preventDefault();
+      e.stopPropagation();
       closeMenu();
     });
     console.log('✅ Event listeners registrados en menu-close-btn');
@@ -174,8 +159,8 @@ document.addEventListener('DOMContentLoaded', function () {
     submenuTriggers.forEach((btn, idx) => {
       addMenuAction(btn, function(e) {
         console.log('🔽 SUBMENÚ #' + idx);
-        try { e.preventDefault(); } catch(err) {}
-        try { e.stopPropagation(); } catch(err) {}
+        e.preventDefault();
+        e.stopPropagation();
         toggleSubmenu(btn);
       });
     });
@@ -185,8 +170,8 @@ document.addEventListener('DOMContentLoaded', function () {
   if (menuOverlay) {
     addMenuAction(menuOverlay, function(e) {
       console.log('🔘 OVERLAY');
-      try { e.preventDefault(); } catch(err) {}
-      try { e.stopPropagation(); } catch(err) {}
+      e.preventDefault();
+      e.stopPropagation();
       closeMenu();
     });
     console.log('✅ Event listeners registrados en menu-overlay');
@@ -563,7 +548,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const totalEl = document.getElementById('total');
 
   function formatMoney(n) {
-    return '€' + Number(n).toLocaleString('es-ES');
+    return Number(n).toLocaleString('es-ES') + ' €';
   }
 
   function updateTotal() {

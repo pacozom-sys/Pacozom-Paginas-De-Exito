@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const CONFIG = {
     phone: '34632367168',
     email: 'pacozom@hotmail.com',
-    telegramUser: 'pacozom'
+    telegramUser: 'Pacozom'
   };
 
   // Elementos
@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', function () {
    */
   function getCurrentBudget() {
     const totalText = totalElement.textContent.replace('€', '').trim();
-    return totalText || '€0';
+    return (totalText || '0') + ' €';
   }
 
   /**
@@ -95,7 +95,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const name = input.getAttribute('data-name');
         const total = parseInt(input.value) * parseInt(unitPrice);
         selectedServices.push({
-          name: `${name} (${input.value} x ${unitPrice}€)`,
+          name: `${name} (${input.value} x ${unitPrice} €)`,
           price: total
         });
       }
@@ -129,7 +129,7 @@ document.addEventListener('DOMContentLoaded', function () {
     message += 'Me interesa el siguiente presupuesto:\n\n';
 
     services.forEach((service, index) => {
-      message += `${index + 1}. ${service.name} — €${service.price}\n`;
+      message += `${index + 1}. ${service.name} — ${service.price} €\n`;
     });
 
     message += `\n💰 *Total estimado: ${total}*\n\n`;
@@ -202,9 +202,13 @@ document.addEventListener('DOMContentLoaded', function () {
   function sendTelegram() {
     if (!validateAndSend('telegram')) return;
 
+    // Telegram no permite dejar el texto escrito en un chat personal:
+    // copiamos el presupuesto para que el cliente solo tenga que pegarlo.
     const message = buildMessage();
-    const encoded = encodeURIComponent(message);
-    const url = `https://t.me/${CONFIG.telegramUser}?start=${encoded}`;
+    const url = `https://t.me/${CONFIG.telegramUser}`;
+    try { if (navigator.clipboard) navigator.clipboard.writeText(message).catch(function () {}); } catch (e) {}
+    const note = document.getElementById('calc-telegram-note');
+    if (note) note.textContent = '✅ Presupuesto copiado. Pégalo en el chat de Telegram que se acaba de abrir.';
 
     try {
       window.open(url, '_blank', 'noopener,noreferrer');

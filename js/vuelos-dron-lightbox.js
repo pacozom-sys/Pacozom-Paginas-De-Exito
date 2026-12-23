@@ -30,21 +30,26 @@
   // ===== Variables de control =====
   let imagesSrc = [];
   let galleryItems = [];
+  let allItems = [];
   let currentImageIndex = 0;
+
+  // Si la foto tiene data-full (versión grande), el visor usa esa; si no, la misma de la miniatura.
+  function useItems(items) {
+    galleryItems = items;
+    imagesSrc = galleryItems.map(img => img.getAttribute('data-full') || img.src);
+    lightboxTotal.textContent = imagesSrc.length;
+  }
 
   // ===== Inicialización =====
   function initLightbox() {
     // Recopilar todas las imágenes del lightbox
-    galleryItems = Array.from($$('.vuelos-dron-lightbox-trigger'));
-    imagesSrc = galleryItems.map(img => img.src);
-    
+    allItems = Array.from($$('.vuelos-dron-lightbox-trigger'));
+    useItems(allItems);
+
     if (imagesSrc.length === 0) {
       console.warn('No drone gallery images found');
       return;
     }
-
-    // Actualizar total de imágenes en el contador
-    lightboxTotal.textContent = imagesSrc.length;
 
     // Vincular eventos de galería
     bindGalleryEvents();
@@ -52,7 +57,7 @@
 
   // ===== Vincular eventos de galería =====
   function bindGalleryEvents() {
-    galleryItems.forEach((img, idx) => {
+    allItems.forEach((img, idx) => {
       // Hacer la imagen clicable
       img.style.cursor = 'pointer';
 
@@ -70,9 +75,48 @@
     });
   }
 
+  // ===== Zoom: muestra la foto a tamaño real con scroll =====
+  const lightboxZoom = $('vuelos-dron-lightbox-zoom');
+  const lightboxInner = lightboxModal.querySelector('.lightbox-modal__inner');
+  function setZoom(on) {
+    lightboxModal.classList.toggle('is-zoomed', on);
+    if (lightboxZoom) {
+      lightboxZoom.setAttribute('aria-pressed', on ? 'true' : 'false');
+      lightboxZoom.textContent = on ? '➖ Alejar' : '➕ Acercar';
+    }
+    if (lightboxInner) {
+      if (on) {
+        // Centrar la vista en la foto ampliada
+        requestAnimationFrame(() => {
+          lightboxInner.scrollLeft = (lightboxInner.scrollWidth - lightboxInner.clientWidth) / 2;
+          lightboxInner.scrollTop = (lightboxInner.scrollHeight - lightboxInner.clientHeight) / 2;
+        });
+      } else {
+        lightboxInner.scrollTop = 0;
+        lightboxInner.scrollLeft = 0;
+      }
+    }
+  }
+  function toggleZoom(e) {
+    if (e) { e.preventDefault(); e.stopPropagation(); }
+    setZoom(!lightboxModal.classList.contains('is-zoomed'));
+  }
+  if (lightboxZoom) lightboxZoom.addEventListener('click', toggleZoom);
+  lightboxImage.addEventListener('click', toggleZoom);
+
   // ===== Abrir lightbox =====
   function openLightbox(index) {
-    currentImageIndex = index;
+    setZoom(false);
+    // data-lb-group: el visor solo recorre las fotos del mismo grupo (p. ej. un producto). Sin grupo, recorre todas.
+    const item = allItems[index];
+    const group = item && item.getAttribute('data-lb-group');
+    if (group) {
+      useItems(allItems.filter(img => img.getAttribute('data-lb-group') === group));
+      currentImageIndex = galleryItems.indexOf(item);
+    } else {
+      useItems(allItems);
+      currentImageIndex = index;
+    }
     lightboxModal.setAttribute('aria-hidden', 'false');
     updateLightboxImage();
     document.body.style.overflow = 'hidden';
@@ -81,6 +125,7 @@
 
   // ===== Actualizar imagen del lightbox =====
   function updateLightboxImage() {
+    setZoom(false);
     if (currentImageIndex < 0 || currentImageIndex >= imagesSrc.length) {
       currentImageIndex = 0;
     }
@@ -98,6 +143,7 @@
 
   // ===== Cerrar lightbox =====
   function closeLightbox() {
+    setZoom(false);
     lightboxModal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
   }

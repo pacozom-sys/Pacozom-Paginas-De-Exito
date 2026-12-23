@@ -88,9 +88,10 @@ document.addEventListener('DOMContentLoaded', function () {
    */
   function openTelegram(message) {
     // Usar tu usuario de telegram directamente
-    const username = 'pacozom'; // Reemplaza con tu username o ID
-    const encoded = encodeURIComponent(message);
-    const url = `https://t.me/${username}?start=${encoded}`;
+    const username = 'Pacozom'; // @Pacozom
+    // Telegram no deja el texto escrito en un chat personal: lo copiamos para pegarlo
+    try { if (message && navigator.clipboard) navigator.clipboard.writeText(message).catch(function () {}); } catch (e) {}
+    const url = `https://t.me/${username}`;
     try {
       window.open(url, '_blank', 'noopener,noreferrer');
       return true;

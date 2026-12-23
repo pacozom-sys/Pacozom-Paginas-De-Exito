@@ -36,7 +36,7 @@
   function initLightbox() {
     // Recopilar todas las imágenes del lightbox
     galleryItems = Array.from($$('.merchandise-lightbox-trigger'));
-    imagesSrc = galleryItems.map(img => img.src);
+    imagesSrc = galleryItems.map(img => img.dataset.full || img.src);
     
     if (imagesSrc.length === 0) {
       console.warn('No merchandise images found');

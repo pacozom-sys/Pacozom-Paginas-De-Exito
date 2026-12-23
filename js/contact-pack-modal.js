@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // ====== CONFIGURACIÓN ======
   const phoneNumber = '34632367168';
   const email = 'pacozom@hotmail.com';
-  const telegramUser = 'pacozom';
+  const telegramUser = 'Pacozom';
 
   // ====== ELEMENTOS DEL MODAL ======
   const backdropEl = document.getElementById('contact-pack-backdrop');
@@ -105,7 +105,9 @@ Un interesado en tus cursos`;
         contactUrl = `mailto:${email}?subject=${encodedSubject}&body=${encodedMessage}`;
         break;
       case 'telegram':
-        contactUrl = `https://t.me/${telegramUser}?start=${encodedMessage}`;
+        // Chat directo con Paco (@Pacozom); el mensaje se copia para pegarlo
+        try { if (navigator.clipboard) navigator.clipboard.writeText(decodeURIComponent(encodedMessage)).catch(function () {}); } catch (e) {}
+        contactUrl = `https://t.me/${telegramUser}`;
         break;
       default:
         return;

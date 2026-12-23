@@ -59,6 +59,80 @@ document.addEventListener('DOMContentLoaded', function () {
           <option value="otro">💡 Otro (especificar en mensaje)</option>
         `;
       }
+    } else if (serviceKey === 'impresion-3d') {
+      if (titleEl) titleEl.textContent = '🖨️ Impresión 3D';
+      if (headerP) headerP.textContent = 'Cuéntame qué quieres crear y te preparo el diseño y el presupuesto.';
+      if (serviceSelect) {
+        serviceSelect.innerHTML = `
+          <option value="">-- Elige una opción --</option>
+          <option value="letras-led">💡 Nombre con luz LED</option>
+          <option value="nombre-decorativo">✨ Nombre decorativo</option>
+          <option value="letrero-negocio">🏪 Letrero o logotipo para negocio</option>
+          <option value="soporte-movil">📱 Soporte de móvil / amplificador</option>
+          <option value="llaveros">🔑 Llaveros personalizados</option>
+          <option value="hucha">🐷 Hucha</option>
+          <option value="mascota">🐾 Figura de mi mascota</option>
+          <option value="cruces">✝️ Cruces y recuerdos</option>
+          <option value="filamentos">🎨 Comprar filamento</option>
+          <option value="otro">💡 Otro (especificar en mensaje)</option>
+        `;
+      }
+    } else if (serviceKey === 'detectores-metales') {
+      if (titleEl) titleEl.textContent = '🧲 Detectores de metales';
+      if (headerP) headerP.textContent = 'Cuéntame dónde quieres buscar y te digo qué detector te conviene.';
+      if (serviceSelect) {
+        serviceSelect.innerHTML = `
+          <option value="">-- Elige una opción --</option>
+          <option value="bm-vevor">🧲 Detector VEVOR con pantalla LCD</option>
+          <option value="bm-ligero">🎒 Detector con pantalla LCD y pinpoint</option>
+          <option value="bm-pointer">📍 Localizador GP-Pointer</option>
+          <option value="bm-oro">🏞️ Caja de lavado de oro</option>
+          <option value="bm-eagle">📡 Localizador Black Eagle 3D</option>
+          <option value="bm-varillas">📡 Localizador de doble varilla</option>
+          <option value="detector-pedido">📦 Pedir otro modelo</option>
+          <option value="consejo">🎯 Que me aconsejes cuál elegir</option>
+          <option value="otro">💡 Otro (especificar en mensaje)</option>
+        `;
+        // Si el botón viene de una ficha concreta, deja ese modelo ya elegido
+        const detector = trigger.getAttribute('data-detector');
+        if (detector) serviceSelect.value = detector;
+      }
+    } else if (serviceKey === 'vende-en-pacozom') {
+      if (titleEl) titleEl.textContent = '🤝 Vende en Pacozom';
+      if (headerP) headerP.textContent = 'Cuéntame qué vendes y dónde lo vendes ahora. Te respondo sin compromiso.';
+      if (serviceSelect) {
+        serviceSelect.innerHTML = `
+          <option value="">-- Elige una opción --</option>
+          <option value="vp-motor">🚗 Motor: coches, motos, recambios</option>
+          <option value="vp-moda">👕 Moda y complementos</option>
+          <option value="vp-videojuegos">🎮 Videojuegos y consolas</option>
+          <option value="vp-movil">📱 Accesorios de móvil: carcasas, fundas…</option>
+          <option value="vp-hogar">🛋️ Hogar, muebles y decoración</option>
+          <option value="vp-deporte">🏋️ Deporte y aire libre</option>
+          <option value="vp-mascotas">🐾 Mascotas</option>
+          <option value="vp-jardin">🌱 Jardín y bricolaje</option>
+          <option value="vp-joyeria">💎 Joyería y relojes</option>
+          <option value="vp-juguetes">🧩 Juguetes</option>
+          <option value="vp-cursos">🎓 Cursos y formación</option>
+          <option value="vp-alimentacion">🧺 Alimentación</option>
+          <option value="otro">💡 Otra categoría (especificar en mensaje)</option>
+        `;
+      }
+    } else if (serviceKey === 'manual-corporativo') {
+      if (titleEl) titleEl.textContent = '📘 Manual corporativo para tu marca';
+      if (headerP) headerP.textContent = 'Cuéntame tu negocio y qué necesitas. Te respondo con una propuesta a tu medida.';
+      if (serviceSelect) {
+        serviceSelect.innerHTML = `
+          <option value="">-- Elige una opción --</option>
+          <option value="manual-completo">📘 Manual corporativo completo</option>
+          <option value="logo-significado">🛡️ Logo y su significado</option>
+          <option value="colores-tipografia">🎨 Colores y tipografías</option>
+          <option value="cliente-tono">🎯 Cliente ideal y tono de voz</option>
+          <option value="eslogan-storytelling">✍️ Eslogan y storytelling</option>
+          <option value="revisar-manual">🔍 Revisar el manual que ya tengo</option>
+          <option value="otro">💡 Otro (especificar en mensaje)</option>
+        `;
+      }
     } else {
       // Restaurar texto genérico si proviene de otra sección
       if (titleEl) titleEl.textContent = '¿Cómo puedo ayudarte?';
@@ -157,7 +231,7 @@ document.addEventListener('DOMContentLoaded', function () {
     
     const phoneNumber = '34632367168'; // Sin +
     const email = 'pacozom@hotmail.com';
-    const telegramUser = 'pacozom';
+    const telegramUser = 'Pacozom';
     
     // Obtener el servicio seleccionado (puede estar vacío)
     let serviceName = 'Consulta general';
@@ -190,14 +264,18 @@ document.addEventListener('DOMContentLoaded', function () {
         url = `mailto:${email}?subject=${subject}&body=${body}`;
         break;
       case 'telegram':
-        url = `https://t.me/share/url?url=&text=${encodedMsg}`;
+        // Chat directo con Paco (@Pacozom). Telegram no deja el texto escrito: lo copiamos para pegarlo.
+        url = `https://t.me/${telegramUser}`;
+        try { if (navigator.clipboard) navigator.clipboard.writeText(message).catch(function () {}); } catch (e) {}
         break;
     }
 
     if (url) {
       // Mostrar mensaje de éxito
       if (validationMsg) {
-        validationMsg.textContent = '✅ Abriendo ' + method.toUpperCase() + '...';
+        validationMsg.textContent = method === 'telegram'
+          ? '✅ Mensaje copiado: pégalo en el chat de Telegram que se acaba de abrir.'
+          : '✅ Abriendo ' + method.toUpperCase() + '...';
         validationMsg.className = 'contact-validation-msg success';
       }
 

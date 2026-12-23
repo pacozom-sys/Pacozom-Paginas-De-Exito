@@ -82,14 +82,17 @@ document.addEventListener('DOMContentLoaded', function () {
         `Hola Paco, quisiera colaborar contigo.\n\nTipo: ${collabType}\n\nDetalles: ${collabDetails || 'Ver detalles en contacto directo'}`
       )}&utm_source=collab_modal&utm_medium=modal&utm_campaign=collaborations`,
       
-      email: `mailto:pacozom@gmail.com?subject=Propuesta de Colaboración&body=${encodeURIComponent(
+      email: `mailto:pacozom@hotmail.com?subject=Propuesta de Colaboración&body=${encodeURIComponent(
         `Hola Paco,\n\nMe gustaría colaborar contigo.\n\nTipo de colaboración: ${collabType}\n\nDetalles:\n${collabDetails || 'Ver detalles en el formulario de colaboración'}\n\nSaludos`
       )}`,
       
-      telegram: `https://t.me/pacozom?text=${encodeURIComponent(
-        `Hola Paco, quisiera colaborar contigo. Tipo: ${collabType}. Detalles: ${collabDetails || 'Discutir en privado'}`
-      )}&utm_source=collab_modal&utm_medium=modal&utm_campaign=collaborations`
+      // Chat directo con Paco (@Pacozom); el mensaje se copia para pegarlo
+      telegram: 'https://t.me/Pacozom'
     };
+
+    if (method === 'telegram') {
+      try { if (navigator.clipboard) navigator.clipboard.writeText(`Hola Paco, quisiera colaborar contigo. Tipo: ${collabType}. Detalles: ${collabDetails || 'Lo hablamos en privado'}`).catch(function () {}); } catch (e) {}
+    }
 
     if (contacts[method]) {
       if (method === 'email') {

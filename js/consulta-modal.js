@@ -98,9 +98,9 @@ document.addEventListener('DOMContentLoaded', function() {
         break;
 
       case 'telegram':
-        const telegramUsername = 'pacozom';
-        const telegramMsg = encodeURIComponent(mensaje_full);
-        contactUrl = `https://t.me/${telegramUsername}?text=${telegramMsg}`;
+        // Chat directo con Paco (@Pacozom); copiamos el mensaje para pegarlo
+        try { if (navigator.clipboard) navigator.clipboard.writeText(mensaje_full).catch(function () {}); } catch (e) {}
+        contactUrl = 'https://t.me/Pacozom';
         break;
 
       case 'email':

@@ -142,7 +142,7 @@
 
     let message = `Hola, quiero vender lo siguiente:\n\n`;
     message += `📝 ${description}\n`;
-    message += `💵 Precio: €${parseFloat(price).toFixed(2)}\n`;
+    message += `💵 Precio: ${parseFloat(price).toFixed(2).replace('.', ',')} €\n`;
     if (contact) message += `📞 ${contact}\n`;
     message += `\n¿Puedes ayudarme a venderlo?\n\n`;
     message += `(He compartido ${uploadedFiles.length} foto${uploadedFiles.length !== 1 ? 's' : ''})`;
@@ -165,7 +165,7 @@
     let emailBody = `Hola Paco,\n\n`;
     emailBody += `Tengo algo que quiero vender:\n\n`;
     emailBody += `📝 Descripción: ${description}\n`;
-    emailBody += `💵 Precio solicitado: €${parseFloat(price).toFixed(2)}\n`;
+    emailBody += `💵 Precio solicitado: ${parseFloat(price).toFixed(2).replace('.', ',')} €\n`;
     if (contact) emailBody += `📞 Mi contacto: ${contact}\n`;
     emailBody += `📸 He adjuntado ${uploadedFiles.length} foto${uploadedFiles.length !== 1 ? 's' : ''}\n\n`;
     emailBody += `Por favor, ayúdame a venderlo.\n\nGracias,`;
@@ -187,12 +187,15 @@
 
     let message = `Hola, quiero vender lo siguiente:\n\n`;
     message += `📝 ${description}\n`;
-    message += `💵 Precio: €${parseFloat(price).toFixed(2)}\n`;
+    message += `💵 Precio: ${parseFloat(price).toFixed(2).replace('.', ',')} €\n`;
     if (contact) message += `📞 ${contact}\n`;
     message += `\n¿Puedes ayudarme a venderlo?\n\n`;
     message += `(He compartido ${uploadedFiles.length} foto${uploadedFiles.length !== 1 ? 's' : ''})`;
 
-    const telegramUrl = `https://t.me/pacozom_ventas?start&text=${encodeURIComponent(message)}`;
+    // Chat directo con Paco (@Pacozom). "pacozom_ventas" no existía.
+    // Telegram no deja el texto escrito: lo copiamos para que el cliente lo pegue.
+    try { if (navigator.clipboard) navigator.clipboard.writeText(message).catch(function () {}); } catch (e) {}
+    const telegramUrl = 'https://t.me/Pacozom';
 
     window.open(telegramUrl, '_blank');
     closeModal();
@@ -219,7 +222,7 @@
     const description = document.getElementById('venta-description').value.trim();
     const priceEl = document.getElementById('venta-price');
     const price = priceEl.value.trim();
-    const minPrice = Number(priceEl.getAttribute('min')) || 90;
+    const minPrice = Number(priceEl.getAttribute('min')) || 200;
 
     if (!description) {
       alert('Por favor completa la descripción del producto o bien.');
@@ -231,7 +234,7 @@
     }
     const priceNum = parseFloat(price);
     if (isNaN(priceNum) || priceNum < minPrice) {
-      alert(`El precio mínimo permitido es €${minPrice.toFixed(0)}. Por favor ajusta el precio.`);
+      alert(`Gracias por pensar en mí 😊 Ayudo con ventas a partir de ${minPrice.toFixed(0)} €. Si lo tuyo vale menos, puedes juntar varias cosas en un lote y poner aquí el precio total.`);
       return false;
     }
     return true;
