@@ -1667,3 +1667,701 @@
     gap: 16px;
   }
 }
+
+/* ==========================================
+   ENTRADA 27: CARTA A MIS HATERS
+   ========================================== */
+.hater-card { border-color: rgba(227, 208, 67, 0.4); }
+.blog-post-container .hater-intro { font-size: 16px; color: #ffffff; }
+.blog-post-container .hater-letter {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px dashed rgba(227, 208, 67, 0.5);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin: 20px 0;
+}
+.blog-post-container .hater-letter p { color: #ffffff; font-style: italic; }
+.blog-post-container .hater-letter .hater-letter__hello {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 20px;
+  color: var(--accent);
+  font-style: normal;
+  margin-top: 0;
+}
+.blog-post-container .hater-letter--toast {
+  border-style: solid;
+  background: linear-gradient(135deg, rgba(227, 208, 67, 0.1), rgba(255, 255, 255, 0.02));
+}
+.blog-post-container .hater-letter .hater-sign { text-align: right; font-style: normal; margin-bottom: 0; }
+.blog-post-container .hater-lesson {
+  background: rgba(227, 208, 67, 0.08);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  padding: 12px 14px;
+  color: #ffffff;
+}
+div.hater-lesson { margin: 12px 0; }
+.blog-post-container .hater-lesson p,
+.blog-post-container .hater-lesson li { color: #ffffff; }
+.blog-post-container .hater-lesson p:first-child { margin-top: 0; }
+.blog-post-container .hater-lesson p:last-child { margin-bottom: 0; }
+.blog-post-container .hater-lesson ol { margin: 8px 0; padding-left: 22px; }
+
+/* ==========================================
+   CUENTA ATRÁS DE EJEMPLO EN LA SECCIÓN TELEGRAM (#blog-offer)
+   Cada unidad en su propia casilla para que los números no se junten.
+   ========================================== */
+#blog-offer .book-offer-units { gap: 10px; }
+#blog-offer .book-offer-unit {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(227, 208, 67, 0.3);
+  border-radius: 12px;
+  padding: 12px 4px 10px;
+}
+#blog-offer .book-offer-num { font-size: clamp(24px, 3vw, 40px); }
+#blog-offer .book-offer-lbl { font-size: 11px; letter-spacing: 0.04em; }
+@media (max-width: 520px) {
+  #blog-offer .book-offer-units { gap: 6px; }
+  #blog-offer .book-offer-unit { padding: 10px 2px 8px; border-radius: 10px; }
+  #blog-offer .book-offer-num { font-size: 22px; }
+  #blog-offer .book-offer-lbl { font-size: 10px; letter-spacing: 0; }
+}
+
+/* ==========================================
+   PÓDCAST: TARJETA "PRÓXIMOS EPISODIOS"
+   ========================================== */
+.podcast-next { display: flex; flex-direction: column; height: 100%; text-align: left; }
+.podcast-next__icon { font-size: 2.2rem; text-align: center; margin-bottom: 8px; }
+.podcast-next .podcast-card-title { text-align: center; margin-bottom: 6px; }
+.podcast-next .podcast-card-desc { text-align: center; margin-bottom: 14px; flex-grow: 0; }
+.podcast-next__list { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 10px; }
+.podcast-next__list a { color: #e3d043; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.podcast-next__list a:focus-visible { outline: 3px solid #e3d043; outline-offset: 2px; border-radius: 4px; }
+.podcast-next__list li {
+  display: flex; gap: 10px; align-items: flex-start;
+  padding: 10px 12px; border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(227, 208, 67, 0.15);
+  color: rgba(255, 255, 255, 0.85); font-size: 14px; line-height: 1.5;
+}
+.podcast-next__list strong { color: #e3d043; }
+.podcast-next .podcast-ctas { margin-top: auto; }
+
+/* ==========================================
+   ENTRADA 28: IDEA DE NEGOCIO GRABADO LÁSER
+   ========================================== */
+.blog-post-container .biz-intro { font-size: 16px; color: #ffffff; }
+.blog-post-container .biz-steps {
+  background: linear-gradient(135deg, rgba(227, 208, 67, 0.12), rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(227, 208, 67, 0.45);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin: 20px 0;
+}
+.blog-post-container .biz-steps .biz-steps__title {
+  margin: 0 0 6px;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--accent);
+}
+.blog-post-container .biz-steps ol { margin: 8px 0 0; padding-left: 22px; }
+.blog-post-container .biz-steps li { color: #ffffff; }
+.blog-post-container .biz-tip {
+  background: rgba(227, 208, 67, 0.08);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  padding: 12px 14px;
+  color: #ffffff;
+}
+
+/* Serie "Ideas de negocio": etiqueta en tarjeta y en entrada */
+.biz-series {
+  display: inline-block;
+  align-self: flex-start;
+  margin: 0 0 10px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(227, 208, 67, 0.12);
+  border: 1px solid rgba(227, 208, 67, 0.4);
+  color: #e3d043;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.blog-card.biz-card { border-color: rgba(227, 208, 67, 0.45); }
+
+/* Ideas de negocio: historia personal, plataformas y bloque final */
+.blog-post-container .biz-story {
+  margin: 24px 0;
+  padding: 20px 20px 16px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(227,208,67,0.35);
+  border-left: 5px solid #e3d043;
+}
+.blog-post-container .biz-story p,
+.blog-post-container .biz-story li { color: #ffffff; }
+.blog-post-container .biz-story__title { margin: 0 0 8px; font-family: 'Cinzel', Georgia, serif; font-size: 20px; font-weight: 700; color: #e3d043 !important; }
+.blog-post-container .biz-story__tip { margin-bottom: 0; padding: 10px 12px; border-radius: 10px; background: rgba(227,208,67,0.08); }
+.blog-post-container .biz-platforms {
+  list-style: none; padding: 0; margin: 16px 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px;
+}
+.blog-post-container .biz-platforms li {
+  margin: 0; padding: 12px 14px; border-radius: 12px;
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(227,208,67,0.25);
+}
+.blog-post-container .biz-platforms li::before { content: none; }
+.blog-post-container .biz-platforms strong { display: block; color: #e3d043; font-size: 16px; margin-bottom: 4px; }
+.blog-post-container .biz-platforms span { display: block; color: rgba(255,255,255,0.88); font-size: 14px; line-height: 1.45; }
+.blog-post-container .biz-next { margin: 28px 0 8px; }
+.blog-post-container .biz-next__title { text-align: center; font-family: 'Cinzel', Georgia, serif; font-size: 22px; font-weight: 700; color: #e3d043 !important; margin: 0 0 14px; }
+.blog-post-container .biz-next__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.blog-post-container .biz-next__item {
+  display: flex; flex-direction: column; gap: 8px;
+  padding: 18px 16px; border-radius: 14px;
+  background: rgba(255,255,255,0.04); border: 1px solid rgba(227,208,67,0.3);
+}
+.blog-post-container .biz-next__item p { margin: 0; color: rgba(255,255,255,0.9); font-size: 14px; line-height: 1.5; }
+.blog-post-container .biz-next__icon { font-size: 28px !important; line-height: 1; }
+.blog-post-container .biz-next__head { color: #ffffff !important; font-weight: 700; font-size: 16px !important; }
+.blog-post-container a.biz-next__btn {
+  margin-top: auto; display: flex; align-items: center; justify-content: center;
+  align-self: stretch; width: 100%; box-sizing: border-box;
+  min-height: 44px; padding: 10px 12px; border-radius: 10px;
+  background: #e3d043; color: #172f3e; font-weight: 700; text-decoration: none; text-align: center;
+}
+.blog-post-container a.biz-next__btn:hover,
+.blog-post-container a.biz-next__btn:focus-visible { background: #f0e070; color: #172f3e; }
+.blog-post-container a.biz-next__btn:focus-visible { outline: 3px solid #ffffff; outline-offset: 2px; }
+
+/* Ficha "Emprende con inteligencia" (resumen sencillo de una idea de negocio) */
+.blog-post-container .emprende-card {
+  margin: 28px auto;
+  max-width: 620px;
+  padding: 26px 22px 22px;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(227,208,67,0.10), rgba(23,47,62,0.6));
+  border: 2px solid #e3d043;
+  border-radius: 18px;
+}
+.blog-post-container .emprende-card p { margin: 0; color: #ffffff; }
+.blog-post-container .emprende-card__title {
+  font-size: clamp(24px, 5vw, 34px) !important;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+}
+.blog-post-container .emprende-card__title span { color: #e3d043; }
+.blog-post-container .emprende-card__sub { margin-top: 6px !important; color: #e3d043 !important; font-weight: 700; font-size: 16px; }
+.blog-post-container .emprende-card__pitch { margin-top: 14px !important; font-size: 17px; line-height: 1.5; }
+.blog-post-container .emprende-card__pitch strong { color: #e3d043; }
+.blog-post-container .emprende-card__nums { list-style: none; margin: 18px 0 0; padding: 0; text-align: left; }
+.blog-post-container .emprende-card__nums li {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 10px 4px; margin: 0;
+  border-bottom: 1px dashed rgba(227,208,67,0.3);
+  color: #ffffff;
+}
+.blog-post-container .emprende-card__nums li::before { content: none; }
+.blog-post-container .emprende-card__nums strong { color: #e3d043; white-space: nowrap; }
+.blog-post-container .emprende-card__nums .is-tip span { color: rgba(255,255,255,0.8); font-size: 0.95em; }
+.blog-post-container .emprende-card__nums .is-total { border-bottom: 2px solid #e3d043; font-weight: 700; font-size: 1.05em; }
+.blog-post-container .emprende-card__nums .is-win { border-bottom: 0; font-weight: 700; font-size: 1.1em; }
+.blog-post-container .emprende-card__note { margin-top: 10px !important; font-size: 13px; color: rgba(255,255,255,0.75) !important; }
+.blog-post-container .emprende-card__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 18px; }
+.blog-post-container .emprende-card__stats div {
+  padding: 12px 6px; border-radius: 12px;
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(227,208,67,0.3);
+}
+.blog-post-container .emprende-card__stats span { display: block; font-size: 12px; color: rgba(255,255,255,0.85); line-height: 1.3; }
+.blog-post-container .emprende-card__stats strong { display: block; margin-top: 4px; font-size: 22px; color: #e3d043; }
+.blog-post-container .emprende-card__used { margin-top: 16px !important; font-size: 14px; text-align: left; padding: 10px 12px; border-radius: 10px; background: rgba(255,255,255,0.05); }
+@media (max-width: 520px) {
+  .blog-post-container .emprende-card { padding: 20px 14px 16px; }
+  .blog-post-container .emprende-card__nums li { font-size: 14px; }
+  .blog-post-container .emprende-card__stats { gap: 6px; }
+  .blog-post-container .emprende-card__stats span { font-size: 11px; }
+  .blog-post-container .emprende-card__stats strong { font-size: 18px; }
+}
+.blog-post-container code { white-space: normal; overflow-wrap: anywhere; }
+/* ==========================================
+   ENTRADA 30: FÓRMULAS DE COPYWRITING CON IA
+   ========================================== */
+.blog-post-container .cw-pick {
+  margin: 20px 0;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(227, 208, 67, 0.25);
+}
+.blog-post-container .cw-pick__title { margin: 0 0 10px; font-weight: 800; color: #e3d043; font-size: 17px; }
+.blog-post-container .cw-pick ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.blog-post-container .cw-pick li {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 8px 12px; border-radius: 8px; background: rgba(0, 0, 0, 0.18); color: #ffffff;
+}
+.blog-post-container .cw-pick li strong { color: #e3d043; white-space: nowrap; }
+.blog-post-container .cw-formula {
+  margin: 26px 0;
+  padding: 20px 20px 16px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(227, 208, 67, 0.08), rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(227, 208, 67, 0.35);
+}
+.blog-post-container .cw-formula h3 { margin: 4px 0 10px; }
+.blog-post-container .cw-formula__num {
+  display: inline-block; margin: 0; padding: 3px 10px; border-radius: 999px;
+  background: #e3d043; color: #172f3e; font-size: 12px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase;
+}
+.blog-post-container .cw-formula__what { color: #ffffff; }
+.blog-post-container .cw-formula__when { color: rgba(255, 255, 255, 0.9); font-size: 15px; }
+.blog-post-container .cw-formula__example { color: rgba(255, 255, 255, 0.85); font-size: 15px; margin-bottom: 0; }
+.blog-post-container .cw-prompt {
+  margin: 14px 0;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: #0f2430;
+  border: 1px dashed rgba(227, 208, 67, 0.55);
+}
+.blog-post-container .cw-prompt__text { margin: 0 0 12px; color: #ffffff; font-size: 15px; line-height: 1.7; }
+.blog-post-container .cw-copy {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 10px 18px;
+  border-radius: 999px; border: 0; background: #e3d043; color: #172f3e;
+  font: inherit; font-size: 15px; font-weight: 800; cursor: pointer; transition: transform .15s ease, background .2s ease;
+}
+.blog-post-container .cw-copy:hover { transform: translateY(-1px); }
+.blog-post-container .cw-copy:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; }
+.blog-post-container .cw-copy.is-copied { background: #4caf50; color: #ffffff; }
+@media (max-width: 600px) {
+  .blog-post-container .cw-formula { padding: 16px 14px 12px; }
+  .blog-post-container .cw-pick li { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .blog-post-container .cw-copy { width: 100%; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .blog-post-container .cw-copy { transition: none; } .blog-post-container .cw-copy:hover { transform: none; } }
+/* ==========================================
+   RESEÑA EN GOOGLE AL FINAL DE CADA POST
+   ========================================== */
+.blog-post-container .post-review {
+  margin: 34px 0 6px;
+  padding: 24px 22px;
+  border-radius: 18px;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(227, 208, 67, 0.18), rgba(15, 36, 48, 0.92) 65%);
+  border: 2px solid #e3d043;
+}
+.blog-post-container .post-review__stars { margin: 0 0 4px; font-size: 22px; letter-spacing: 4px; }
+.blog-post-container .post-review__title { margin: 0 0 8px; font-family: 'Cinzel', Georgia, serif; font-size: 22px; font-weight: 700; color: #e3d043; }
+.blog-post-container .post-review p { color: #ffffff; }
+.blog-post-container .post-review__btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 48px; margin-top: 4px; padding: 10px 22px; border-radius: 999px;
+  background: #e3d043; color: #172f3e !important; font-weight: 800; text-decoration: none !important;
+}
+.blog-post-container .post-review__btn:hover { background: #f0de57; }
+.blog-post-container .post-review__btn:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; }
+/* ==========================================
+   ENTRADA 31: 40 IDEAS PARA GANAR DINERO DESDE CASA
+   ========================================== */
+.blog-post-container .ideas-legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+.blog-post-container .ideas-legend span { padding: 5px 12px; border-radius: 999px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); font-size: 13px; color: #ffffff; }
+.blog-post-container .ideas-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 6px; }
+.blog-post-container .ideas-filter__btn {
+  min-height: 44px; padding: 8px 16px; border-radius: 999px; cursor: pointer;
+  border: 1px solid rgba(227, 208, 67, 0.55); background: rgba(227, 208, 67, 0.08); color: #ffffff;
+  font: inherit; font-size: 15px; font-weight: 700;
+}
+.blog-post-container .ideas-filter__btn:hover { border-color: #e3d043; }
+.blog-post-container .ideas-filter__btn.is-active { background: #e3d043; color: #172f3e; border-color: #e3d043; }
+.blog-post-container .ideas-filter__btn:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; }
+.blog-post-container .ideas-count { margin: 4px 0 8px; font-size: 14px; color: rgba(255,255,255,0.8); }
+.blog-post-container .ideas-count strong { color: #e3d043; }
+.blog-post-container .ideas-cat {
+  margin: 30px 0 12px; padding-bottom: 8px; font-size: 21px;
+  border-bottom: 2px solid rgba(227, 208, 67, 0.35);
+}
+.blog-post-container .ideas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.blog-post-container .idea {
+  position: relative; margin: 0; padding: 16px 16px 14px 70px; border-radius: 14px;
+  background: linear-gradient(160deg, rgba(255,255,255,0.05), rgba(15, 36, 48, 0.9));
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.blog-post-container .idea::before {
+  content: counter(list-item);
+  position: absolute; left: -6px; top: 16px;
+  min-width: 58px; height: 40px; padding: 0 12px 0 14px; box-sizing: border-box;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 0 999px 999px 0; background: #e3d043; color: #172f3e;
+  font-size: 22px; font-weight: 900; box-shadow: 0 0 14px rgba(227, 208, 67, 0.45);
+}
+.blog-post-container .idea h4 { margin: 0 0 6px; font-size: 18px; line-height: 1.3; color: #ffffff; }
+.blog-post-container .idea h4 span { color: #e3d043; }
+.blog-post-container .idea p { margin: 0 0 8px; font-size: 15px; line-height: 1.6; color: rgba(255,255,255,0.9); }
+.blog-post-container .idea .idea__apps { display: inline-block; padding: 3px 10px; border-radius: 8px; background: rgba(227, 208, 67, 0.12); color: #e3d043; font-weight: 700; font-size: 14px; }
+.blog-post-container .idea__meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 0 !important; }
+.blog-post-container .idea__meta span { padding: 3px 10px; border-radius: 999px; background: rgba(0,0,0,0.25); border: 1px solid rgba(255,255,255,0.14); font-size: 13px; color: #ffffff; }
+.blog-post-container .idea__warn { margin: 8px 0 0 !important; padding: 8px 10px; border-radius: 8px; background: rgba(255, 107, 107, 0.10); border-left: 3px solid #ff6b6b; font-size: 14px !important; color: #ffffff !important; }
+.blog-post-container .ideas-note { margin-top: 14px !important; }
+.blog-post-container .ideas-rules {
+  margin: 30px 0 20px; padding: 18px 20px; border-radius: 14px;
+  background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.16);
+}
+.blog-post-container .ideas-rules__title { margin: 0 0 8px; font-size: 19px; font-weight: 800; color: #e3d043; }
+.blog-post-container .ideas-rules li { color: #ffffff; margin-bottom: 6px; }
+.blog-post-container .ideas-challenge {
+  margin: 26px 0; padding: 24px 22px; border-radius: 18px;
+  background: linear-gradient(135deg, rgba(227, 208, 67, 0.20), rgba(15, 36, 48, 0.95) 60%);
+  border: 2px solid #e3d043; box-shadow: 0 16px 36px rgba(0,0,0,0.3);
+}
+.blog-post-container .ideas-challenge__kicker { display: inline-block; margin: 0 0 8px; padding: 4px 12px; border-radius: 999px; background: #e3d043; color: #172f3e !important; font-weight: 900; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase; }
+.blog-post-container .ideas-challenge__title { margin: 0 0 8px; font-family: 'Cinzel', Georgia, serif; font-size: 23px; font-weight: 700; color: #e3d043; line-height: 1.3; }
+.blog-post-container .ideas-challenge > p { color: #ffffff; }
+.blog-post-container .ideas-days { list-style: none; margin: 14px 0; padding: 0; display: grid; gap: 8px; }
+.blog-post-container .ideas-days li { display: block; padding: 10px 12px; border-radius: 10px; background: rgba(0,0,0,0.22); color: #ffffff; line-height: 1.55; }
+.blog-post-container .ideas-days li span { display: inline-block; margin-right: 10px; min-width: 58px; padding: 2px 8px; border-radius: 8px; background: rgba(227, 208, 67, 0.15); color: #e3d043; font-weight: 800; font-size: 13px; text-align: center; }
+.blog-post-container .ideas-challenge__start { margin: 12px 0 0; padding: 12px 14px; border-radius: 10px; background: rgba(227, 208, 67, 0.12); color: #ffffff; }
+@media (max-width: 760px) {
+  .blog-post-container .ideas { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .blog-post-container .idea { padding: 58px 14px 14px; }
+  .blog-post-container .idea::before { left: -1px; top: 12px; height: 36px; font-size: 20px; }
+  .blog-post-container .ideas-days li span { display: table; margin: 0 0 6px; }
+}
+/* ==========================================
+   ENTRADA 32: LAS 12 REGLAS DE STEVE JOBS
+   ========================================== */
+.blog-post-container .sj-note { margin: 18px 0; padding: 14px 16px; border-radius: 12px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.16); font-size: 15px; color: #ffffff; }
+.blog-post-container .sj-rules { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 16px; }
+.blog-post-container .sj-rule { position: relative; margin: 0; padding: 20px 20px 18px 88px; border-radius: 16px; background: linear-gradient(160deg, rgba(255,255,255,0.05), rgba(15, 36, 48, 0.9)); border: 1px solid rgba(255,255,255,0.12); }
+.blog-post-container .sj-rule::before { content: counter(list-item); position: absolute; left: 18px; top: 18px; width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #e3d043; color: #172f3e; font-size: 23px; font-weight: 900; box-shadow: 0 0 0 6px rgba(227, 208, 67, 0.16); }
+.blog-post-container .sj-rule h3 { margin: 8px 0 10px; font-size: 21px; line-height: 1.3; color: #e3d043; }
+.blog-post-container .sj-rule p { margin: 0 0 10px; color: rgba(255,255,255,0.92); }
+.blog-post-container .sj-rule .sj-do { margin: 12px 0 0; padding: 10px 14px; border-radius: 10px; border-left: 4px solid #e3d043; background: rgba(227, 208, 67, 0.1); color: #ffffff; }
+.blog-post-container .sj-img { list-style: none; margin: 8px auto; padding: 0; width: 100%; max-width: 540px; }
+.blog-post-container .sj-img figure { margin: 0; }
+.blog-post-container .sj-img img { display: block; width: 100%; height: auto; border-radius: 18px; border: 2px solid rgba(227, 208, 67, 0.55); box-shadow: 0 16px 36px rgba(0,0,0,0.4); box-sizing: border-box; }
+.blog-post-container .sj-img figcaption { margin-top: 10px; text-align: center; font-size: 14px; line-height: 1.5; color: rgba(255,255,255,0.8); }
+.blog-post-container .sj-dafo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 12px 0; }
+.blog-post-container .sj-dafo p { margin: 0; padding: 12px; border-radius: 10px; background: rgba(0,0,0,0.25); font-size: 15px; line-height: 1.5; }
+.blog-post-container .sj-dafo strong { display: block; }
+@media (max-width: 600px) {
+  .blog-post-container .sj-rule { padding: 18px 14px 14px; }
+  .blog-post-container .sj-rule::before { left: 14px; top: 16px; width: 42px; height: 42px; font-size: 20px; }
+  .blog-post-container .sj-rule h3 { min-height: 42px; margin: 0 0 12px; padding-left: 58px; display: flex; align-items: center; font-size: 19px; }
+  .blog-post-container .sj-dafo { grid-template-columns: 1fr; }
+}
+/* ==========================================
+   ENTRADA 33: LOS 25 HÁBITOS DE UN GANADOR (carrusel + test)
+   ========================================== */
+.blog-post-container .hab-car { --hab-out: 0px; --hab-w: min(100%, clamp(560px, calc(90vh - 60px), 700px)); margin: 24px 0 30px; text-align: center; }
+.blog-post-container .hab-car__view { position: relative; }
+.blog-post-container .hab-car__track { position: relative; display: flex; gap: 16px; margin: 0 calc(var(--hab-out) * -1); padding: 6px calc((100% - var(--hab-w)) / 2 + var(--hab-out)) 22px; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
+.blog-post-container .hab-car__track::-webkit-scrollbar { display: none; }
+.blog-post-container .hab-car__track:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; }
+.blog-post-container .hab-car__track li { flex: 0 0 100%; margin: 0; padding: 0; box-sizing: border-box; scroll-snap-align: center; scroll-snap-stop: always; border-radius: 18px; border: 2px solid #e3d043; overflow: hidden; opacity: .4; box-shadow: 0 12px 26px rgba(0,0,0,0.4); transition: opacity .3s ease; }
+.blog-post-container .hab-car__track li.is-on { opacity: 1; }
+.blog-post-container .hab-car__track img { display: block; width: 100%; height: auto; aspect-ratio: 1; background: #fde97f; cursor: zoom-in; }
+.blog-post-container .hab-car__btn { position: absolute; top: 50%; width: 48px; height: 48px; margin-top: -24px; padding: 0 0 4px; border-radius: 50%; border: 2px solid #e3d043; background: #172f3e; color: #ffffff; font-size: 30px; line-height: 1; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,0.4); transition: opacity .2s ease; }
+.blog-post-container .hab-car__btn--prev { left: max(-10px, calc((100% - var(--hab-w)) / 2 - 28px)); }
+.blog-post-container .hab-car__btn--next { right: max(-10px, calc((100% - var(--hab-w)) / 2 - 28px)); }
+.blog-post-container .hab-car__btn.is-off { opacity: 0; pointer-events: none; }
+.blog-post-container .hab-car__btn:focus-visible { outline: 3px solid #ffffff; outline-offset: 2px; opacity: 1; }
+.blog-post-container .hab-car__full { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; margin-top: 10px; padding: 8px 22px; border-radius: 999px; border: 0; background: #e3d043; color: #172f3e; font: inherit; font-size: 16px; font-weight: 800; cursor: pointer; }
+.blog-post-container .hab-car__full:hover { background: #f0de57; }
+.blog-post-container .hab-car__full:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; }
+.hab-full { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #0a151c; }
+.hab-full::backdrop { background: #0a151c; }
+.hab-full__in { position: relative; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: #0a151c; }
+.hab-full__in img { display: block; width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+.hab-full__b { position: absolute; width: 56px; height: 56px; padding: 0 0 4px; border-radius: 50%; border: 2px solid #e3d043; background: #172f3e; color: #ffffff; font-size: 34px; line-height: 1; cursor: pointer; }
+.hab-full__prev { left: 20px; top: 50%; margin-top: -28px; }
+.hab-full__next { right: 20px; top: 50%; margin-top: -28px; }
+.hab-full__close { right: 20px; top: 20px; padding: 0; font-size: 22px; }
+.hab-full__b.is-off { visibility: hidden; }
+.hab-full__b:focus-visible { outline: 3px solid #ffffff; outline-offset: 2px; }
+@media (min-width: 960px) { .blog-post-container .hab-car { --hab-out: 40px; } }
+@media (max-aspect-ratio: 1/1) { .hab-full__prev, .hab-full__next { top: auto; bottom: 24px; margin: 0; } }
+.blog-post-container .hab-car__count { margin: 0; text-align: center; font-size: 15px; color: rgba(255,255,255,0.88); }
+.blog-post-container .hab-test__title { margin-top: 10px; }
+.blog-post-container .hab-score { position: sticky; top: 0; z-index: 3; margin: 16px 0; padding: 12px 16px; border-radius: 14px; background: #0f2430; border: 1px solid rgba(227, 208, 67, 0.7); box-shadow: 0 8px 20px rgba(0,0,0,0.4); }
+.blog-post-container .hab-score__txt { margin: 0 0 8px; color: #ffffff; font-size: 16px; font-weight: 700; line-height: 1.3; }
+.blog-post-container .hab-score__txt strong { font-size: 22px; color: #e3d043; }
+.blog-post-container .hab-score__bar { height: 10px; border-radius: 999px; background: rgba(255,255,255,0.14); overflow: hidden; }
+.blog-post-container .hab-score__bar span { display: block; width: 0; height: 100%; border-radius: 999px; background: #e3d043; transition: width .3s ease; }
+.blog-post-container .hab-group { margin: 26px 0 10px; font-size: 19px; color: #e3d043; }
+.blog-post-container .hab-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.blog-post-container .hab-list li { margin: 0; }
+.blog-post-container .hab { display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px; border-radius: 14px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.14); cursor: pointer; transition: background .2s ease, border-color .2s ease; }
+.blog-post-container .hab:hover { border-color: rgba(227, 208, 67, 0.7); }
+.blog-post-container .hab input { flex: 0 0 auto; width: 26px; height: 26px; margin: 1px 0 0; accent-color: #e3d043; cursor: pointer; }
+.blog-post-container .hab input:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; }
+.blog-post-container .hab > span { font-size: 15px; line-height: 1.6; color: rgba(255,255,255,0.9); }
+.blog-post-container .hab strong { display: block; margin-bottom: 2px; font-size: 17px; line-height: 1.4; color: #ffffff; }
+.blog-post-container .hab:has(input:checked) { background: rgba(227, 208, 67, 0.14); border-color: #e3d043; }
+.blog-post-container .hab:has(input:checked) strong { color: #e3d043; }
+.blog-post-container .hab-result { margin: 24px 0; padding: 24px 20px; border-radius: 18px; text-align: center; background: #e3d043; }
+.blog-post-container .hab-result p { margin: 0 0 8px; color: #172f3e; }
+.blog-post-container .hab-result .hab-result__num { font-size: 26px; font-weight: 800; line-height: 1.1; }
+.blog-post-container .hab-result .hab-result__num strong { font-size: 54px; color: #172f3e; }
+.blog-post-container .hab-result .hab-result__title { font-size: 21px; font-weight: 800; line-height: 1.3; }
+.blog-post-container .hab-result__btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 16px; }
+.blog-post-container .hab-share, .blog-post-container .hab-reset { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 20px; border-radius: 999px; border: 2px solid #172f3e !important; font: inherit; font-size: 15px; font-weight: 800; text-decoration: none !important; cursor: pointer; box-sizing: border-box; }
+.blog-post-container .hab-share { background: #172f3e; color: #ffffff !important; }
+.blog-post-container .hab-reset { background: transparent; color: #172f3e; }
+.blog-post-container .hab-share:focus-visible, .blog-post-container .hab-reset:focus-visible { outline: 3px solid #172f3e; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .blog-post-container .hab-car { --hab-w: 100%; }
+  .blog-post-container .hab-car__track { margin: 0; padding: 0 0 12px; }
+  .blog-post-container .hab-car__btn--prev { left: 6px; }
+  .blog-post-container .hab-car__btn--next { right: 6px; }
+  .blog-post-container .hab-car__btn { top: auto; bottom: 20px; margin: 0; width: 44px; height: 44px; }
+  .blog-post-container .hab { gap: 12px; padding: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .blog-post-container .hab, .blog-post-container .hab-car__btn, .blog-post-container .hab-score__bar span { transition: none; } }
+/* Entrada 33: vídeo Short de los 25 hábitos (se carga al pulsar) */
+.hab-video{margin:34px auto 30px;text-align:center}
+.hab-video__title{font-weight:800;font-size:1.05rem;color:#e3d043;margin:0 0 12px;line-height:1.35}
+.hab-video__play,.hab-video__frame{display:block;position:relative;width:min(100%,320px);margin:0 auto;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#000;border:2px solid rgba(227,208,67,0.55);box-shadow:0 12px 30px rgba(0,0,0,0.35)}
+.hab-video__play img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.hab-video__btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;width:72px;height:72px;padding-left:6px;border-radius:50%;background:rgba(0,0,0,0.6);border:3px solid #fff;color:#fff;font-size:30px;transition:transform .2s ease,background .2s ease}
+.hab-video__play:hover .hab-video__btn,.hab-video__play:focus-visible .hab-video__btn{transform:translate(-50%,-50%) scale(1.08);background:#ff0000}
+.hab-video__play:focus-visible{outline:3px solid #e3d043;outline-offset:3px}
+@media (prefers-reduced-motion: reduce){.hab-video__btn{transition:none}}
+/* Entrada 24: herramienta 6, VoiceStudio (clonar voz) */
+.vs-box{margin:18px 0;padding:18px 20px;border-radius:14px;background:rgba(227,208,67,0.06);border:1px solid rgba(227,208,67,0.35)}
+.vs-box__title{margin:0 0 8px;font-weight:800;color:#e3d043;font-size:1.05rem}
+.vs-box ul{margin:0 0 10px;padding-left:20px}
+.vs-box li{margin:4px 0}
+.vs-box__note{margin:0;font-size:0.95em;color:rgba(255,255,255,0.85)}
+.vs-steps{counter-reset:vs;list-style:none;padding:0;margin:14px 0 18px}
+.vs-steps li{counter-increment:vs;position:relative;padding:12px 14px 12px 58px;margin:10px 0;border-radius:12px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);line-height:1.6}
+.vs-steps li::before{content:counter(vs);position:absolute;left:14px;top:12px;width:32px;height:32px;border-radius:50%;background:#e3d043;color:#172f3e;font-weight:800;display:flex;align-items:center;justify-content:center}
+.vs-details{margin:18px 0;border-radius:12px;border:1px solid rgba(255,107,107,0.5);background:rgba(255,107,107,0.06)}
+.vs-details > summary{cursor:pointer;min-height:48px;display:flex;align-items:center;padding:12px 16px;font-weight:800;list-style:none}
+.vs-details > summary::-webkit-details-marker{display:none}
+.vs-details > summary::after{content:"＋";margin-left:auto;padding-left:12px;color:#ff6b6b}
+.vs-details[open] > summary::after{content:"－"}
+.vs-details > :not(summary){margin-left:16px;margin-right:16px}
+.vs-details > :last-child{margin-bottom:14px}
+.vs-warn{padding:10px 12px;border-radius:10px;background:rgba(0,0,0,0.25)}
+.vs-tips{list-style:none;padding:0;margin:12px 0 20px}
+.vs-tips li{margin:8px 0;line-height:1.6}
+/* Entrada 24: guía de VoiceStudio plegada (pestaña desplegable) */
+.vs-guide{margin:16px 0 22px;border-radius:14px;border:2px solid #e3d043;background:rgba(227,208,67,0.06)}
+.vs-guide > summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 14px;min-height:56px;padding:14px 18px;border-radius:12px}
+.vs-guide > summary::-webkit-details-marker{display:none}
+.vs-guide > summary::after{content:"＋";grid-column:2;grid-row:1 / span 2;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#e3d043;color:#172f3e;font-weight:800}
+.vs-guide[open] > summary::after{content:"－"}
+.vs-guide > summary:hover{background:rgba(227,208,67,0.08)}
+.vs-guide > summary:focus-visible{outline:3px solid #e3d043;outline-offset:3px}
+.vs-guide__label{font-weight:800;color:#e3d043;font-size:1.05rem}
+.vs-guide__hint{font-size:0.9em;color:rgba(255,255,255,0.8)}
+.vs-guide__body{padding:0 18px 6px;border-top:1px solid rgba(227,208,67,0.3)}
+/* Entrada 33: vídeo del Short dentro de un desplegable */
+.hab-video-wrap{margin:30px 0}
+.hab-video-wrap .hab-video{margin:20px auto 14px}
+/* Entrada 33: tip extra de regalo (n.º 26) */
+.blog-post-container .hab-bonus{margin:34px 0;padding:22px 20px;border-radius:18px;border:2px dashed rgba(227,208,67,0.6);background:rgba(227,208,67,0.05)}
+.blog-post-container .hab-bonus__kicker{display:inline-block;margin:0 0 8px;padding:6px 14px;border-radius:999px;background:#e3d043;color:#172f3e;font-weight:800;font-size:14px;letter-spacing:.5px;text-transform:uppercase}
+.blog-post-container .hab-bonus__title{margin:6px 0 16px}
+.blog-post-container .hab-bonus .sj-img{margin:0 auto 18px}
+/* Entrada 38: fotos reales de paquetes */
+.blog-post-container .pk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 26px}
+.blog-post-container .pk-grid figure{margin:0}
+.blog-post-container .pk-grid img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;border:2px solid rgba(227,208,67,0.45)}
+.blog-post-container .pk-grid figcaption{margin-top:6px;font-size:13px;text-align:center;color:rgba(255,255,255,0.8)}
+@media (max-width:600px){.blog-post-container .pk-grid{grid-template-columns:1fr 1fr}.blog-post-container .pk-grid figure:last-child{display:none}}
+
+/* Entrada 41: calculadora de beneficio */
+.blog-post-container .calc{margin:24px 0;padding:22px 20px;border-radius:18px;border:2px solid #e3d043;background:linear-gradient(135deg,rgba(227,208,67,0.08),rgba(15,36,48,0.6))}
+.blog-post-container .calc__title{margin:0 0 14px;font-weight:800;font-size:1.25rem;color:#e3d043}
+.blog-post-container .calc__grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+.blog-post-container .calc__field{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 8px}
+.blog-post-container .calc__field span{grid-column:1 / -1;font-size:14px;font-weight:700;color:#fff}
+.blog-post-container .calc__field input{width:100%;min-height:44px;box-sizing:border-box;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,0.3);background:#0f2430;color:#fff;font-size:17px;font-weight:700}
+.blog-post-container .calc__field input:focus-visible{outline:3px solid #e3d043;outline-offset:2px}
+.blog-post-container .calc__field em{font-style:normal;font-weight:800;color:#e3d043;min-width:18px}
+.blog-post-container .calc__hint{margin:12px 0 16px;font-size:14px;color:rgba(255,255,255,0.8)}
+.blog-post-container .calc__out{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.blog-post-container .calc__res{padding:12px 10px;border-radius:12px;background:rgba(0,0,0,0.25);text-align:center}
+.blog-post-container .calc__res span{display:block;font-size:12.5px;color:rgba(255,255,255,0.8);margin-bottom:4px}
+.blog-post-container .calc__res strong{font-size:1.25rem;color:#fff}
+.blog-post-container .calc__res--main{background:#e3d043}
+.blog-post-container .calc__res--main span,.blog-post-container .calc__res--main strong{color:#172f3e}
+.blog-post-container .calc.is-loss .calc__res--main{background:#ff6b6b}
+.blog-post-container .calc__verdict{margin:14px 0 0;font-weight:700;text-align:center}
+@media (max-width:700px){.blog-post-container .calc__grid{grid-template-columns:1fr}.blog-post-container .calc__out{grid-template-columns:1fr 1fr}}
+/* ==========================================
+   Entrada 46: tarjetas de frases (con botón de copiar)
+   ========================================== */
+.blog-post-container .frase-list { list-style: none; margin: 18px 0 26px; padding: 0; display: grid; gap: 16px; }
+.blog-post-container .frase {
+  position: relative; margin: 0; padding: 22px 22px 18px 58px; border-radius: 16px;
+  background: linear-gradient(135deg, rgba(227, 208, 67, 0.12), rgba(15, 36, 48, 0.92) 65%);
+  border: 1px solid rgba(227, 208, 67, 0.45);
+}
+.blog-post-container .frase::before {
+  content: "\201C"; position: absolute; left: 14px; top: 2px;
+  font-family: Georgia, "Times New Roman", serif; font-size: 64px; line-height: 1; color: #e3d043;
+}
+.blog-post-container .frase__text {
+  margin: 0 0 10px; font-family: Georgia, "Times New Roman", serif; font-size: 21px; line-height: 1.45;
+  font-weight: 700; color: #ffffff;
+}
+.blog-post-container .frase__who { margin: 0 0 12px; color: #e3d043; font-weight: 700; font-size: 15px; }
+.blog-post-container .frase__why { margin: 0 0 14px; color: rgba(255, 255, 255, 0.88); font-size: 15px; line-height: 1.7; }
+.blog-post-container .frase .cw-copy {
+  background: transparent; color: #e3d043; border: 1px solid rgba(227, 208, 67, 0.7); font-size: 14px;
+}
+.blog-post-container .frase .cw-copy:hover { background: rgba(227, 208, 67, 0.12); }
+.blog-post-container .frase .cw-copy.is-copied { background: #4caf50; color: #ffffff; border-color: #4caf50; }
+@media (max-width: 600px) {
+  .blog-post-container .frase { padding: 46px 16px 16px; }
+  .blog-post-container .frase::before { left: 14px; top: 4px; font-size: 54px; }
+  .blog-post-container .frase__text { font-size: 19px; }
+}
+
+/* ==========================================
+   Entrada 45: calculadora de semanas
+   ========================================== */
+.blog-post-container .weeks {
+  margin: 24px 0; padding: 22px 22px 18px; border-radius: 18px;
+  background: linear-gradient(160deg, #1d3a4c, #0f2430); border: 2px solid #e3d043;
+}
+.blog-post-container .weeks__title { margin: 0 0 12px; font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 700; color: #e3d043; }
+.blog-post-container .weeks__label { display: block; margin: 0 0 6px; color: #ffffff; font-weight: 700; }
+.blog-post-container .weeks__input {
+  width: 100%; max-width: 220px; min-height: 48px; padding: 10px 14px; border-radius: 12px;
+  border: 1px solid rgba(227, 208, 67, 0.6); background: #0b1c26; color: #ffffff; font: inherit; font-size: 20px; font-weight: 700;
+}
+.blog-post-container .weeks__input:focus-visible { outline: 3px solid #e3d043; outline-offset: 2px; }
+.blog-post-container .weeks__bar { height: 14px; margin: 16px 0 14px; border-radius: 999px; background: rgba(255, 255, 255, 0.12); overflow: hidden; }
+.blog-post-container .weeks__fill { width: 0; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #e3d043, #ff6b6b); transition: width .5s ease; }
+.blog-post-container .weeks__out { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.blog-post-container .weeks__out p {
+  margin: 0; padding: 12px 14px; border-radius: 12px; background: rgba(255, 255, 255, 0.05);
+  display: flex; flex-direction: column; gap: 4px;
+}
+.blog-post-container .weeks__out span { color: rgba(255, 255, 255, 0.85); font-size: 14px; }
+.blog-post-container .weeks__out strong { color: #e3d043; font-size: 28px; line-height: 1.1; }
+.blog-post-container .weeks__note { margin: 12px 0 0; color: rgba(255, 255, 255, 0.75); font-size: 14px; }
+.blog-post-container .weeks__quote { margin: 0 0 10px; font-family: Georgia, "Times New Roman", serif; font-size: 21px; line-height: 1.5; color: #ffffff; }
+.blog-post-container .weeks__quote strong { color: #e3d043; }
+@media (max-width: 600px) { .blog-post-container .weeks__out { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .blog-post-container .weeks__fill { transition: none; } }
+/* ==========================================
+   Entrada 48: tabla comparativa vendedor vs emprendedor
+   ========================================== */
+.blog-post-container .vsc-wrap { margin: 22px 0 26px; border-radius: 16px; overflow: hidden; border: 1px solid rgba(227, 208, 67, 0.45); }
+.blog-post-container .vsc { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 15px; line-height: 1.55; }
+.blog-post-container .vsc caption { caption-side: top; padding: 12px 14px; text-align: left; color: rgba(255, 255, 255, 0.8); font-size: 14px; background: #0f2430; }
+.blog-post-container .vsc th, .blog-post-container .vsc td { padding: 12px 14px; vertical-align: top; text-align: left; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+.blog-post-container .vsc thead th { font-size: 16px; letter-spacing: .03em; text-transform: uppercase; }
+.blog-post-container .vsc thead th:nth-child(2) { background: #2a3640; color: #ffffff; }
+.blog-post-container .vsc thead th:nth-child(3) { background: #e3d043; color: #172f3e; }
+.blog-post-container .vsc tbody th { width: 26%; color: #e3d043; font-weight: 700; background: rgba(255, 255, 255, 0.03); }
+.blog-post-container .vsc tbody td:nth-child(2) { color: rgba(255, 255, 255, 0.82); background: rgba(0, 0, 0, 0.15); }
+.blog-post-container .vsc tbody td:nth-child(3) { color: #ffffff; background: rgba(227, 208, 67, 0.08); font-weight: 600; }
+@media (max-width: 600px) {
+  .blog-post-container .vsc { font-size: 14px; }
+  .blog-post-container .vsc th, .blog-post-container .vsc td { padding: 10px 8px; }
+  .blog-post-container .vsc tbody th { width: 24%; }
+  .blog-post-container .vsc thead th { font-size: 13px; }
+}.blog-post-container .visually-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }@media (max-width: 600px) {
+  .blog-post-container .vsc thead th { font-size: 11px; letter-spacing: 0; padding: 10px 6px; overflow-wrap: anywhere; }
+}
+/* ==========================================
+   Entrada 12: prompt largo destacado en verde
+   ========================================== */
+.blog-post-container .cw-prompt--green {
+  padding: 16px 18px; border: 2px solid #4caf50; border-style: solid;
+  background: linear-gradient(135deg, rgba(76, 175, 80, 0.16), rgba(15, 36, 48, 0.95) 70%);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.3);
+}
+.blog-post-container .cw-prompt__label { margin: 0 0 10px; color: #7ee083; font-weight: 800; font-size: 16px; }
+.blog-post-container .cw-prompt__text--long {
+  white-space: pre-line; max-height: 380px; overflow-y: auto; padding: 14px 16px; border-radius: 10px;
+  background: rgba(0, 0, 0, 0.28); border: 1px solid rgba(76, 175, 80, 0.4); font-size: 14px; line-height: 1.65;
+}
+.blog-post-container .cw-prompt__text--long:focus-visible { outline: 3px solid #7ee083; outline-offset: 2px; }
+.blog-post-container .cw-prompt--green .cw-copy { background: #4caf50; color: #ffffff; }
+.blog-post-container .cw-prompt--green .cw-copy.is-copied { background: #e3d043; color: #172f3e; }
+/* ==========================================
+   Entrada 31: apps como botones con enlace a su web oficial
+   ========================================== */
+.blog-post-container .idea .idea__apps { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 0; background: none; }
+.blog-post-container .idea__apps-ico { font-size: 18px; line-height: 1; }
+.blog-post-container .idea__app {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 14px; border-radius: 999px;
+  background: rgba(227, 208, 67, 0.12); border: 1px solid rgba(227, 208, 67, 0.55);
+  color: #e3d043; font-weight: 700; font-size: 14px; line-height: 1.2; text-decoration: none;
+}
+.blog-post-container a.idea__app { border-bottom: 1px solid rgba(227, 208, 67, 0.55); }
+.blog-post-container a.idea__app:hover { background: #e3d043; color: #172f3e; border-color: #e3d043; padding-bottom: 8px; }
+.blog-post-container a.idea__app:focus-visible { outline: 3px solid #ffffff; outline-offset: 2px; }
+.blog-post-container .idea__app--text { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.2); color: #ffffff; font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { .blog-post-container a.idea__app { transition: none; } }
+
+/* ===== Elige tu camino (rutas de lectura con el caminito de puntos Pacozom) ===== */
+.path-section { margin: 36px auto 40px; padding: 0 4px; }
+.path-section__title { text-align: center; color: #fff; font-size: clamp(26px, 5vw, 36px); margin: 0 0 10px; }
+.path-section__title span { color: #e3d043; }
+.path-section__intro { text-align: center; color: rgba(255,255,255,0.85); max-width: 640px; margin: 0 auto 26px; line-height: 1.6; }
+.path-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+@media (min-width: 900px) { .path-grid { grid-template-columns: repeat(3, 1fr); } }
+.path-card { position: relative; overflow: hidden; display: flex; flex-direction: column; padding: 24px 22px 26px; border-radius: 16px; background: linear-gradient(160deg, rgba(29,58,76,0.95) 0%, rgba(23,47,62,0.95) 60%, rgba(14,28,38,0.95) 100%); border: 1px solid rgba(227,208,67,0.35); box-shadow: 0 10px 30px rgba(0,0,0,0.35); }
+.path-card::after { content: ""; position: absolute; right: -70px; bottom: -70px; width: 150px; height: 150px; border: 3px dotted rgba(255,255,255,0.45); border-radius: 50%; pointer-events: none; }
+.path-card__icon { font-size: 34px; margin: 0 0 6px; line-height: 1; }
+.path-card__title { color: #e3d043; font-size: 21px; margin: 0 0 6px; }
+.path-card__who { color: rgba(255,255,255,0.8); font-size: 14px; line-height: 1.5; margin: 0 0 16px; }
+.path-steps { list-style: none; counter-reset: pstep; margin: 0 0 20px; padding: 0; flex: 1; }
+.path-steps li { counter-increment: pstep; position: relative; padding-left: 52px; margin: 0 0 12px; min-height: 44px; }
+.path-steps li::before { content: counter(pstep); position: absolute; left: 0; top: 4px; width: 36px; height: 36px; border-radius: 50%; background: #e3d043; color: #172f3e; font-weight: 800; font-size: 16px; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 4px rgba(227,208,67,0.18); }
+.path-steps li:not(:last-child)::after { content: ""; position: absolute; left: 16px; top: 44px; bottom: -12px; border-left: 3px dotted #e3d043; opacity: 0.85; }
+.path-steps button { display: block; width: 100%; min-height: 44px; padding: 10px 0; background: none; border: 0; color: #fff; font: inherit; font-size: 15px; font-weight: 600; line-height: 1.35; text-align: left; cursor: pointer; text-decoration: underline; text-decoration-color: rgba(227,208,67,0.35); text-underline-offset: 4px; transition: color .2s ease, text-decoration-color .2s ease; }
+.path-steps button:hover { color: #e3d043; text-decoration-color: #e3d043; }
+.path-steps button:focus-visible, .path-card__go:focus-visible { outline: 3px solid #fff; outline-offset: 3px; border-radius: 8px; }
+.path-card__go { position: relative; z-index: 1; align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 10px 22px; border: 0; border-radius: 999px; background: #fff; color: #172f3e; font: inherit; font-size: 15px; font-weight: 800; white-space: nowrap; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,0.35); transition: background .2s ease, transform .2s ease; }
+.path-card__go .path-arrow { color: #c9b52c; font-size: 22px; line-height: 1; font-weight: 400; }
+.path-card__go:hover { background: #e3d043; transform: translateX(3px); }
+.path-card__go:hover .path-arrow { color: #172f3e; }
+@media (prefers-reduced-motion: reduce) { .path-steps button, .path-card__go { transition: none; } .path-card__go:hover { transform: none; } }
+/* Elige tu camino: plegado en una franja compacta */
+.path-section { margin: 24px auto 30px; }
+.path-summary { list-style: none; position: relative; overflow: hidden; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; min-height: 64px; padding: 14px 20px; border-radius: 16px; cursor: pointer; background: linear-gradient(160deg, rgba(29,58,76,0.95) 0%, rgba(23,47,62,0.95) 60%, rgba(14,28,38,0.95) 100%); border: 1px solid rgba(227,208,67,0.45); box-shadow: 0 8px 24px rgba(0,0,0,0.3); transition: border-color .2s ease; }
+.path-summary::-webkit-details-marker { display: none; }
+.path-summary::marker { content: ""; }
+.path-summary::after { content: ""; position: absolute; right: -50px; top: -50px; width: 110px; height: 110px; border: 3px dotted rgba(255,255,255,0.35); border-radius: 50%; pointer-events: none; }
+.path-summary:hover { border-color: #e3d043; }
+.path-summary:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.path-summary__icon { font-size: 30px; line-height: 1; }
+.path-summary__text { flex: 1 1 220px; color: #fff; font-size: 17px; line-height: 1.4; }
+.path-summary__q { color: rgba(255,255,255,0.85); }
+.path-summary__text strong { font-size: 20px; }
+.path-summary__text strong span { color: #e3d043; }
+.path-summary__btn { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 20px; border-radius: 999px; background: #fff; color: #172f3e; font-weight: 800; font-size: 15px; white-space: nowrap; box-shadow: 0 6px 18px rgba(0,0,0,0.35); }
+.path-summary__btn .path-arrow { color: #c9b52c; font-size: 22px; line-height: 1; display: inline-block; transition: transform .2s ease; }
+.path-summary__close { display: none; }
+.path-details[open] .path-summary__open { display: none; }
+.path-details[open] .path-summary__close { display: inline; }
+.path-details[open] .path-summary__btn .path-arrow { transform: rotate(-90deg); }
+.path-details[open] .path-summary { border-color: #e3d043; }
+.path-details .path-section__intro { margin: 22px auto 20px; }
+@media (prefers-reduced-motion: reduce) { .path-summary, .path-summary__btn .path-arrow { transition: none; } }
+/* Antes -> después (post 48) */
+.blog-post-container .ba-list { display: grid; gap: 10px; margin: 14px 0 10px; }
+.blog-post-container .ba-item { display: grid; grid-template-columns: 30px 1fr; gap: 4px 10px; align-items: start; margin: 0; padding: 12px 14px; border-radius: 12px; background: rgba(255,255,255,0.04); border: 1px solid rgba(227,208,67,0.25); font-size: 15px; line-height: 1.5; }
+.blog-post-container .ba-item__ico { grid-row: span 3; font-size: 22px; line-height: 1.2; }
+.blog-post-container .ba-item__before { color: rgba(255,255,255,0.75); }
+.blog-post-container .ba-item__before strong { color: rgba(255,255,255,0.9); }
+.blog-post-container .ba-item__arrow { color: #e3d043; font-size: 18px; line-height: 1; transform: rotate(90deg); justify-self: start; margin-left: 4px; }
+.blog-post-container .ba-item__after { color: #fff; }
+.blog-post-container .ba-item__after strong { color: #e3d043; }
+@media (min-width: 700px) {
+  .blog-post-container .ba-item { grid-template-columns: 30px 1fr 24px 1.4fr; align-items: center; }
+  .blog-post-container .ba-item__ico { grid-row: auto; }
+  .blog-post-container .ba-item__arrow { transform: none; margin-left: 0; justify-self: center; }
+}@media (max-width: 699px) { .blog-post-container .vs-steps .ba-list { margin-left: -44px; } }
