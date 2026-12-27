@@ -3658,3 +3658,21 @@ p,li{color:var(--muted)}
 }.reviews-pagination { flex-wrap: wrap; gap: 6px; padding-left: 12px; padding-right: 12px; }
 .reviews-pagination .swiper-pagination-bullet { flex: 0 0 auto; width: 9px; height: 9px; margin: 0 !important; }
 @media (max-width: 520px) { .reviews-pagination { gap: 5px; } .reviews-pagination .swiper-pagination-bullet { width: 8px; height: 8px; } }
+/* ===== Carrusel principal: fotos cuadradas/verticales enteras (sin recortar) con fondo difuminado ===== */
+.swiper-slide figure.slide-cuadrada { position: relative; width: 100%; aspect-ratio: 756 / 536; margin: 0; overflow: hidden; border-radius: 10px; background-color: #172f3e; background-size: 0 0; background-repeat: no-repeat; }
+.swiper-slide figure.slide-cuadrada::before { content: ""; position: absolute; inset: -30px; background-image: inherit; background-size: cover; background-position: center; filter: blur(22px) brightness(0.45); }
+.swiper-slide figure.slide-cuadrada img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: contain; border-radius: 0; }
+.swiper-slide:hover figure.slide-cuadrada img,
+.swiper-slide.swiper-slide-active figure.slide-cuadrada img { transform: none; box-shadow: none; }
+/* ===== Lightbox del carrusel: acercar al pulsar (zoom) ===== */
+.image-modal-content { flex-direction: column; }
+.image-modal-content img { cursor: zoom-in; }
+.image-modal-hint { margin: 10px 0 0; text-align: center; font-size: 14px; color: rgba(255,255,255,0.85); }
+.image-modal.is-zoomed .image-modal-content { width: 100vw; max-width: none; height: 100vh; max-height: none; padding: 0; border-radius: 0; overflow: auto; flex-direction: row; align-items: flex-start; justify-content: flex-start; -webkit-overflow-scrolling: touch; }
+.image-modal.is-zoomed .image-modal-content figure { width: auto; margin: auto; flex-shrink: 0; }
+.image-modal.is-zoomed .image-modal-content img { max-width: none; max-height: none; border-radius: 0; box-shadow: none; cursor: zoom-out; }
+.image-modal.is-zoomed.is-dragging .image-modal-content img { cursor: grabbing; }
+.image-modal.is-zoomed .image-modal-hint,
+.image-modal.is-zoomed figcaption { display: none; }
+.image-modal.is-zoomed .image-modal-close { position: fixed; top: 12px; right: 12px; width: 44px; height: 44px; border-radius: 999px; background: rgba(0,0,0,0.65); }
+.image-modal.is-zoomed .image-modal-nav { position: fixed; }
