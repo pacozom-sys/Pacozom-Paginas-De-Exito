@@ -214,8 +214,47 @@
           <button type="button" class="path-card__go" onclick="openBlogPost(25)">Empieza aquí <span class="path-arrow" aria-hidden="true">⟶</span></button>
         </div>
       </div>
+      <p class="path-outro"><span class="path-outro__dots" aria-hidden="true"></span>Tu camino hacia el éxito empieza con un paso. <strong>Síguelo con <span>Pacozom</span></strong> 🚀<span class="path-outro__dots" aria-hidden="true"></span></p>
       </details>
     </section>
+
+    <!-- Dibujos de los vasos del artículo 49 «Cobra lo que vales» (ocultos; no borrar) -->
+    <div class="px-defs" id="cobra-lo-que-vales" aria-hidden="true">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="px-zumo" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffc83d"/><stop offset="1" stop-color="#f58a1f"/>
+          </linearGradient>
+          <symbol id="px-rodaja" viewBox="0 0 40 40">
+            <circle cx="20" cy="20" r="19" fill="#f58a1f"/><circle cx="20" cy="20" r="16" fill="#fff1cf"/><circle cx="20" cy="20" r="14.5" fill="#ffb02e"/>
+            <path d="M20 5.5v29M5.5 20h29M9.8 9.8l20.4 20.4M30.2 9.8 9.8 30.2" stroke="#fff1cf" stroke-width="1.6"/>
+          </symbol>
+          <symbol id="px-vaso-1" viewBox="0 0 120 150">
+            <path d="M33 62h54l-7 74H40z" fill="url(#px-zumo)"/>
+            <path d="M28 42h64l-9 98H37z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.75)" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M32 82h56M34 100h52" stroke="rgba(255,255,255,.35)" stroke-width="2"/>
+            <rect x="24" y="37" width="72" height="7" rx="3.5" fill="#dfe7ec"/>
+          </symbol>
+          <symbol id="px-vaso-2" viewBox="0 0 120 150">
+            <path d="M39 44h42v86H39z" fill="url(#px-zumo)"/>
+            <rect x="44" y="70" width="15" height="15" rx="3" fill="rgba(255,255,255,.35)" transform="rotate(-12 51 77)"/>
+            <rect x="61" y="58" width="14" height="14" rx="3" fill="rgba(255,255,255,.35)" transform="rotate(14 68 65)"/>
+            <path d="M35 24h50v112a5 5 0 0 1-5 5H40a5 5 0 0 1-5-5z" fill="rgba(255,255,255,.08)" stroke="#fff" stroke-width="2.5"/>
+            <path d="M43 34v88" stroke="rgba(255,255,255,.6)" stroke-width="3" stroke-linecap="round"/>
+            <use href="#px-rodaja" x="66" y="6" width="38" height="38"/>
+          </symbol>
+          <symbol id="px-vaso-3" viewBox="0 0 120 150">
+            <ellipse cx="60" cy="139" rx="50" ry="8" fill="#e3d043"/><ellipse cx="60" cy="137" rx="42" ry="5.5" fill="#fff3a6"/>
+            <path d="M58 86h4v42h-4z" fill="#fff"/><ellipse cx="60" cy="130" rx="20" ry="4" fill="#fff"/>
+            <path d="M44 36C40 20 34 14 28 6M41 27l-10 1M38 20l-9 0M43 31l-9 4M36 16l3-8M40 23l5-7" stroke="#7ecb7a" stroke-width="3" stroke-linecap="round" fill="none"/>
+            <path d="M31 46h58c0 22-11 38-29 38S31 68 31 46z" fill="url(#px-zumo)"/>
+            <path d="M28 34h64c2 32-11 54-32 54S26 66 28 34z" fill="rgba(255,255,255,.08)" stroke="#fff" stroke-width="2.5"/>
+            <path d="M37 44c1 14 5 24 12 31" stroke="rgba(255,255,255,.65)" stroke-width="3" stroke-linecap="round" fill="none"/>
+            <use href="#px-rodaja" x="72" y="13" width="40" height="40"/>
+          </symbol>
+        </defs>
+      </svg>
+    </div>
 
     <!-- SECCIÓN BUSCADOR DE ARTÍCULOS - PACOZOM -->
     <section class="blog-search-section">
@@ -259,12 +298,13 @@
             <button type="button" class="filter-btn" data-filter="ia">🤖 IA</button>
             <button type="button" class="filter-btn" data-filter="growth">📢 Marketing</button>
             <button type="button" class="filter-btn" data-filter="productos-digitales">📦 Productos</button>
+            <button type="button" class="filter-btn" data-filter="precios">💰 Precios</button>
             <button type="button" class="filter-btn" data-filter="mas">Más +</button>
           </div>
 
           <!-- Indicador de resultados -->
           <div class="search-results-info" aria-live="polite" aria-atomic="true">
-            <span class="results-count">Mostrando <strong id="results-count-num">47</strong> artículos</span>
+            <span class="results-count">Mostrando <strong id="results-count-num">49</strong> artículos</span>
             <span id="search-status-msg" class="search-status-msg" style="display: none;"></span>
           </div>
         </div>
@@ -274,6 +314,46 @@
     <!-- GRID DE ENTRADAS DEL BLOG -->
     <section class="blog-grid-section">
       <div class="blog-grid">
+
+        <!-- ENTRADA 50: Nadie nace siendo grande -->
+        <article class="blog-card" data-category="mentalidad">
+          <div class="blog-card-inner">
+            <div class="blog-card-header">
+              <div class="blog-card-icon">🏠</div>
+              <span class="blog-category">Mentalidad</span>
+            </div>
+            <span class="biz-series">🌱 Emprende con poco</span>
+            <h2 class="blog-card-title">Nadie nace siendo grande: los garajes donde empezaron Apple, Google o Amazon</h2>
+            <p class="blog-card-excerpt">Apple, Disney o Harley empezaron en un garaje o un cobertizo, y Jobs, Gates o Amancio Ortega dejaron los estudios. Lo que de verdad cuenta es empezar con lo que tienes.</p>
+            <div class="blog-card-meta">
+              <span class="blog-read-time">7 min lectura</span>
+              <span class="blog-date">27 Dic 2026</span>
+            </div>
+            <div class="blog-card-cta">
+              <button type="button" class="blog-read-more" onclick="openBlogPost(50)">Leer más →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ENTRADA 49: El mismo zumo, tres precios -->
+        <article class="blog-card" data-category="precios">
+          <div class="blog-card-inner">
+            <div class="blog-card-header">
+              <div class="blog-card-icon">🍊</div>
+              <span class="blog-category">Precios</span>
+            </div>
+            <span class="biz-series">💰 Cobra lo que vales</span>
+            <h2 class="blog-card-title">El mismo zumo a 0,50 €, a 2 € o a 6 €: cómo subir tus precios sin cambiar el producto</h2>
+            <p class="blog-card-excerpt">Haz el test del vaso, calcula cuántas ventas puedes perder y ganar lo mismo, y sube tus precios paso a paso sin asustar a tus clientes.</p>
+            <div class="blog-card-meta">
+              <span class="blog-read-time">6 min lectura</span>
+              <span class="blog-date">27 Dic 2026</span>
+            </div>
+            <div class="blog-card-cta">
+              <button type="button" class="blog-read-more" onclick="openBlogPost(49)">Leer más →</button>
+            </div>
+          </div>
+        </article>
 
         <!-- ENTRADA 48: Vendedor vs emprendedor -->
         <article class="blog-card" data-category="negocios">
@@ -363,7 +443,7 @@
             <h2 class="blog-card-title">Como decía mi mentor: frases de marketing y éxito que me cambiaron la forma de vender (y la regla de los 7 impactos)</h2>
             <p class="blog-card-excerpt">Las frases de mi mentor y lo que significan, frases de grandes del marketing listas para copiar y por qué nadie compra a la primera.</p>
             <div class="blog-card-meta">
-              <span class="blog-read-time">10 min lectura</span>
+              <span class="blog-read-time">11 min lectura</span>
               <span class="blog-date">13 Dic 2026</span>
             </div>
             <div class="blog-card-cta">
@@ -661,25 +741,6 @@
           </div>
         </article>
 
-        <!-- ENTRADA 27: Carta a mis haters -->
-        <article class="blog-card hater-card" data-category="mentalidad">
-          <div class="blog-card-inner">
-            <div class="blog-card-header">
-              <div class="blog-card-icon">💌</div>
-              <span class="blog-category">Mentalidad</span>
-            </div>
-            <h2 class="blog-card-title">Carta a mis haters: gracias por todo (y que sea por muchos años)</h2>
-            <p class="blog-card-excerpt">Plantones, reseñas injustas, paquetes vacíos y cuentas cerradas. Una carta de agradecimiento, con humor e ironía, a quienes me ponen a prueba… y lo que he aprendido para que no me vuelvan a pillar.</p>
-            <div class="blog-card-meta">
-              <span class="blog-read-time">10 min lectura</span>
-              <span class="blog-date">1 Dic 2026</span>
-            </div>
-            <div class="blog-card-cta">
-              <button type="button" class="blog-read-more" onclick="openBlogPost(27)">Leer más →</button>
-            </div>
-          </div>
-        </article>
-
         <!-- ENTRADA 28: Idea de negocio grabado láser -->
         <article class="blog-card biz-card" data-category="negocios">
           <div class="blog-card-inner">
@@ -696,6 +757,25 @@
             </div>
             <div class="blog-card-cta">
               <button type="button" class="blog-read-more" onclick="openBlogPost(28)">Leer más →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ENTRADA 27: Carta a mis haters -->
+        <article class="blog-card hater-card" data-category="mentalidad">
+          <div class="blog-card-inner">
+            <div class="blog-card-header">
+              <div class="blog-card-icon">💌</div>
+              <span class="blog-category">Mentalidad</span>
+            </div>
+            <h2 class="blog-card-title">Carta a mis haters: gracias por todo (y que sea por muchos años)</h2>
+            <p class="blog-card-excerpt">Plantones, reseñas injustas, paquetes vacíos y cuentas cerradas. Una carta de agradecimiento, con humor e ironía, a quienes me ponen a prueba… y lo que he aprendido para que no me vuelvan a pillar.</p>
+            <div class="blog-card-meta">
+              <span class="blog-read-time">10 min lectura</span>
+              <span class="blog-date">1 Dic 2026</span>
+            </div>
+            <div class="blog-card-cta">
+              <button type="button" class="blog-read-more" onclick="openBlogPost(27)">Leer más →</button>
             </div>
           </div>
         </article>
@@ -726,10 +806,10 @@
               <div class="blog-card-icon">🔍</div>
               <span class="blog-category">SEO</span>
             </div>
-            <h2 class="blog-card-title">Guía Completa de SEO para eCommerce en 2025</h2>
-            <p class="blog-card-excerpt">Optimiza tu tienda online para buscadores. Estructura de categorías, SEO técnico, esquemas de datos y ejemplos prácticos para posicionar tus productos en Google.</p>
+            <h2 class="blog-card-title">Guía de SEO para eCommerce: cómo posicionar tu tienda online en Google</h2>
+            <p class="blog-card-excerpt">Los pilares del SEO para tiendas online, cómo optimizar tus fichas de producto y los datos estructurados que ayudan a Google a entender lo que vendes.</p>
             <div class="blog-card-meta">
-              <span class="blog-read-time">12 min lectura</span>
+              <span class="blog-read-time">3 min lectura</span>
               <span class="blog-date">21 Nov 2025</span>
             </div>
             <div class="blog-card-cta">
@@ -935,8 +1015,8 @@
               <div class="blog-card-icon">🖌️</div>
               <span class="blog-category">Branding</span>
             </div>
-            <h2 class="blog-card-title">Diseño de Marca & Branding: Cómo construir una marca que vende</h2>
-            <p class="blog-card-excerpt">Identidad visual, voz de marca, paleta de color y aplicaciones prácticas para que tu negocio destaque y convierta.</p>
+            <h2 class="blog-card-title">Diseño de marca y branding: cómo crear una marca que se recuerde</h2>
+            <p class="blog-card-excerpt">Los cimientos de tu marca, tus colores y tu logo, tu forma de hablar y cómo repetirlo en todas partes. Con mi propia marca como ejemplo y un prompt para que la IA te ayude.</p>
             <div class="blog-card-meta">
               <span class="blog-read-time">7 min lectura</span>
               <span class="blog-date">22 Nov 2025</span>
@@ -986,11 +1066,11 @@
         </article>
 
         <!-- ENTRADA 14: Estrategia de Pricing -->
-        <article class="blog-card" data-category="estrategia">
+        <article class="blog-card" data-category="precios">
           <div class="blog-card-inner">
             <div class="blog-card-header">
               <div class="blog-card-icon">💰</div>
-              <span class="blog-category">Estrategia</span>
+              <span class="blog-category">Precios</span>
             </div>
             <h2 class="blog-card-title">Estrategia de Pricing: Cómo Fijar Precios que Aumentan Ventas</h2>
             <p class="blog-card-excerpt">No bajes precios. Aumenta valor. Descubre las 5 estrategias de pricing que usan los mejores negocios online.</p>
@@ -1030,7 +1110,7 @@
               <div class="blog-card-icon">💬</div>
               <span class="blog-category">Ventas</span>
             </div>
-            <h2 class="blog-card-title">7 Técnicas de Venta Fundamentales que Funcionan Garantizado</h2>
+            <h2 class="blog-card-title">7 Técnicas de Venta Fundamentales que de Verdad Funcionan</h2>
             <p class="blog-card-excerpt">AIDA, Discovery, Storytelling, Social Proof, Scarcity, Loss Aversion, Value Stacking. Las técnicas base de los mejores vendedores.</p>
             <div class="blog-card-meta">
               <span class="blog-read-time">9 min lectura</span>
