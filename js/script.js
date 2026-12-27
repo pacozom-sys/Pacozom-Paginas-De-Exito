@@ -703,3 +703,64 @@ document.addEventListener('DOMContentLoaded', function () {
   startCountdown();
 
 });
+
+
+// ===== Lightbox del carrusel: pulsar la foto para acercarla / alejarla =====
+(function(){
+  function init(){
+    var modal = document.getElementById('image-modal');
+    var img = document.getElementById('image-modal-img');
+    if(!modal || !img) return;
+    var pane = modal.querySelector('.image-modal-content');
+    var drag = null, moved = false;
+
+    function unzoom(){
+      modal.classList.remove('is-zoomed', 'is-dragging');
+      img.style.width = '';
+      pane.scrollLeft = 0; pane.scrollTop = 0;
+    }
+    function zoomAt(clientX, clientY){
+      var r = img.getBoundingClientRect();
+      if(!r.width || !img.naturalWidth) return;
+      // Tamaño real de la foto dibujada (object-fit: contain puede dejar márgenes dentro de la caja)
+      var ratio = img.naturalWidth / img.naturalHeight;
+      var dw = Math.min(r.width, r.height * ratio), dh = dw / ratio;
+      var left = r.left + (r.width - dw) / 2, top = r.top + (r.height - dh) / 2;
+      var rx = Math.min(1, Math.max(0, (clientX - left) / dw)), ry = Math.min(1, Math.max(0, (clientY - top) / dh));
+      var w = Math.max(img.naturalWidth, dw * 2.5);
+      modal.classList.add('is-zoomed');
+      img.style.width = Math.round(w) + 'px';
+      var h = w / ratio;
+      pane.scrollLeft = rx * w - pane.clientWidth / 2;
+      pane.scrollTop = ry * h - pane.clientHeight / 2;
+    }
+
+    img.addEventListener('click', function(e){
+      e.stopPropagation();
+      if(moved){ moved = false; return; }
+      if(modal.classList.contains('is-zoomed')) unzoom(); else zoomAt(e.clientX, e.clientY);
+    });
+
+    // Arrastrar con el ratón para moverse por la foto ampliada (en móvil se mueve con el dedo)
+    img.addEventListener('mousedown', function(e){
+      if(!modal.classList.contains('is-zoomed') || e.button !== 0) return;
+      e.preventDefault();
+      drag = { x: e.clientX, y: e.clientY, l: pane.scrollLeft, t: pane.scrollTop };
+      moved = false;
+    });
+    document.addEventListener('mousemove', function(e){
+      if(!drag) return;
+      var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      if(Math.abs(dx) + Math.abs(dy) > 5){ moved = true; modal.classList.add('is-dragging'); }
+      pane.scrollLeft = drag.l - dx; pane.scrollTop = drag.t - dy;
+    });
+    document.addEventListener('mouseup', function(){
+      if(drag){ drag = null; modal.classList.remove('is-dragging'); }
+    });
+
+    // Volver al tamaño normal al cerrar o al cambiar de foto
+    new MutationObserver(unzoom).observe(img, { attributes: true, attributeFilter: ['src'] });
+    new MutationObserver(function(){ if(modal.hidden) unzoom(); }).observe(modal, { attributes: true, attributeFilter: ['hidden'] });
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();

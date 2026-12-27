@@ -57,15 +57,15 @@ const blogPosts = {
   },
   
   2: {
-    title: "Guía Completa de SEO para eCommerce en 2025",
+    title: "Guía de SEO para eCommerce: cómo posicionar tu tienda online en Google",
     date: "21 Nov 2025",
     category: "SEO",
-    readTime: "12 min",
+    readTime: "3 min",
     content: `
-      <h2>Guía Completa de SEO para eCommerce en 2025</h2>
+      <h2>Guía de SEO para eCommerce: cómo posicionar tu tienda online en Google</h2>
       <div class="post-meta">
         <span>📅 21 de noviembre de 2025</span>
-        <span>📖 12 minutos de lectura</span>
+        <span>📖 3 minutos de lectura</span>
       </div>
       
       <p>El SEO en eCommerce es diferente al SEO tradicional. Aquí te mostramos cómo posicionar tu tienda online en Google y atraer clientes que realmente compran.</p>
@@ -89,7 +89,7 @@ const blogPosts = {
       </ul>
       
       <div class="post-highlight">
-        <strong>⚡ Dato:</strong> El 72% de los usuarios busca productos en Google antes de comprar. Si no estás en posición 1-3, pierdes ventas.
+        <strong>⚡ Importante:</strong> mucha gente busca en Google antes de comprar, y casi nadie pasa de la primera página de resultados. Cuanto más arriba aparezcas, más visitas puedes recibir.
       </div>
       
       <h3>Schema Markup Esencial para eCommerce</h3>
@@ -100,7 +100,7 @@ const blogPosts = {
         <li>Offer Schema (precios especiales)</li>
       </ul>
       
-      <p>Con estas optimizaciones, comenzarás a ver resultados en 2-3 meses.</p>
+      <p>El SEO es una carrera de fondo: los cambios suelen tardar semanas o meses en notarse, y depende mucho de tu sector y de tu competencia. Sé constante y revisa cada mes cómo evolucionan tus visitas.</p>
     `
   },
   
@@ -965,7 +965,7 @@ Haz que cada sesión sea práctica, entretenida y progresivamente más difícil.
   14: {
     title: "Estrategia de Pricing: Cómo Fijar Precios que Aumentan Ventas",
     date: "21 Nov 2025",
-    category: "Estrategia",
+    category: "Precios",
     readTime: "9 min",
     content: `
       <h2>Estrategia de Pricing: Cómo Fijar Precios que Multiplican Ventas</h2>
@@ -1060,12 +1060,12 @@ Haz que cada sesión sea práctica, entretenida y progresivamente más difícil.
   },
 
   16: {
-    title: "7 Técnicas de Venta Fundamentales que Funcionan Garantizado",
+    title: "7 Técnicas de Venta Fundamentales que de Verdad Funcionan",
     date: "21 Nov 2025",
     category: "Ventas",
     readTime: "9 min",
     content: `
-      <h2>7 Técnicas de Venta Fundamentales que Funcionan Garantizado</h2>
+      <h2>7 Técnicas de Venta Fundamentales que de Verdad Funcionan</h2>
       <div class="post-meta">
         <span>📅 21 de noviembre de 2025</span>
         <span>📖 9 minutos de lectura</span>
@@ -2076,74 +2076,122 @@ Haz que cada sesión sea práctica, entretenida y progresivamente más difícil.
   }
   ,
   25: {
-    title: "Diseño de Marca y Branding: Guía práctica para crear identidad memorable",
+    title: "Diseño de marca y branding: cómo crear una marca que se recuerde (guía práctica, paso a paso)",
     date: "22 Nov 2025",
     category: "Branding",
-    readTime: "10 min",
+    readTime: "7 min",
     content: `
-      <h2>Diseño de Marca y Branding: Guía práctica para crear una identidad memorable</h2>
+      <h2>Diseño de marca y branding: cómo crear una marca que se recuerde (guía práctica, paso a paso)</h2>
       <div class="post-meta">
         <span>📅 22 de noviembre de 2025</span>
-        <span>📖 10 minutos de lectura</span>
+        <span>📖 7 minutos de lectura</span>
       </div>
 
-      <p>El branding no es solo un logo. Es la percepción que tus clientes tendrán de tu negocio. Aquí tienes una guía práctica con pasos, ejemplos y recursos para construir una marca coherente y potente.</p>
+      <p class="biz-intro">El branding <strong>no es solo un logo</strong>. Es lo que la gente piensa y siente cuando ve tu nombre: si confía en ti, si te recuerda y si te elige a ti antes que a otro. Como suele decirse, tu marca es <strong>lo que dicen de ti cuando no estás delante</strong>. La buena noticia: no necesitas una agencia ni mucho dinero. Necesitas tener claras unas pocas cosas y repetirlas siempre igual. Te lo explico en 4 pasos, con mi propia marca como ejemplo.</p>
 
-      <h3>1) Fundamentos del Branding</h3>
-      <ul>
-        <li><strong>Propósito:</strong> ¿Por qué existes?</li>
-        <li><strong>Audiencia:</strong> ¿A quién sirves?</li>
-        <li><strong>Promesa:</strong> ¿Qué experiencia entregas?</li>
+      <h3>🧭 Paso 1: los cimientos (antes de abrir Canva)</h3>
+      <p>Antes de elegir colores, responde a estas tres preguntas. Escríbelas en una frase cada una:</p>
+      <ul class="vs-tips">
+        <li>🎯 <strong>Propósito: ¿por qué existes?</strong> Lo que quieres conseguir para tus clientes, no solo para ti.</li>
+        <li>👥 <strong>Audiencia: ¿a quién ayudas?</strong> Cuanto más concreto, mejor. «Todo el mundo» no es una audiencia.</li>
+        <li>🤝 <strong>Promesa: ¿qué se lleva quien te compra?</strong> La experiencia que das siempre, en cada venta.</li>
+      </ul>
+      <p class="biz-tip">💡 <strong>Mi ejemplo, Pacozom:</strong> ayudo a emprendedores y pequeños negocios a vender más online (audiencia), compartiendo lo que yo he aprendido vendiendo (propósito), con un trato cercano y consejos que se pueden aplicar hoy (promesa). Por eso mi lema es «Ayudando y aportando valor».</p>
+
+      <h3>🎨 Paso 2: tu identidad visual</h3>
+      <p>Es lo que la gente <strong>ve</strong> de tu marca. Con estos cuatro elementos tienes suficiente:</p>
+      <ul class="biz-platforms">
+        <li><strong>✏️ Logo</strong><span>Una versión principal y otra simplificada (un icono) para la foto de perfil o el favicon. Si no sabes dibujar, en mi post de <a href="#" onclick="openBlogPost(36); var m=document.querySelector('.blog-modal-content'); if(m){m.scrollTop=0;} return false;">cómo crear tu logo gratis</a> te enseño a hacerlo paso a paso.</span></li>
+        <li><strong>🎨 Colores</strong><span>Un color principal que te represente, uno o dos secundarios y un neutro (blanco, gris o negro). No más: demasiados colores confunden.</span></li>
+        <li><strong>🔤 Tipografía</strong><span>Una o dos, como mucho: una para títulos y otra para textos. Que se lean bien en el móvil.</span></li>
+        <li><strong>📸 Estilo de fotos</strong><span>Siempre la misma luz, el mismo tipo de fondo y el mismo encuadre. Así tus publicaciones se reconocen aunque no salga el logo.</span></li>
       </ul>
 
-      <h3>2) Elementos clave de identidad visual</h3>
-      <p>Los elementos que definen visualmente tu marca:</p>
-      <ul>
-        <li><strong>Logotipo:</strong> Versión principal + versión simplificada (icono)</li>
-        <li><strong>Paleta de color:</strong> Color principal + secundarios + neutrales</li>
-        <li><strong>Tipografía:</strong> Una o dos familias, para títulos y cuerpo</li>
-        <li><strong>Imaginería:</strong> Estilo de fotos e ilustraciones</li>
-      </ul>
-
-      <div style="display:flex; gap:20px; align-items:center; margin:18px 0;">
-        <img src="images/foto-para-que--se-vea-en-el-principio-del-video.png" alt="Muestra branding" style="width:180px; height:120px; object-fit:cover; border-radius:8px;" loading="lazy">
-        <div>
-          <p style="margin:0;">Ejemplo: Paleta principal (amarillo #e3d043) + fondo oscuro. Asegura contraste y legibilidad en todos los elementos.</p>
-        </div>
+      <div class="sj-img">
+        <figure>
+          <img src="images/foto-para-que--se-vea-en-el-principio-del-video.png" width="662" height="375" loading="lazy" decoding="async" alt="Logo de Pacozom en amarillo sobre fondo azul oscuro, con el escudo PCZ con alas y corona y el lema «Servicios digitales que impulsan tu negocio»">
+        </figure>
       </div>
+      <p>En mi caso: <strong>amarillo dorado (#e3d043) sobre azul oscuro (#172f3e)</strong>, mi escudo PCZ y mi cara en las fotos de perfil. Son los mismos colores que ves en esta web, en mis redes y en mis paquetes. Fíjate en que el amarillo sobre oscuro <strong>se lee perfectamente</strong>: elige siempre colores con buen contraste.</p>
 
-      <h3>3) Guía rápida para elegir colores</h3>
-      <p>Elige un color principal que represente la personalidad de la marca (energía, confianza, calma). Luego añade 2 colores secundarios y 2 neutros. Testea accesibilidad (contraste) y adaptabilidad en UI.</p>
+      <h3>🗣️ Paso 3: tu voz (cómo hablas)</h3>
+      <p>Tu marca también se reconoce por <strong>cómo escribes</strong>: en tus anuncios, en tus mensajes y en tus redes. Elige <strong>tres palabras</strong> que definan tu forma de hablar y respétalas siempre. Por ejemplo: cercana, clara y honesta.</p>
+      <ul class="vs-tips">
+        <li>❌ <strong>Sin voz:</strong> «Se vende producto. Precio no negociable. No contesto a ofertas.»</li>
+        <li>✅ <strong>Con voz:</strong> «¡Hola! Te lo envío revisado, limpio y bien embalado. Si tienes cualquier duda, pregúntame sin problema 😊»</li>
+      </ul>
+      <p>Decide también si tratas de <strong>tú o de usted</strong>, y haz siempre lo mismo.</p>
 
-      <h3>4) Reglas de uso del logo</h3>
+      <h3>🔁 Paso 4: repítelo en todas partes</h3>
+      <p>Aquí es donde casi todo el mundo falla. Una marca se recuerda por la <strong>repetición</strong>: el mismo nombre, la misma foto y los mismos colores en todos los sitios donde estás.</p>
+      <ul class="vs-tips">
+        <li>📱 Tu perfil de Wallapop, Vinted, Instagram, TikTok y WhatsApp.</li>
+        <li>🌐 Tu web o tu tienda online.</li>
+        <li>📦 Tus paquetes: una pegatina o una tarjeta con tu logo ya marcan la diferencia.</li>
+        <li>🧾 Tus presupuestos, facturas y tarjetas de visita.</li>
+      </ul>
+      <p class="biz-tip">🧠 Recuerda la <a href="#" onclick="openBlogPost(46); var m=document.querySelector('.blog-modal-content'); if(m){m.scrollTop=0;} return false;">regla de los 7 impactos</a>: nadie compra a la primera. Si cada vez que te ven pareces una marca distinta, cada impacto empieza de cero.</p>
+
+      <h3>📏 Reglas básicas para usar tu logo</h3>
       <ol>
-        <li>Siempre deja un área segura alrededor del logo.</li>
-        <li>No estires ni cambies proporciones.</li>
-        <li>Usa la versión monocroma cuando el fondo distraiga.</li>
+        <li>Deja siempre un espacio libre alrededor del logo.</li>
+        <li>No lo estires ni cambies sus proporciones.</li>
+        <li>Usa una versión de un solo color cuando el fondo tenga mucha imagen.</li>
       </ol>
 
-      <h3>5) Recursos y herramientas útiles</h3>
-      <ul>
-        <li><a href="https://www.canva.com" target="_blank" rel="noopener">Canva</a> — Prototipos rápidos y mockups</li>
-        <li><a href="https://coolors.co" target="_blank" rel="noopener">Coolors</a> — Generador de paletas</li>
-        <li><a href="https://fonts.google.com" target="_blank" rel="noopener">Google Fonts</a> — Tipografías gratuitas</li>
-        <li><a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> — Fotografías libres de alta calidad</li>
+      <h3>🛠️ Herramientas gratuitas que te ayudan</h3>
+      <ul class="biz-platforms">
+        <li><strong><a href="https://www.canva.com" target="_blank" rel="noopener noreferrer">Canva</a></strong><span>Para diseñar tu logo, publicaciones, tarjetas y etiquetas. Tiene versión gratuita.</span></li>
+        <li><strong><a href="https://coolors.co" target="_blank" rel="noopener noreferrer">Coolors</a></strong><span>Genera paletas de colores que combinan bien.</span></li>
+        <li><strong><a href="https://fonts.google.com" target="_blank" rel="noopener noreferrer">Google Fonts</a></strong><span>Tipografías gratuitas para tu web y tus diseños.</span></li>
+        <li><strong><a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></strong><span>Fotos gratuitas de calidad. Revisa siempre su licencia antes de usarlas.</span></li>
       </ul>
 
-      <h3>6) Checklist rápido para lanzar tu identidad</h3>
+      <h3>✅ Checklist para lanzar tu marca</h3>
       <ul>
-        <li>Logo en vectores (SVG + PNG)</li>
-        <li>Paleta definida con códigos HEX</li>
-        <li>Tipografías y tamaños para títulos y cuerpo</li>
-        <li>Guía de estilo breve (colores, usos, restricciones)</li>
-        <li>Versiones del logo para redes y favicon</li>
+        <li>Tus 3 frases: propósito, audiencia y promesa.</li>
+        <li>Logo en versión principal y en icono (en PNG y, si puedes, en SVG).</li>
+        <li>Colores apuntados con su código (por ejemplo, #e3d043).</li>
+        <li>Una o dos tipografías elegidas.</li>
+        <li>Tus 3 palabras de voz y si tratas de tú o de usted.</li>
+        <li>La misma foto de perfil y el mismo nombre en todas tus redes.</li>
       </ul>
 
-      <div class="post-highlight">
-        <strong>Acción:</strong> Define tu color principal hoy. Cambia todas las piezas (web, redes, email) por 1 semana y mide reconocimiento.
+      <h3>🤖 Que la IA te ayude a crear tu marca</h3>
+      <div class="cw-prompt">
+        <p class="cw-prompt__text">Actúa como un experto en branding para pequeños negocios en España. Mi negocio es [qué vendes o qué haces], mis clientes son [a quién ayudas] y vendo en [Wallapop, mi web, mis redes, mi tienda]. Quiero transmitir [3 palabras, por ejemplo: cercanía, confianza y calidad]. 1) Ayúdame a escribir mi propósito, mi audiencia y mi promesa en una frase cada uno. 2) Propón 3 nombres o lemas cortos, si aún no los tengo. 3) Sugiere una paleta de 3 colores con sus códigos HEX y explica qué transmite cada uno; comprueba que tengan buen contraste para leerse bien. 4) Recomienda 2 tipografías gratuitas de Google Fonts. 5) Dame 3 ejemplos de cómo escribiría mi marca un anuncio, una respuesta a un cliente y una publicación. Si te falta algún dato, pregúntame antes de responder.</p>
+        <button type="button" class="cw-copy">📋 Copiar prompt</button>
       </div>
 
-      
+      <div class="ideas-challenge">
+        <p class="ideas-challenge__kicker">🔥 Toma acción</p>
+        <p class="ideas-challenge__title">Tu marca en una tarde</p>
+        <p>Hoy mismo, escribe tus <strong>3 frases</strong> (propósito, audiencia y promesa) y elige <strong>tu color principal</strong>. Esta semana, pon <strong>la misma foto de perfil y el mismo nombre</strong> en todas tus redes y plataformas de venta. Es gratis y es el primer paso para que te recuerden.</p>
+      </div>
+
+      <div class="biz-next">
+        <p class="biz-next__title">🚀 ¿Y ahora qué?</p>
+        <div class="biz-next__grid">
+          <div class="biz-next__item">
+            <p class="biz-next__icon" aria-hidden="true">✏️</p>
+            <p class="biz-next__head">Crea tu logo gratis</p>
+            <p>Paso a paso y aunque no sepas dibujar.</p>
+            <a class="biz-next__btn" href="#" onclick="openBlogPost(36); var m=document.querySelector('.blog-modal-content'); if(m){m.scrollTop=0;} return false;">Crear mi logo</a>
+          </div>
+          <div class="biz-next__item">
+            <p class="biz-next__icon" aria-hidden="true">✍️</p>
+            <p class="biz-next__head">Escribe textos que venden</p>
+            <p>Siguiente paso de tu ruta: 7 fórmulas de copywriting con IA.</p>
+            <a class="biz-next__btn" href="#" onclick="openBlogPost(30); var m=document.querySelector('.blog-modal-content'); if(m){m.scrollTop=0;} return false;">Ver las fórmulas</a>
+          </div>
+          <div class="biz-next__item">
+            <p class="biz-next__icon" aria-hidden="true">💬</p>
+            <p class="biz-next__head">¿Miramos tu marca?</p>
+            <p>Enséñame tu logo o tus redes y te digo qué mejoraría yo primero.</p>
+            <a class="biz-next__btn" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20he%20le%C3%ADdo%20el%20post%20de%20branding%20y%20me%20gustar%C3%ADa%20que%20miraras%20mi%20marca." target="_blank" rel="noopener noreferrer">Escríbeme por WhatsApp</a>
+          </div>
+        </div>
+      </div>
     `
   }
   ,
@@ -4940,13 +4988,13 @@ Haz que cada sesión sea práctica, entretenida y progresivamente más difícil.
     title: "Como decía mi mentor: frases de marketing y éxito que me cambiaron la forma de vender (y la regla de los 7 impactos)",
     date: "13 Dic 2026",
     category: "Marketing",
-    readTime: "10 min",
+    readTime: "11 min",
     content: `
       <!-- [REVISAR] Paco: si quieres, añade el nombre de tu mentor o algo sobre él. Y si recuerdas mejor alguna frase, cámbiala. -->
       <h2>Como decía mi mentor: frases de marketing y éxito que me cambiaron la forma de vender</h2>
       <div class="post-meta">
         <span>📅 13 de diciembre de 2026</span>
-        <span>📖 10 minutos de lectura</span>
+        <span>📖 11 minutos de lectura</span>
       </div>
 
       <p class="biz-intro">Hay frases que se te quedan grabadas y, sin darte cuenta, cambian tu forma de trabajar. Estas son las que me repetía <strong>mi mentor</strong>, con lo que significan para mí y cómo puedes aplicarlas. Al final te dejo otras frases potentes de grandes del marketing y un <strong>bonus</strong>: la regla de los 7 impactos, o por qué <strong>nadie compra a la primera</strong>. Puedes copiar cualquier frase con un clic.</p>
@@ -4988,6 +5036,26 @@ Haz que cada sesión sea práctica, entretenida y progresivamente más difícil.
           <p class="frase__why">Para mí es la base de todo. El dinero llega como consecuencia de <strong>lo útil que eres para los demás</strong>: cuantos más problemas sabes resolver, más te buscan. Pregúntate cada día: ¿qué sé hacer que pueda ayudar a alguien? Aprende algo nuevo, mejora en lo que ya sabes y ofrécelo. Así dejas de perseguir clientes y empiezan a buscarte a ti.</p>
           <button type="button" class="cw-copy" data-label="📋 Copiar frase" data-done="✅ ¡Frase copiada!">📋 Copiar frase</button>
         </li>
+        <li class="frase">
+          <p class="frase__text">Júntate con personas que te regalen cosas caras: sabiduría, enseñanza, tiempo y la forma de generar dinero.</p>
+          <p class="frase__why">Lo más caro no se compra en una tienda. Una persona que te enseña lo que a ella le costó años aprender te está regalando <strong>atajos</strong>. Busca a gente que ya esté donde tú quieres llegar, escúchala y aprende. Y cuando puedas, haz tú lo mismo por otros: así se cierra el círculo.</p>
+          <button type="button" class="cw-copy" data-label="📋 Copiar frase" data-done="✅ ¡Frase copiada!">📋 Copiar frase</button>
+        </li>
+        <li class="frase">
+          <p class="frase__text">No te detengas cuando estés cansado. Detente cuando hayas terminado.</p>
+          <p class="frase__why">Se suele atribuir a David Goggins. El cansancio aparece mucho antes de que se acabe tu capacidad: si paras cada vez que te cansas, nunca terminas nada. Ojo, eso sí: <strong>descansar no es rendirse</strong>. Duerme, recarga y vuelve, pero termina lo que empiezas.</p>
+          <button type="button" class="cw-copy" data-label="📋 Copiar frase" data-done="✅ ¡Frase copiada!">📋 Copiar frase</button>
+        </li>
+        <li class="frase">
+          <p class="frase__text">Cada paso cuenta, cada elección importa. ¡Sigue avanzando hacia tus objetivos!</p>
+          <p class="frase__why">Nadie llega de un salto. Una foto mejor, un anuncio más, un cliente contento… Parecen poca cosa, pero <strong>sumados cambian tu negocio</strong>. Y cada día eliges: avanzar un poco o quedarte igual. Elige avanzar, aunque sea un paso pequeño.</p>
+          <button type="button" class="cw-copy" data-label="📋 Copiar frase" data-done="✅ ¡Frase copiada!">📋 Copiar frase</button>
+        </li>
+        <li class="frase">
+          <p class="frase__text">En los negocios no hay amigos ni familia.</p>
+          <p class="frase__why">No significa tratar mal a nadie. Significa que, cuando hay dinero de por medio, las cosas se hacen <strong>claras y por escrito</strong>: precio, plazos y quién paga qué, también con tu primo o tu mejor amigo. Como dice el refrán: «las cuentas claras y el chocolate espeso». Así proteges el negocio… y también la amistad.</p>
+          <button type="button" class="cw-copy" data-label="📋 Copiar frase" data-done="✅ ¡Frase copiada!">📋 Copiar frase</button>
+        </li>
       </ul>
 
       <h3>🌟 Más frases potentes de grandes del marketing</h3>
@@ -5023,7 +5091,7 @@ Haz que cada sesión sea práctica, entretenida y progresivamente más difícil.
           <button type="button" class="cw-copy" data-label="📋 Copiar frase" data-done="✅ ¡Frase copiada!">📋 Copiar frase</button>
         </li>
         <li class="frase">
-          <p class="frase__text">Nadie compra a la primera: compra al que se acuerda.</p>
+          <p class="frase__text">Nadie compra a la primera: la gente compra a quien recuerda.</p>
           <p class="frase__who">— Pacozom</p>
           <button type="button" class="cw-copy" data-label="📋 Copiar frase" data-done="✅ ¡Frase copiada!">📋 Copiar frase</button>
         </li>
@@ -5260,7 +5328,7 @@ Haz que cada sesión sea práctica, entretenida y progresivamente más difícil.
         <li><strong>Crea una escalera de precios.</strong> Ofrece una versión básica, una mejor y una premium (12, 15 y 20 €). Mucha gente elige la del medio, y algunos la más completa.</li>
         <li><strong>Cuida la presentación.</strong> Buenas fotos, un anuncio claro, una caja bonita (o la original) y un paquete que dé gusto abrir. Mira <a href="#" onclick="openBlogPost(38); var m=document.querySelector('.blog-modal-content'); if(m){m.scrollTop=0;} return false;">cómo embalo yo mis paquetes</a>.</li>
         <li><strong>Ponle nombre a lo que haces (y ponte tú delante).</strong> Una marca, un logo, una pegatina. El que tiene nombre se recuerda. Y tu <strong>marca personal</strong> también cuenta: tu cara, tu forma de tratar a la gente y tu historia hacen que te compren a ti y no al de al lado. <a href="#" onclick="openBlogPost(36); var m=document.querySelector('.blog-modal-content'); if(m){m.scrollTop=0;} return false;">Crea tu logo gratis</a>.</li>
-        <li><strong>Crea clientes, no ventas.</strong> Redes sociales, un trato cercano, un detalle sorpresa. Recuerda que <a href="#" onclick="openBlogPost(46); var m=document.querySelector('.blog-modal-content'); if(m){m.scrollTop=0;} return false;">nadie compra a la primera</a>: compra al que se acuerda.</li>
+        <li><strong>Crea clientes, no ventas.</strong> Redes sociales, un trato cercano, un detalle sorpresa. Recuerda que <a href="#" onclick="openBlogPost(46); var m=document.querySelector('.blog-modal-content'); if(m){m.scrollTop=0;} return false;">nadie compra a la primera</a>: la gente compra a quien recuerda.</li>
         <li><strong>Piensa en sistemas.</strong> Apunta tus números, repite lo que funciona y reinvierte. Con el tiempo, delega lo que no te aporta.</li>
       </ol>
 
@@ -5843,3 +5911,342 @@ if (document.readyState === 'loading') {
 } else {
   initializeCountdownTimerBlog();
 }
+
+/* ============================================
+   SECCIÓN "COBRA LO QUE VALES" + ENTRADA 49
+   ============================================ */
+blogPosts[49] = {
+  title: "El mismo zumo a 0,50 €, a 2 € o a 6 €: cómo subir tus precios sin cambiar el producto",
+  date: "27 Dic 2026",
+  category: "Precios",
+  readTime: "6 min",
+  content: `
+    <span class="biz-series">💰 Cobra lo que vales</span>
+    <h2>El mismo zumo a 0,50 €, a 2 € o a 6 €: cómo subir tus precios sin cambiar el producto</h2>
+    <div class="post-meta">
+      <span>📅 27 de diciembre de 2026</span>
+      <span>📖 6 minutos de lectura</span>
+    </div>
+
+    <p class="biz-intro">Imagina una jarra de zumo de naranja. Llenas un vaso de plástico: <strong>0,50 €</strong>. Llenas uno de cristal y le pones una rodaja: <strong>2 €</strong>. Llenas una copa, la sirves en una bandeja y añades una ramita de romero: <strong>6 €</strong>. Los tres salen de la misma jarra. Y tú ya has decidido cuál vale más <strong>sin probar ninguno</strong>. Con lo que vendes pasa lo mismo.</p>
+
+    <div class="px-trio" role="img" aria-label="Tres vasos con el mismo zumo: vaso de plástico a 0,50 €, vaso de cristal con rodaja a 2 € y copa en bandeja a 6 €">
+      <div><svg viewBox="0 0 120 150"><use href="#px-vaso-1"/></svg><strong>0,50 €</strong></div>
+      <div><svg viewBox="0 0 120 150"><use href="#px-vaso-2"/></svg><strong>2 €</strong></div>
+      <div><svg viewBox="0 0 120 150"><use href="#px-vaso-3"/></svg><strong>6 €</strong></div>
+    </div>
+
+    <h3>👀 Tu cliente ve el vaso antes de probar el zumo</h3>
+    <p>Antes de comprarte, nadie sabe lo bueno que eres. No ha abierto el paquete. No ha usado el producto. No ha trabajado contigo. Solo puede juzgar <strong>lo que ve</strong>: tu foto, tu texto, tu perfil, cómo le contestas.</p>
+    <p>Por eso, muchas veces, el problema no es tu precio. Es que tienes <strong>un zumo de 6 € en un vaso de plástico</strong>.</p>
+    <p class="biz-tip">💡 <strong>Antes de gastar más en mejorar el producto</strong>, mira cómo lo presentas. Suele ser más barato y se nota desde el primer día.</p>
+
+    <h3>🥤 ¿Cuál es tu vaso?</h3>
+    <div class="vsc-wrap">
+      <table class="vsc">
+        <caption>El zumo es lo que vendes. El vaso, cómo lo presentas</caption>
+        <thead>
+          <tr><th scope="col">Si vendes…</th><th scope="col">🥤 Vaso de plástico</th><th scope="col">🍸 Copa y bandeja</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Segunda mano</th><td>Una foto oscura encima de la cama</td><td>Producto limpio, fotos con luz, lo que has revisado y un buen embalaje</td></tr>
+          <tr><th scope="row">Servicios</th><td>«Te lo hago por 50 €»</td><td>Un presupuesto claro: qué incluye, cuándo lo entregas y qué consigue el cliente</td></tr>
+          <tr><th scope="row">Cursos y ebooks</th><td>Un PDF sin portada</td><td>Portada cuidada, índice, una muestra gratis y un resultado concreto</td></tr>
+          <tr><th scope="row">Artesanía o comida</th><td>Una bolsa cualquiera</td><td>Etiqueta con tu nombre, una caja bonita y la historia de cómo lo haces</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>✅ El test del vaso</h3>
+    <p>Marca lo que <strong>ya haces hoy</strong>. Sé sincero: esto solo lo ves tú.</p>
+    <div class="px-test" data-px-test>
+      <label><input type="checkbox"><span>Mi primera foto tiene buena luz y el fondo limpio.</span></label>
+      <label><input type="checkbox"><span>Mi título dice qué es y para quién es.</span></label>
+      <label><input type="checkbox"><span>Explico qué consigue el cliente, no solo qué es el producto.</span></label>
+      <label><input type="checkbox"><span>Respondo a las dudas típicas antes de que me las pregunten.</span></label>
+      <label><input type="checkbox"><span>Enseño opiniones reales de clientes.</span></label>
+      <label><input type="checkbox"><span>Uso siempre el mismo nombre, logo y colores.</span></label>
+      <label><input type="checkbox"><span>Contesto rápido y con educación.</span></label>
+      <label><input type="checkbox"><span>Entrego de una forma que da gusto recibir.</span></label>
+      <label><input type="checkbox"><span>Digo claramente qué pasa si algo sale mal.</span></label>
+      <label><input type="checkbox"><span>Escribo al cliente después de la venta.</span></label>
+      <div class="px-test__result" aria-live="polite">
+        <p class="px-test__score"><strong data-px-num>0</strong> de 10</p>
+        <p class="px-test__txt" data-px-txt>Marca tus casillas y te digo qué vaso tienes.</p>
+      </div>
+    </div>
+
+    <h3>🪜 Cómo subir tus precios, paso a paso</h3>
+    <ol class="vs-steps">
+      <li><strong>Calcula tu mínimo.</strong> Suma producto, envío, comisiones, embalaje y tu tiempo. Por debajo de ahí no vendes: regalas. Usa mi <a href="#" onclick="openBlogPost(41); var m=document.querySelector('.blog-modal-content'); if(m){m.scrollTop=0;} return false;">calculadora de beneficio</a>.</li>
+      <li><strong>Cambia primero el vaso.</strong> Mejora dos o tres casillas del test antes de tocar el precio. El cliente tiene que ver el cambio.</li>
+      <li><strong>Sube poco y prueba.</strong> Empieza con un solo producto o servicio. Si te equivocas, das un paso atrás y no pasa nada.</li>
+      <li><strong>Empieza por los clientes nuevos.</strong> No conocen tu precio anterior, así que no tienen con qué compararlo.</li>
+      <li><strong>Avisa con tiempo a los de siempre.</strong> Diles desde cuándo cambia y por qué. Si puedes, mantenles el precio antiguo unas semanas.</li>
+      <li><strong>Apunta y decide.</strong> Compara lo que <strong>ganas</strong>, no solo lo que vendes. Puedes vender menos y ganar más. Ahora lo vas a ver.</li>
+    </ol>
+
+    <h3>🧮 ¿Cuántas ventas puedes perder y ganar lo mismo?</h3>
+    <p>Subir precios da miedo porque piensas: «se me van a ir». Vale. Vamos a ver <strong>cuántos se tendrían que ir</strong> para que salgas perdiendo.</p>
+    <div class="px-calc" data-px-calc>
+      <div class="px-calc__grid">
+        <label>Lo que te cuesta cada venta (€)<input type="text" inputmode="decimal" data-k="cost" value="12"></label>
+        <label>Tu precio de ahora (€)<input type="text" inputmode="decimal" data-k="old" value="20"></label>
+        <label>El precio que quieres poner (€)<input type="text" inputmode="decimal" data-k="new" value="24"></label>
+        <label>Ventas al mes<input type="text" inputmode="numeric" data-k="units" value="30"></label>
+      </div>
+      <div class="px-calc__out">
+        <p><span>Ganas ahora</span><strong data-out="now">240 €</strong></p>
+        <p><span>Si no se va nadie</span><strong data-out="all">360 €</strong></p>
+        <p><span>Puedes perder</span><strong data-out="lose">10 ventas</strong></p>
+      </div>
+      <p class="px-calc__txt" data-out="txt" aria-live="polite">Con 20 ventas ganas lo mismo que ahora con 30. Todo lo que pase de ahí es beneficio extra.</p>
+    </div>
+    <p class="biz-tip">📌 Los números que ves son de ejemplo: cámbialos por los tuyos. Mete en el coste el envío y las comisiones. El resultado es orientativo y no cuenta impuestos.</p>
+
+    <h3>💬 Qué decir cuando te digan «es caro»</h3>
+    <p>No bajes el precio corriendo. Muchas veces «es caro» quiere decir <strong>«todavía no veo por qué vale eso»</strong>. Prueba con esto:</p>
+    <ul class="vs-tips">
+      <li>🗣️ <strong>Pregunta con calma:</strong> «¿Caro comparado con qué? Cuéntame y te explico la diferencia». Así sabes con qué lo compara y qué le falta por ver.</li>
+      <li>📦 <strong>Enseña lo que incluye:</strong> «Va revisado, limpio, con su cargador y embalado para que llegue perfecto».</li>
+      <li>🔁 <strong>Ajusta lo que das, no solo el precio:</strong> «Si tu presupuesto es menor, tengo esta otra opción sin la funda ni los accesorios».</li>
+    </ul>
+
+    <div class="post-highlight">
+      <strong>⚠️ Importante:</strong> una copa bonita no arregla un zumo malo. Si presentas algo como premium y luego decepciona, pierdes al cliente y te llevas una mala reseña. Primero, un buen producto. Después, el vaso que se merece. Y nada de plazas falsas ni descuentos inventados: la confianza también es parte del vaso.
+    </div>
+
+    <h3>🤖 Que la IA te ayude a cambiar el vaso</h3>
+    <div class="cw-prompt">
+      <p class="cw-prompt__text">Actúa como un experto en precios y presentación de producto para pequeños negocios en España. Vendo [producto o servicio] a [precio] € y me cuesta [coste] €. Mis clientes son [tipo de cliente] y vendo en [Wallapop, mi web, mis redes, mi tienda]. Así lo presento ahora: [pega tu anuncio o tu descripción]. Usa esta comparación: el mismo zumo se vende a 0,50 € en un vaso de plástico, a 2 € en un vaso de cristal con una rodaja y a 6 € en una copa con bandeja. El zumo es mi producto y el vaso es cómo lo presento (fotos, texto, embalaje y trato). 1) Dime qué vaso ve mi cliente ahora mismo (plástico, cristal o copa) y qué le hace pensar que vale poco. 2) Dame 5 mejoras de presentación que cuesten poco, ordenadas de más a menos impacto. 3) Reescribe mi anuncio con esas mejoras, sin inventar características. 4) Propón una subida de precio prudente y cómo probarla durante un mes. 5) Escribe un mensaje cercano para avisar a mis clientes habituales. Si te falta algún dato, pregúntame antes de responder.</p>
+      <button type="button" class="cw-copy">📋 Copiar prompt</button>
+    </div>
+    <p class="biz-tip">🔎 La IA no sabe a cuánto se vende hoy tu producto. Comprueba los precios reales antes de decidir.</p>
+
+    <div class="ideas-challenge">
+      <p class="ideas-challenge__kicker">🔥 Toma acción</p>
+      <p class="ideas-challenge__title">Cambia un solo vaso</p>
+      <p>Elige <strong>un producto</strong>. Mejora <strong>una casilla</strong> del test hoy mismo: la foto, el título o el paquete. Súbele un poco el precio y apunta qué pasa durante un mes. No cambies todo a la vez, o no sabrás qué ha funcionado.</p>
+    </div>
+
+    <div class="biz-next">
+      <p class="biz-next__title">🚀 ¿Y ahora qué?</p>
+      <div class="biz-next__grid">
+        <div class="biz-next__item">
+          <p class="biz-next__icon" aria-hidden="true">🌴</p>
+          <p class="biz-next__head">La lección del coco</p>
+          <p>Ya sabes cambiar el vaso. Ahora aprende a transformar el producto.</p>
+          <a class="biz-next__btn" href="#" onclick="openBlogPost(48); var m=document.querySelector('.blog-modal-content'); if(m){m.scrollTop=0;} return false;">Vendedor vs emprendedor</a>
+        </div>
+        <div class="biz-next__item">
+          <p class="biz-next__icon" aria-hidden="true">📦</p>
+          <p class="biz-next__head">Embala como un profesional</p>
+          <p>El paquete también es tu vaso. Así preparo yo mis envíos.</p>
+          <a class="biz-next__btn" href="#" onclick="openBlogPost(38); var m=document.querySelector('.blog-modal-content'); if(m){m.scrollTop=0;} return false;">Ver cómo embalo</a>
+        </div>
+        <div class="biz-next__item">
+          <p class="biz-next__icon" aria-hidden="true">💬</p>
+          <p class="biz-next__head">¿Miramos tu vaso?</p>
+          <p>Enséñame qué vendes y te digo qué cambiaría yo primero.</p>
+          <a class="biz-next__btn" href="https://wa.me/34632367168?text=Hola%20Paco%2C%20he%20le%C3%ADdo%20el%20post%20de%20los%20precios%20y%20me%20gustar%C3%ADa%20que%20miraras%20c%C3%B3mo%20presento%20mi%20producto." target="_blank" rel="noopener noreferrer">Escríbeme por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="px-credit">La comparación de los tres vasos está inspirada en un reel de @imcarlos.ai en Instagram.</p>
+  `
+};
+
+// Sección de precios: cambia el texto al tocar cada vaso
+document.addEventListener('click', function (e) {
+  const glass = e.target.closest('.px-glass');
+  if (glass) {
+    const box = glass.closest('.px-section');
+    box.querySelectorAll('.px-glass').forEach(function (g) {
+      const on = g === glass;
+      g.classList.toggle('is-on', on);
+      g.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    box.querySelectorAll('[data-px-panel]').forEach(function (p) {
+      p.hidden = p.getAttribute('data-px-panel') !== glass.getAttribute('data-px');
+    });
+    return;
+  }
+  // Botón "Ver todo sobre precios": activa el filtro y baja a los artículos
+  if (e.target.closest('[data-px-filter]')) {
+    const btn = document.querySelector('.filter-btn[data-filter="precios"]');
+    if (btn) btn.click();
+    const search = document.querySelector('.blog-search-section');
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (search) search.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+  }
+});
+
+// Entrada 49: test del vaso
+document.addEventListener('change', function (e) {
+  const test = e.target.closest('[data-px-test]');
+  if (!test) return;
+  const n = test.querySelectorAll('input:checked').length;
+  const txt = n === 0 ? 'Marca tus casillas y te digo qué vaso tienes.'
+    : n <= 4 ? '🥤 Vaso de plástico. Buena noticia: tienes mucho margen de mejora sin tocar el producto. Elige una casilla y empieza hoy.'
+    : n <= 7 ? '🥛 Vaso de cristal. Se nota que lo cuidas. Mejora dos casillas más y prueba a subir un poco el precio.'
+    : '🍸 Copa y bandeja. Presentas muy bien lo que vendes. Si tu producto cumple, revisa si estás cobrando de menos.';
+  test.querySelector('[data-px-num]').textContent = n;
+  test.querySelector('[data-px-txt]').textContent = txt;
+});
+
+// Entrada 49: calculadora de subida de precio
+document.addEventListener('input', function (e) {
+  const box = e.target.closest('[data-px-calc]');
+  if (!box) return;
+  const val = function (k) {
+    const s = box.querySelector('[data-k="' + k + '"]').value.trim().replace(',', '.');
+    return s === '' ? NaN : Number(s);
+  };
+  const out = function (k, t) { box.querySelector('[data-out="' + k + '"]').textContent = t; };
+  const eur = function (x) { return x.toLocaleString('es-ES', { style: 'currency', currency: 'EUR', minimumFractionDigits: Number.isInteger(x) ? 0 : 2 }); };
+  const ventas = function (x) { return x + (x === 1 ? ' venta' : ' ventas'); };
+  const round = function (x) { return Math.round(x * 100) / 100; };
+  const cost = val('cost'), oldP = val('old'), newP = val('new'), units = Math.floor(val('units'));
+  const stop = function (t) { out('now', '—'); out('all', '—'); out('lose', '—'); out('txt', t); };
+
+  if (!(cost >= 0 && oldP > 0 && newP > 0 && units >= 1)) return stop('Rellena las cuatro casillas con números.');
+  if (newP <= oldP) return stop('Pon un precio nuevo más alto que el de ahora.');
+  const mOld = round(oldP - cost), mNew = round(newP - cost);
+  if (mNew <= 0) return stop('😬 Con el precio nuevo sigues sin ganar dinero. Súbelo más o reduce costes.');
+  out('now', eur(round(mOld * units)));
+  out('all', eur(round(mNew * units)));
+  if (mOld <= 0) {
+    out('lose', '—');
+    out('txt', '😬 Ahora mismo no ganas nada con cada venta. Con el precio nuevo empiezas a ganar ' + eur(mNew) + ' en cada una.');
+    return;
+  }
+  const need = Math.ceil(mOld * units / mNew - 1e-9);
+  const lose = units - need;
+  out('lose', ventas(lose));
+  out('txt', lose === 0
+    ? 'Con esta subida, si pierdes una sola venta ganas menos que ahora. Vendes pocas unidades o la subida es muy pequeña.'
+    : 'Con ' + ventas(need) + ' ganas ' + (Math.abs(need * mNew - mOld * units) < 0.005 ? 'lo mismo' : 'lo mismo o un poco más') + ' que ahora con ' + units + '. Todo lo que pase de ahí es beneficio extra.');
+});
+
+// "Cobra lo que vales": el enlace del menú (blog.html#cobra-lo-que-vales) abre directamente el artículo 49
+(function () {
+  function openPx() {
+    if (location.hash !== '#cobra-lo-que-vales') return;
+    if (typeof openBlogPost === 'function') openBlogPost(49);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', openPx); else openPx();
+  window.addEventListener('hashchange', openPx);
+})();
+
+/* ============================================
+   ENTRADA 50: Nadie nace siendo grande
+   ============================================ */
+blogPosts[50] = {
+  title: "Nadie nace siendo grande: los garajes donde empezaron Apple, Google o Amazon (y los genios que dejaron los estudios)",
+  date: "27 Dic 2026",
+  category: "Mentalidad",
+  readTime: "7 min",
+  content: `
+    <span class="biz-series">🌱 Emprende con poco</span>
+    <h2>Nadie nace siendo grande: los garajes donde empezaron Apple, Google o Amazon (y los genios que dejaron los estudios)</h2>
+    <div class="post-meta">
+      <span>📅 27 de diciembre de 2026</span>
+      <span>📖 7 minutos de lectura</span>
+    </div>
+
+    <p class="biz-intro">Cuando ves Apple, Amazon o Disney, ves edificios enormes, millones de clientes y marcas que conoce todo el mundo. Pero <strong>ninguna empezó así</strong>. Empezaron en un garaje, en un cobertizo de madera o en el salón de una casa. Y algunos de sus fundadores <strong>ni siquiera terminaron los estudios</strong>. Hoy te cuento sus historias, para que la próxima vez que pienses «yo no puedo, no tengo nada», te acuerdes de dónde empezaron ellos.</p>
+
+    <div class="sj-img">
+      <figure>
+        <img src="images/blog/nadie-nace-siendo-grande-garajes.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="Ilustración de Pacozom con seis garajes y cobertizos dibujados: Apple 1976, Google 1998, Amazon 1994, Harley 1903, Disney 1923 y Mattel 1945, con la frase «Nadie nace siendo grande. Todos empezaron en un garaje o en un cobertizo»">
+      </figure>
+    </div>
+
+    <h3>🏠 Los garajes donde empezó todo</h3>
+    <ul class="biz-platforms">
+      <li><strong>🍏 Apple (1976)</strong><span>Steve Jobs y Steve Wozniak montaron sus primeros ordenadores en la casa de los padres de Jobs, en Los Altos (California). Su garaje se convirtió en el símbolo de la empresa.</span></li>
+      <li><strong>🔍 Google (1998)</strong><span>Larry Page y Sergey Brin alquilaron el garaje de una amiga, Susan Wojcicki, en Menlo Park. Ella acabó trabajando en Google y años después dirigió YouTube.</span></li>
+      <li><strong>📦 Amazon (1994)</strong><span>Jeff Bezos empezó vendiendo libros por internet desde el garaje de la casa que alquilaba en Bellevue (Seattle).</span></li>
+      <li><strong>🏍️ Harley-Davidson (1903)</strong><span>William Harley y los hermanos Davidson construyeron sus primeras motos en un pequeño cobertizo de madera en Milwaukee.</span></li>
+      <li><strong>🐭 Disney (1923)</strong><span>Walt Disney y su hermano Roy empezaron su estudio de dibujos animados en el garaje de su tío, en Los Ángeles.</span></li>
+      <li><strong>🧸 Mattel (1945)</strong><span>Ruth y Elliot Handler, junto a Harold Matson, empezaron en un pequeño taller en un garaje de California. Años después, Ruth creó la muñeca Barbie.</span></li>
+    </ul>
+    <p class="biz-tip">💡 <strong>Fíjate en lo que tienen en común:</strong> ninguno esperó a tener una oficina, un local o mucho dinero. Empezaron <strong>con lo que tenían, donde estaban</strong>.</p>
+
+    <h3>🎓 Genios que dejaron los estudios</h3>
+    <p>Otra excusa muy común es: «no tengo estudios» o «no he terminado la carrera». Estas personas tampoco:</p>
+    <ul class="vs-tips">
+      <li>🍏 <strong>Steve Jobs:</strong> dejó la universidad (Reed College) tras un solo semestre. Siguió yendo a algunas clases como oyente, entre ellas una de caligrafía que, según contó él, le inspiró las tipografías del primer Mac.</li>
+      <li>💻 <strong>Bill Gates:</strong> entró en Harvard en 1973, pero pasaba más tiempo programando que en clase. En 1975 lo dejó para fundar Microsoft con Paul Allen. En 2007, Harvard le dio un doctorado honoris causa.</li>
+      <li>🌐 <strong>Mark Zuckerberg:</strong> estudiaba Psicología e Informática en Harvard cuando lanzó «TheFacebook» en 2004. Ese mismo año lo dejó para mudarse a California. En 2017, Harvard también le dio un doctorado honoris causa.</li>
+      <li>🖥️ <strong>Michael Dell:</strong> estudiaba para ser médico en la Universidad de Texas, pero vendía ordenadores desde su habitación de la residencia. En 1984 dejó la carrera para dedicarse a su empresa, Dell.</li>
+      <li>🐭 <strong>Walt Disney:</strong> dejó el instituto a los 16 años. Más tarde, la empresa que montó en el garaje de su tío llegó a conocerla todo el mundo.</li>
+      <li>✈️ <strong>Richard Branson:</strong> tenía dislexia y dejó el colegio a los 16 años para lanzar una revista para estudiantes. De ahí nació el grupo Virgin.</li>
+      <li>👕 <strong>Amancio Ortega:</strong> el ejemplo más cercano. Dejó el colegio a los 14 años y empezó a trabajar de chico de los recados en una camisería de A Coruña. En 1975 abrió allí la primera tienda Zara.</li>
+    </ul>
+
+    <h3>🚀 El caso de Elon Musk: el doctorado más corto</h3>
+    <p>Elon Musk <strong>sí terminó dos carreras</strong>: Física y Economía. Pero, según cuenta él, en 1995 se apuntó a un doctorado en la Universidad de Stanford y <strong>lo dejó a los dos días</strong> para crear su primera empresa, Zip2. En 1999 la vendió por unos 300 millones de dólares. Después vinieron PayPal, Tesla y SpaceX.</p>
+    <p>No lo dejó por falta de capacidad, sino porque <strong>tenía una idea y no quería esperar</strong> cinco años para ir detrás de ella. Era 1995 e internet estaba empezando.</p>
+    <p class="biz-tip">⏰ <strong>Las ideas tienen su momento.</strong> Si esperas al «momento perfecto» para empezar, puede que cuando llegue alguien se te haya adelantado. No hace falta tenerlo todo listo: empieza en pequeño y mejora por el camino.</p>
+
+    <ul class="frase-list">
+      <li class="frase">
+        <p class="frase__text">La universidad no lo es todo: hay genios sin estudios e idiotas con doctorado.</p>
+        <p class="frase__why">Suena dura, pero no va contra estudiar: un título tiene mucho mérito. Lo que quiere decir es que el título <strong>no demuestra que sepas vender, crear o resolver problemas</strong>, y que no tenerlo tampoco te hace menos listo. Lo que de verdad cuenta es lo que haces con lo que sabes.</p>
+        <p class="frase__who">— Frase popular</p>
+        <button type="button" class="cw-copy" data-label="📋 Copiar frase" data-done="✅ ¡Frase copiada!">📋 Copiar frase</button>
+      </li>
+      <li class="frase">
+        <p class="frase__text">No necesitas estudios, pero sí tener una idea e ir detrás de ella.</p>
+        <p class="frase__why">La idea sola no basta: millones de personas tienen buenas ideas y nunca hacen nada con ellas. La diferencia está en <strong>dar el primer paso</strong> y no parar cuando se pone difícil.</p>
+        <p class="frase__who">— Pacozom</p>
+        <button type="button" class="cw-copy" data-label="📋 Copiar frase" data-done="✅ ¡Frase copiada!">📋 Copiar frase</button>
+      </li>
+    </ul>
+
+    <div class="post-highlight">
+      <strong>⚠️ Ojo, esto no es una invitación a dejar de estudiar.</strong> Estas historias son <strong>excepciones famosas</strong>, y casi todos ellos tenían algo a su favor: acceso a ordenadores cuando casi nadie los tenía, buenos contactos o una idea en el momento justo. Además, Jeff Bezos, Larry Page y Sergey Brin sí terminaron sus carreras, y aun así empezaron en un garaje. Y ninguno dejó nunca de aprender: leían, probaban y se equivocaban cada día. La lección no es «no estudies». Es: <strong>no esperes a tenerlo todo para empezar</strong>.
+    </div>
+
+    <h3>🏡 ¿Cuál es tu garaje?</h3>
+    <p>Hoy no necesitas ni un garaje. Tu «garaje» puede ser:</p>
+    <ul class="vs-tips">
+      <li>📱 <strong>Tu móvil:</strong> con él puedes hacer fotos, vender en Wallapop o Vinted y atender clientes por WhatsApp.</li>
+      <li>🏠 <strong>Una mesa en tu casa:</strong> para preparar pedidos, embalar o grabar contenido.</li>
+      <li>🧠 <strong>Lo que ya sabes:</strong> tu oficio, un idioma, cocinar, arreglar cosas… Eso también se vende.</li>
+      <li>⏰ <strong>Una hora al día:</strong> no hace falta dejar tu trabajo. Muchos empezaron por las tardes o los fines de semana.</li>
+    </ul>
+
+    <div class="ideas-challenge">
+      <p class="ideas-challenge__kicker">🔥 Toma acción</p>
+      <p class="ideas-challenge__title">Abre tu garaje esta semana</p>
+      <p>Elige <strong>una sola cosa</strong> que puedas vender o hacer con lo que ya tienes: un objeto que no usas, un servicio que sabes hacer o algo que te piden a menudo. <strong>Ponlo a la venta o ofrécelo antes del domingo</strong>. No tiene que ser perfecto. Apple tampoco lo era en 1976.</p>
+    </div>
+
+    <div class="biz-next">
+      <p class="biz-next__title">🚀 ¿Y ahora qué?</p>
+      <div class="biz-next__grid">
+        <div class="biz-next__item">
+          <p class="biz-next__icon" aria-hidden="true">💡</p>
+          <p class="biz-next__head">Busca tu idea</p>
+          <p>40 ideas de negocio que puedes empezar con poco, con las apps para hacerlo.</p>
+          <a class="biz-next__btn" href="#" onclick="openBlogPost(31); var m=document.querySelector('.blog-modal-content'); if(m){m.scrollTop=0;} return false;">Ver las 40 ideas</a>
+        </div>
+        <div class="biz-next__item">
+          <p class="biz-next__icon" aria-hidden="true">🌱</p>
+          <p class="biz-next__head">Empieza con poco dinero</p>
+          <p>Tu primer negocio vendiendo libros, paso a paso y con muy poco dinero.</p>
+          <a class="biz-next__btn" href="#" onclick="openBlogPost(43); var m=document.querySelector('.blog-modal-content'); if(m){m.scrollTop=0;} return false;">Tu primer negocio</a>
+        </div>
+        <div class="biz-next__item">
+          <p class="biz-next__icon" aria-hidden="true">⏳</p>
+          <p class="biz-next__head">Deja de esperar</p>
+          <p>Solo tienes unas 4.000 semanas. Calcula las tuyas y da hoy el primer paso.</p>
+          <a class="biz-next__btn" href="#" onclick="openBlogPost(45); var m=document.querySelector('.blog-modal-content'); if(m){m.scrollTop=0;} return false;">Tus 4.000 semanas</a>
+        </div>
+      </div>
+    </div>
+  `
+};

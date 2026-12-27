@@ -136,8 +136,10 @@ class BlogSearchEngine {
       const searchText = article.getAttribute('data-search-text') || '';
 
       // Filtro por categoría
+      const conBoton = Array.from(this.filterBtns).map((b) => b.getAttribute('data-filter'));
       const matchesCategory =
-        this.currentFilter === 'todos' || category === this.currentFilter;
+        this.currentFilter === 'todos' ||
+        (this.currentFilter === 'mas' ? !conBoton.includes(category) : category === this.currentFilter);
 
       // Búsqueda por término
       const matchesSearch =
